@@ -63,8 +63,10 @@ RULES_AFTER="$(rules_of "$(cat "$here/main-branch-ruleset.json")")"
 # Actions (15368), which anyone with such an app could post.
 RULES_OTHER_APP="$(jq -c 'map(if .type == "required_status_checks" then .parameters.required_status_checks = [{context: "mintlify", integration_id: 99}] else . end)' <<<"$RULES_AFTER")"
 
-# The same, with the required check but without the pull request rule.
+# The same, with the required check but without one of the other rules.
 RULES_NO_PULL_REQUEST="$(jq -c 'map(select(.type != "pull_request"))' <<<"$RULES_AFTER")"
+RULES_NO_FORCE_PUSH_RULE="$(jq -c 'map(select(.type != "non_fast_forward"))' <<<"$RULES_AFTER")"
+RULES_NO_DELETION_RULE="$(jq -c 'map(select(.type != "deletion"))' <<<"$RULES_AFTER")"
 
 # --- Workflows used by the cases ---------------------------------------------
 
@@ -172,6 +174,12 @@ jobs:
 YAML
 }
 
+# Workflows that run on every pull request but never post a check named
+# mintlify: the job renamed, given another name, or skipped on pull requests.
+workflow_with_job() { # workflow_with_job <lines for the jobs block>
+  printf 'name: Validate docs\n\non:\n  pull_request:\n  push:\n    branches: [main]\n\njobs:\n%s\n' "$1"
+}
+
 workflow_without_pull_request() {
   cat <<'YAML'
 name: Validate docs
@@ -223,6 +231,14 @@ workflow_with_branches_ignore > "$work/with-branches-ignore.yml"
 workflow_with_types > "$work/with-types.yml"
 workflow_as_list > "$work/as-list.yml"
 workflow_without_pull_request > "$work/without-pull-request.yml"
+workflow_with_job '  validate:
+    runs-on: ubuntu-latest' > "$work/job-renamed.yml"
+workflow_with_job '  mintlify:
+    name: Validate
+    runs-on: ubuntu-latest' > "$work/job-named-otherwise.yml"
+workflow_with_job "  mintlify:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest" > "$work/job-skipped-on-pull-requests.yml"
 
 new_case before "$RULES_BEFORE"
 expect fail "before: no required check and a paths filter on pull requests" "$work/with-paths.yml"
@@ -238,6 +254,21 @@ expect fail "main requires a mintlify check from an app other than GitHub Action
 
 new_case no-pull-request "$RULES_NO_PULL_REQUEST"
 expect fail "main no longer requires a pull request" "$WORKFLOW_NOW"
+
+new_case no-force-push-rule "$RULES_NO_FORCE_PUSH_RULE"
+expect fail "main allows force pushes" "$WORKFLOW_NOW"
+
+new_case no-deletion-rule "$RULES_NO_DELETION_RULE"
+expect fail "main can be deleted" "$WORKFLOW_NOW"
+
+new_case job-renamed "$RULES_AFTER"
+expect fail "the workflow has no job named mintlify" "$work/job-renamed.yml"
+
+new_case job-named-otherwise "$RULES_AFTER"
+expect fail "the mintlify job posts its check under another name" "$work/job-named-otherwise.yml"
+
+new_case job-skipped "$RULES_AFTER"
+expect fail "the mintlify job is skipped on pull requests" "$work/job-skipped-on-pull-requests.yml"
 
 new_case paths "$RULES_AFTER"
 expect fail "pull requests run the check only when they change listed paths" "$work/with-paths.yml"

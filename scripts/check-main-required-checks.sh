@@ -12,8 +12,10 @@
 #      pushes and deletion, and require the `mintlify` check from GitHub
 #      Actions (app id 15368), so a red or missing check stops the merge.
 #      Requiring the app stops any other app posting a `mintlify` result.
-#   2. The workflow's pull_request trigger has no paths or paths-ignore
-#      filter. A required check that a pull request never gets keeps that
+#   2. Nobody can skip the ruleset that requires the check.
+#   3. The workflow's pull_request trigger has no filter (paths, branches,
+#      types), and its `mintlify` job keeps that name and has no job-level
+#      `if:`. A required check that a pull request never gets keeps that
 #      pull request from ever merging, such as one that only changes
 #      README.md.
 set -u
@@ -63,14 +65,18 @@ fi
 
 # 2. Every pull request gets the check -------------------------------------------
 
-# How the workflow's `on:` names pull_request: "unfiltered" (no paths,
-# branches, types or other filter under it), "filtered: <its filters>", or
-# "missing". Parsed as YAML, so inline mappings and comments count the same as
-# the block form. YAML reads a bare `on` key as true.
-pull_request_trigger() {
+# Reads the workflow as YAML, so inline mappings and comments count the same
+# as the block form, and prints two lines:
+#   - how `on:` names pull_request: "unfiltered" (no paths, branches, types or
+#     other filter under it), "filtered: <its filters>", or "missing". YAML
+#     reads a bare `on` key as true.
+#   - whether a job posts the check as `mintlify`: "ok", "missing" (no job
+#     with that id), "named: <name>" (GitHub names the check after the job's
+#     `name:`), or "conditional: <if>" (a job-level `if:` can skip it).
+read_workflow() {
   ruby -ryaml -e '
-    on = YAML.safe_load(File.read(ARGV[0])) || {}
-    on = on.key?("on") ? on["on"] : on[true]
+    doc = YAML.safe_load(File.read(ARGV[0])) || {}
+    on = doc.key?("on") ? doc["on"] : doc[true]
     case on
     when String then puts(on == "pull_request" ? "unfiltered" : "missing")
     when Array then puts(on.include?("pull_request") ? "unfiltered" : "missing")
@@ -82,19 +88,31 @@ pull_request_trigger() {
       end
     else puts "missing"
     end
+    job = (doc["jobs"] || {})["mintlify"]
+    if !job.is_a?(Hash) then puts "missing"
+    elsif job.key?("name") && job["name"] != "mintlify" then puts "named: #{job["name"]}"
+    elsif job.key?("if") then puts "conditional: #{job["if"]}"
+    else puts "ok"
+    end
   ' "$workflow"
 }
 
 if [ ! -f "$workflow" ]; then
   problem "no workflow at $workflow"
-elif ! trigger="$(pull_request_trigger)"; then
+elif ! answer="$(read_workflow)"; then
   problem "could not read the workflow at $workflow as YAML"
-elif [ "$trigger" = unfiltered ]; then
-  ok "the workflow runs the mintlify check on every pull request"
-elif [ "$trigger" = missing ]; then
-  problem "the workflow does not run on pull requests"
 else
-  problem "the workflow's pull_request trigger is ${trigger}, so some pull requests never get the mintlify check and cannot merge"
+  { read -r trigger; read -r job; } <<<"$answer"
+  case "$trigger" in
+    unfiltered) ok "the workflow runs on every pull request" ;;
+    missing) problem "the workflow does not run on pull requests" ;;
+    *) problem "the workflow's pull_request trigger is ${trigger}, so some pull requests never get the mintlify check and cannot merge" ;;
+  esac
+  case "$job" in
+    ok) ok "its mintlify job posts the mintlify check on every run" ;;
+    missing) problem "the workflow has no job named mintlify, so the required check never reports and no pull request can merge" ;;
+    *) problem "the mintlify job is ${job}, so the required check may never report and pull requests cannot merge" ;;
+  esac
 fi
 
 [ "$problems" -eq 0 ]

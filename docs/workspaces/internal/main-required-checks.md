@@ -49,8 +49,9 @@ bash scripts/check-main-required-checks.test.sh   # its tests; they fake GitHub'
 The script reads the rules GitHub applies to `main` (`gh api repos/helpingwithtech/eggzHelpWebApp/rules/branches/main`),
 the ruleset that requires the check, and the workflow file. It fails unless `main` requires a pull
 request, blocks force pushes and deletion, and requires `mintlify` from GitHub Actions; nobody can skip
-that ruleset (GitHub shows the bypass list only to a repo admin); and the workflow's `pull_request`
-trigger has no filter at all (no paths, branches or types), read as YAML.
+that ruleset (GitHub shows the bypass list only to a repo admin); the workflow's `pull_request`
+trigger has no filter at all (no paths, branches or types), read as YAML; and its `mintlify` job keeps
+that name and has no job-level `if:`.
 
 ## When a pull request says merging is blocked
 

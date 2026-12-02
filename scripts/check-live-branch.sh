@@ -19,6 +19,7 @@
 #   4. When `main` is ahead of `live`, main's head has no "Mintlify
 #      Deployment" check, or only one Mintlify marked skipped ("Skipping
 #      deployment"): merging to `main` did not publish.
+# Scratch comment: keeps this pull request touching scripts/ (never merged).
 set -u
 
 repo="${HELP_REPO:-helpingwithtech/eggzHelpWebApp}"

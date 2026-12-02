@@ -93,9 +93,10 @@ fi
 # 4. Merging to main does not publish ------------------------------------------
 
 if main_sha="$(gh api "repos/$repo/branches/main" --jq '.commit.sha')"; then
-  main_deployment="$(mintlify_deployment "$main_sha")"
   if [ "$main_sha" = "$live_sha" ]; then
     ok "main's head is the same commit as live's"
+  elif ! main_deployment="$(mintlify_deployment "$main_sha")"; then
+    problem "could not read the checks on main's head $main_sha"
   elif [ -z "$main_deployment" ] || [ "$main_deployment" = "completed skipped" ]; then
     ok "main's head $main_sha was not deployed by Mintlify"
   else

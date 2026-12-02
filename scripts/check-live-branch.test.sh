@@ -236,6 +236,16 @@ checks "$NEW_SHA" "$(jq -c '(.check_runs[] | select(.name == "Mintlify Deploymen
 deployments "$DEPLOYMENTS_OF_LIVE"
 expect fail "Mintlify has started deploying main's new head"
 
+# GitHub does not answer for the checks on main's new head (a rate limit or an
+# outage), so whether Mintlify deployed it is unknown.
+new_case main-checks-unreadable
+rulesets "$MAIN_RULESET" "$LIVE_RULESET"
+branch main "$NEW_SHA"
+branch live "$OLD_SHA"
+checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+deployments "$DEPLOYMENTS_OF_LIVE"
+expect fail "the checks on main's new head could not be read"
+
 echo
 echo "$passed passed, $failed failed"
 [ "$failed" -eq 0 ]

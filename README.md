@@ -30,7 +30,9 @@ View your local preview at `http://localhost:3000`.
 
 ## Publishing changes
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+Merging to `main` does not publish. The live help site at eggz.ai/help is built from the `live` branch, and Mintlify publishes every push to `live`. The help release moves `live` when a batch is released; the ruleset on `live` lets only a deploy key push to it. A page merged to `main` stays off the live site until its batch is released.
+
+`bash scripts/check-live-branch.sh` checks that this still holds. The branch, the Mintlify setting, the ruleset on `live` and the check are described in [`docs/workspaces/internal/live-branch.md`](docs/workspaces/internal/live-branch.md).
 
 ## Need help?
 

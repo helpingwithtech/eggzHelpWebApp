@@ -30,7 +30,7 @@ View your local preview at `http://localhost:3000`.
 
 ## Publishing changes
 
-Merging to `main` does not publish. The live help site at eggz.ai/help is built from the `live` branch, and Mintlify publishes every push to `live`. The help release moves `live` when a batch is released; nothing else can move it. A page merged to `main` stays off the live site until its batch is released.
+Merging to `main` does not publish. The live help site at eggz.ai/help is built from the `live` branch, and Mintlify publishes every push to `live`. The help release moves `live` when a batch is released; the ruleset on `live` lets only a deploy key push to it. A page merged to `main` stays off the live site until its batch is released.
 
 `bash scripts/check-live-branch.sh` checks that this still holds. The branch, the Mintlify setting, the ruleset on `live` and the check are described in [`docs/workspaces/internal/live-branch.md`](docs/workspaces/internal/live-branch.md).
 

@@ -24,11 +24,13 @@ its deploy key, nothing can move `live`; that is intended.
 | Branch `live` | GitHub, `helpingwithtech/eggzHelpWebApp` | The commit the live site is built from. It started at main's head on the day of the switch, the commit customers already saw, so customers saw no change. |
 | Mintlify deployment branch | Mintlify dashboard, Git Settings (`https://app.mintlify.com/settings/project/git-settings`) | Set to `live` (it was `main`). Every push to `live` publishes. |
 | Ruleset on `live` | GitHub repo Settings, Rules, Rulesets; source file `scripts/live-branch-ruleset.json` | No deletion, no force push, and no update except by a deploy key. Repository admins cannot bypass it. |
-| Check script | `scripts/check-live-branch.sh`, tests in `scripts/check-live-branch.test.sh` | Fails unless the three facts below are true. |
+| Check script | `scripts/check-live-branch.sh`, tests in `scripts/check-live-branch.test.sh` | Fails unless the four facts below are true. |
 
 Mintlify marks each commit it publishes with a `Mintlify Deployment` check from the Mintlify GitHub App
 ("Your changes are now live at https://eggz.ai!"). That check is how the script tells what Mintlify
-published.
+published. Mintlify also records a GitHub deployment (`gh api repos/helpingwithtech/eggzHelpWebApp/deployments`)
+each time it builds a branch; the branch of the newest one is how the script tells which branch Mintlify
+publishes.
 
 ## The check script
 
@@ -42,13 +44,16 @@ It fails unless all of these are true:
 1. An active ruleset on `refs/heads/live` has the deletion, force push and update rules, and its only
    bypass is a deploy key.
 2. The head of `live` has a green `Mintlify Deployment` check.
-3. When `main` is ahead of `live`, main's head has no `Mintlify Deployment` check, or only one that
+3. Mintlify's newest GitHub deployment is of `live`. Until Git Settings say `live`, it is of `main`, and
+   the check fails with "Mintlify's newest deployment is of main, not live".
+4. When `main` is ahead of `live`, main's head has no `Mintlify Deployment` check, or only one that
    Mintlify marked skipped ("Skipping deployment"). Mintlify posts that skipped check on commits it does
    not publish, such as pull request heads.
 
-Until `main` moves past `live`, the third line cannot tell `main` and `live` apart, because both point at the same
-commit. The first merge to `main` after the switch is the real proof: main's new head must not get a
-green or running `Mintlify Deployment` check.
+Until `main` moves past `live`, the second and fourth lines cannot tell `main` and `live` apart, because
+both point at the same commit; the third line is what proves the switch. The first merge to `main` after
+the switch is the further proof: main's new head must not get a green or running `Mintlify Deployment`
+check.
 
 ## What changes for Mintlify's own tools
 

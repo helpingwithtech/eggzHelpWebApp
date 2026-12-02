@@ -37,8 +37,8 @@ chmod +x "$work/bin/gh"
 
 MAIN_RULESET='{"id":1,"name":"Pull request only on main","target":"branch","enforcement":"active","conditions":{"ref_name":{"include":["~DEFAULT_BRANCH"],"exclude":[]}},"rules":[{"type":"pull_request"},{"type":"non_fast_forward"},{"type":"deletion"}],"bypass_actors":[]}'
 
-# The live ruleset as GitHub returns it after the lead creates it from
-# scripts/live-branch-ruleset.json.
+# The live ruleset, from scripts/live-branch-ruleset.json. GitHub's reply
+# adds fields and drops the update rule's parameters; the check reads neither.
 LIVE_RULESET="$(jq -c '. + {id: 2}' "$here/live-branch-ruleset.json")"
 
 CHECKS_DEPLOYED='{"total_count":2,"check_runs":[{"name":"mintlify","status":"completed","conclusion":"success","app":{"slug":"github-actions"}},{"name":"Mintlify Deployment","status":"completed","conclusion":"success","app":{"slug":"mintlify"},"output":{"title":"Deployment Succeeded"}}]}'
@@ -46,6 +46,14 @@ CHECKS_NOT_DEPLOYED='{"total_count":1,"check_runs":[{"name":"mintlify","status":
 # What Mintlify posts on a commit it did not publish (seen on this repo's
 # pull request heads, 2 Dec 2026).
 CHECKS_SKIPPED='{"total_count":2,"check_runs":[{"name":"mintlify","status":"completed","conclusion":"success","app":{"slug":"github-actions"}},{"name":"Mintlify Deployment","status":"completed","conclusion":"skipped","app":{"slug":"mintlify"},"output":{"title":"Skipping deployment","summary":"No eligible deployments found for changes"}}]}'
+
+# Mintlify's GitHub deployments, newest first as GitHub lists them. Mintlify
+# records one each time it builds a branch (seen on this repo, 2 Dec 2026).
+mintlify_deployment_of() { # mintlify_deployment_of <ref> <created_at> [creator]
+  printf '{"ref":"%s","environment":"staging","description":"Mintlify Preview Deployment","creator":{"login":"%s"},"created_at":"%s"}' "$1" "${3:-mintlify[bot]}" "$2"
+}
+DEPLOYMENTS_OF_MAIN="[$(mintlify_deployment_of main 2026-11-30T13:32:58Z)]"
+DEPLOYMENTS_OF_LIVE="[$(mintlify_deployment_of live 2026-12-02T10:00:00Z),$(mintlify_deployment_of main 2026-11-30T13:32:58Z)]"
 
 # --- helpers -----------------------------------------------------------------
 
@@ -67,6 +75,7 @@ rulesets() { # rulesets <ruleset json>...
 }
 branch() { answer "repos/$repo/branches/$1" "{\"name\":\"$1\",\"commit\":{\"sha\":\"$2\"}}"; }
 checks() { answer "repos/$repo/commits/$1/check-runs" "$2"; }
+deployments() { answer "repos/$repo/deployments" "$1"; }
 
 passed=0
 failed=0
@@ -90,6 +99,7 @@ new_case today
 rulesets "$MAIN_RULESET"
 branch main "$OLD_SHA"
 checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+deployments "$DEPLOYMENTS_OF_MAIN"
 expect fail "before the switch: no live branch and no live ruleset"
 
 new_case switched
@@ -97,7 +107,35 @@ rulesets "$MAIN_RULESET" "$LIVE_RULESET"
 branch main "$OLD_SHA"
 branch live "$OLD_SHA"
 checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+deployments "$DEPLOYMENTS_OF_LIVE"
 expect pass "just after the switch: live is protected and is what Mintlify deployed"
+
+# live and its ruleset are in place, but Mintlify's Git Settings still say
+# main. main and live point at the same commit, so only Mintlify's
+# deployments tell the two apart.
+new_case live-made-but-not-switched
+rulesets "$MAIN_RULESET" "$LIVE_RULESET"
+branch main "$OLD_SHA"
+branch live "$OLD_SHA"
+checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+deployments "$DEPLOYMENTS_OF_MAIN"
+expect fail "live is made and protected, but Mintlify's newest deployment is still of main"
+
+new_case live-deployed-by-someone-else
+rulesets "$MAIN_RULESET" "$LIVE_RULESET"
+branch main "$OLD_SHA"
+branch live "$OLD_SHA"
+checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+deployments "[$(mintlify_deployment_of live 2026-12-02T10:00:00Z helpingwithtech),$(mintlify_deployment_of main 2026-11-30T13:32:58Z)]"
+expect fail "the newest deployment of live was not made by Mintlify, whose newest is still of main"
+
+new_case no-mintlify-deployment
+rulesets "$MAIN_RULESET" "$LIVE_RULESET"
+branch main "$OLD_SHA"
+branch live "$OLD_SHA"
+checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+deployments "[]"
+expect fail "Mintlify has no deployment on GitHub, so the branch it publishes is unknown"
 
 new_case merged-after-switch
 rulesets "$MAIN_RULESET" "$LIVE_RULESET"
@@ -105,6 +143,7 @@ branch main "$NEW_SHA"
 branch live "$OLD_SHA"
 checks "$OLD_SHA" "$CHECKS_DEPLOYED"
 checks "$NEW_SHA" "$CHECKS_NOT_DEPLOYED"
+deployments "$DEPLOYMENTS_OF_LIVE"
 expect pass "a help page merged to main after the switch was not deployed"
 
 new_case merged-after-switch-skipped
@@ -113,6 +152,7 @@ branch main "$NEW_SHA"
 branch live "$OLD_SHA"
 checks "$OLD_SHA" "$CHECKS_DEPLOYED"
 checks "$NEW_SHA" "$CHECKS_SKIPPED"
+deployments "$DEPLOYMENTS_OF_LIVE"
 expect pass "a merge to main after the switch that Mintlify marked skipped was not deployed"
 
 new_case main-deploy-failed
@@ -121,6 +161,7 @@ branch main "$NEW_SHA"
 branch live "$OLD_SHA"
 checks "$OLD_SHA" "$CHECKS_DEPLOYED"
 checks "$NEW_SHA" "$(jq -c '(.check_runs[] | select(.name == "Mintlify Deployment")) |= (.conclusion = "failure")' <<<"$CHECKS_DEPLOYED")"
+deployments "$DEPLOYMENTS_OF_LIVE"
 expect fail "Mintlify tried to deploy main's new head (and failed)"
 
 new_case main-still-deploys
@@ -129,6 +170,7 @@ branch main "$NEW_SHA"
 branch live "$OLD_SHA"
 checks "$OLD_SHA" "$CHECKS_DEPLOYED"
 checks "$NEW_SHA" "$CHECKS_DEPLOYED"
+deployments "$DEPLOYMENTS_OF_LIVE"
 expect fail "Mintlify still deploys main: main's new head has a Mintlify Deployment check"
 
 # The switched situation, with the live ruleset changed by a jq filter.
@@ -138,6 +180,7 @@ switched_with_ruleset() { # switched_with_ruleset <name> <jq filter>
   branch main "$OLD_SHA"
   branch live "$OLD_SHA"
   checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+  deployments "$DEPLOYMENTS_OF_LIVE"
 }
 
 switched_with_ruleset admin-bypass '.bypass_actors += [{"actor_id": 5, "actor_type": "RepositoryRole", "bypass_mode": "always"}]'
@@ -169,6 +212,7 @@ switched_with_live_checks() { # switched_with_live_checks <name> <check runs jso
   branch live "$OLD_SHA"
   checks "$OLD_SHA" "$2"
   checks "$NEW_SHA" "$CHECKS_NOT_DEPLOYED"
+  deployments "$DEPLOYMENTS_OF_LIVE"
 }
 
 switched_with_live_checks live-not-deployed "$CHECKS_NOT_DEPLOYED"
@@ -189,6 +233,7 @@ branch main "$NEW_SHA"
 branch live "$OLD_SHA"
 checks "$OLD_SHA" "$CHECKS_DEPLOYED"
 checks "$NEW_SHA" "$(jq -c '(.check_runs[] | select(.name == "Mintlify Deployment")) |= (.status = "in_progress" | .conclusion = null)' <<<"$CHECKS_DEPLOYED")"
+deployments "$DEPLOYMENTS_OF_LIVE"
 expect fail "Mintlify has started deploying main's new head"
 
 echo

@@ -12,7 +12,10 @@
 #      but a deploy key move the branch (no bypass for repository admins).
 #   2. The commit at the head of `live` has a green "Mintlify Deployment"
 #      check: Mintlify deployed it, so it is what customers see.
-#   3. When `main` is ahead of `live`, main's head has no "Mintlify
+#   3. Mintlify's newest GitHub deployment is of `live`: Mintlify's Git
+#      Settings publish `live`, not `main`. This is what tells the two apart
+#      while they point at the same commit.
+#   4. When `main` is ahead of `live`, main's head has no "Mintlify
 #      Deployment" check, or only one Mintlify marked skipped ("Skipping
 #      deployment"): merging to `main` did not publish.
 set -u
@@ -69,7 +72,25 @@ else
   problem "there is no live branch"
 fi
 
-# 3. Merging to main does not publish ------------------------------------------
+# 3. The branch Mintlify publishes ---------------------------------------------
+
+# Mintlify records a GitHub deployment each time it builds a branch, and GitHub
+# lists them newest first. deployed_ref is the branch of Mintlify's newest
+# one, or empty when Mintlify has none.
+if deployed_ref="$(gh api "repos/$repo/deployments?per_page=100" --jq \
+  '[.[] | select(.creator.login == "mintlify[bot]")] | first | select(. != null) | .ref')"; then
+  if [ "$deployed_ref" = live ]; then
+    ok "Mintlify's newest deployment is of live"
+  elif [ -z "$deployed_ref" ]; then
+    problem "Mintlify has no deployment on GitHub, so the branch it publishes is unknown"
+  else
+    problem "Mintlify's newest deployment is of $deployed_ref, not live: Mintlify still publishes $deployed_ref"
+  fi
+else
+  problem "could not read the repo's deployments"
+fi
+
+# 4. Merging to main does not publish ------------------------------------------
 
 if main_sha="$(gh api "repos/$repo/branches/main" --jq '.commit.sha')"; then
   main_deployment="$(mintlify_deployment "$main_sha")"

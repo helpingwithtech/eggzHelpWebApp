@@ -9,12 +9,13 @@
 #
 # What it checks, and why:
 #   1. A ruleset on `live` stops deletion and force pushes and lets nothing
-#      but a deploy key move the branch (no bypass for repository admins).
+#      but a deploy key move the branch (no bypass for repository admins),
+#      and its exclude list does not match `live`.
 #   2. The commit at the head of `live` has a green "Mintlify Deployment"
 #      check: Mintlify deployed it, so it is what customers see.
-#   3. Mintlify's newest GitHub deployment is of `live`: Mintlify's Git
-#      Settings publish `live`, not `main`. This is what tells the two apart
-#      while they point at the same commit.
+#   3. Mintlify's newest publish to the help site is of `live`, not a pull
+#      request preview: Mintlify's Git Settings publish `live`, not `main`.
+#      This is what tells the two apart while they point at the same commit.
 #   4. When `main` is ahead of `live`, main's head has no "Mintlify
 #      Deployment" check, or only one Mintlify marked skipped ("Skipping
 #      deployment"): merging to `main` did not publish.
@@ -36,17 +37,55 @@ live_ruleset_ok='
   and .bypass_actors[0].actor_type == "DeployKey"
 '
 
+# Whether a ruleset ref pattern matches the ref, the way GitHub matches them:
+# File.fnmatch with File::FNM_PATHNAME, so `*`, `?` and `[...]` match within
+# one part of the ref name and never across `/`, and a `**/` part matches any
+# number of parts, none included. ~ALL matches every branch.
+# https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/creating-rulesets-for-a-repository#using-fnmatch-syntax
+ref_matches() { # ref_matches <pattern> <ref>
+  local pattern="$1" ref="$2"
+  [ "$pattern" = "~ALL" ] && return 0
+  if [ "${pattern:0:3}" = "**/" ]; then
+    ref_matches "${pattern:3}" "$ref" && return 0
+    [[ $ref == */* ]] && ref_matches "$pattern" "${ref#*/}"
+    return
+  fi
+  # shellcheck disable=SC2053 # the part of the pattern is a glob on purpose
+  [[ ${ref%%/*} == ${pattern%%/*} ]] || return 1
+  if [[ $pattern == */* ]] && [[ $ref == */* ]]; then
+    ref_matches "${pattern#*/}" "${ref#*/}"
+  else
+    [[ $pattern != */* ]] && [[ $ref != */* ]]
+  fi
+}
+
+# Whether the ruleset protects live: it is live_ruleset_ok, and no pattern in
+# its exclude list matches refs/heads/live (GitHub does not apply a ruleset to
+# a ref its exclude list matches, whatever its include list says). Says no
+# when GitHub does not answer.
+protects_live() { # protects_live <ruleset id>
+  local verdict pattern
+  {
+    read -r verdict
+    [ "$verdict" = true ] || return 1
+    while IFS= read -r pattern; do
+      ref_matches "$pattern" refs/heads/live && return 1
+    done
+    return 0
+  } <<<"$(gh api "repos/$repo/rulesets/$1" --jq "($live_ruleset_ok), .conditions.ref_name.exclude[]?")"
+}
+
 if ruleset_ids="$(gh api "repos/$repo/rulesets" --jq '.[].id')"; then
   found=""
   for id in $ruleset_ids; do
-    if [ "$(gh api "repos/$repo/rulesets/$id" --jq "$live_ruleset_ok")" = true ]; then
+    if protects_live "$id"; then
       found="$id"
     fi
   done
   if [ -n "$found" ]; then
     ok "ruleset $found protects live: no deletion, no force push, only a deploy key can move it"
   else
-    problem "no active ruleset on live that stops deletion and force pushes and lets only a deploy key move it"
+    problem "no active ruleset applies to live (included, not excluded) that stops deletion and force pushes and lets only a deploy key move it"
   fi
 else
   problem "could not read the repo's rulesets"
@@ -74,20 +113,42 @@ fi
 
 # 3. The branch Mintlify publishes ---------------------------------------------
 
-# Mintlify records a GitHub deployment each time it builds a branch, and GitHub
-# lists them newest first. deployed_ref is the branch of Mintlify's newest
-# one, or empty when Mintlify has none.
-if deployed_ref="$(gh api "repos/$repo/deployments?per_page=100" --jq \
-  '[.[] | select(.creator.login == "mintlify[bot]")] | first | select(. != null) | .ref')"; then
+# Mintlify records a GitHub deployment each time it builds a branch: a publish
+# to the help site, or a pull request preview. The two records are the same
+# ("staging", "Mintlify Preview Deployment"). Only the deployment's status
+# tells them apart: a publish's environment_url is the help site, a preview's
+# is the branch's own preview site, such as
+# https://eggz-docs-bill-capture-formats.mintlify.site (seen on all 252 of
+# this repo's deployments, 2 Dec 2026).
+site_url="https://eggz.ai"
+
+# Prints the branch of Mintlify's newest publish to the help site among its
+# 100 newest deployments (GitHub lists them newest first), or nothing when
+# none of them is a publish. Fails when GitHub does not answer.
+published_ref() {
+  local deployments id ref url
+  deployments="$(gh api "repos/$repo/deployments?per_page=100" --jq \
+    '.[] | select(.creator.login == "mintlify[bot]") | "\(.id) \(.ref)"')" || return 1
+  while read -r id ref; do
+    [ -n "$id" ] || continue
+    url="$(gh api "repos/$repo/deployments/$id/statuses?per_page=1" --jq '.[0].environment_url // ""')" || return 1
+    if [ "$url" = "$site_url" ]; then
+      echo "$ref"
+      return 0
+    fi
+  done <<<"$deployments"
+}
+
+if deployed_ref="$(published_ref)"; then
   if [ "$deployed_ref" = live ]; then
-    ok "Mintlify's newest deployment is of live"
+    ok "Mintlify's newest publish to $site_url is of live"
   elif [ -z "$deployed_ref" ]; then
-    problem "Mintlify has no deployment on GitHub, so the branch it publishes is unknown"
+    problem "Mintlify has no publish to $site_url among its deployments on GitHub, so the branch it publishes is unknown"
   else
-    problem "Mintlify's newest deployment is of $deployed_ref, not live: Mintlify still publishes $deployed_ref"
+    problem "Mintlify's newest publish to $site_url is of $deployed_ref, not live: Mintlify still publishes $deployed_ref"
   fi
 else
-  problem "could not read the repo's deployments"
+  problem "could not read the repo's deployments or their statuses"
 fi
 
 # 4. Merging to main does not publish ------------------------------------------

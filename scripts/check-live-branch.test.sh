@@ -48,12 +48,25 @@ CHECKS_NOT_DEPLOYED='{"total_count":1,"check_runs":[{"name":"mintlify","status":
 CHECKS_SKIPPED='{"total_count":2,"check_runs":[{"name":"mintlify","status":"completed","conclusion":"success","app":{"slug":"github-actions"}},{"name":"Mintlify Deployment","status":"completed","conclusion":"skipped","app":{"slug":"mintlify"},"output":{"title":"Skipping deployment","summary":"No eligible deployments found for changes"}}]}'
 
 # Mintlify's GitHub deployments, newest first as GitHub lists them. Mintlify
-# records one each time it builds a branch (seen on this repo, 2 Dec 2026).
-mintlify_deployment_of() { # mintlify_deployment_of <ref> <created_at> [creator]
-  printf '{"ref":"%s","environment":"staging","description":"Mintlify Preview Deployment","creator":{"login":"%s"},"created_at":"%s"}' "$1" "${3:-mintlify[bot]}" "$2"
+# records one each time it builds a branch, a publish or a pull request
+# preview, and the two records are the same. Only the deployment's status
+# tells them apart: its environment_url is the help site for a publish and
+# the branch's own preview site for a preview (seen on all 252 of this repo's
+# deployments, 2 Dec 2026). A deployment printed here carries its statuses
+# under "_statuses"; deployments() saves them as the answer for that
+# deployment's statuses. Its id comes from created_at, so the deployments in
+# one list need different times.
+deployment_of() { # deployment_of <ref> <created_at> <creator> <environment_url>
+  printf '{"id":%s,"ref":"%s","environment":"staging","description":"Mintlify Preview Deployment","creator":{"login":"%s"},"created_at":"%s","_statuses":[{"state":"success","environment":"staging","description":"Mintlify Preview Deployment","environment_url":"%s"}]}' "${2//[^0-9]/}" "$1" "$3" "$2" "$4"
 }
-DEPLOYMENTS_OF_MAIN="[$(mintlify_deployment_of main 2026-11-30T13:32:58Z)]"
-DEPLOYMENTS_OF_LIVE="[$(mintlify_deployment_of live 2026-12-02T10:00:00Z),$(mintlify_deployment_of main 2026-11-30T13:32:58Z)]"
+mintlify_publish_of() { # mintlify_publish_of <ref> <created_at>
+  deployment_of "$1" "$2" "mintlify[bot]" "https://eggz.ai"
+}
+mintlify_preview_of() { # mintlify_preview_of <ref> <created_at>
+  deployment_of "$1" "$2" "mintlify[bot]" "https://eggz-${1//\//-}.mintlify.site"
+}
+DEPLOYMENTS_OF_MAIN="[$(mintlify_publish_of main 2026-11-30T13:32:58Z)]"
+DEPLOYMENTS_OF_LIVE="[$(mintlify_publish_of live 2026-12-02T10:00:00Z),$(mintlify_publish_of main 2026-11-30T13:32:58Z)]"
 
 # --- helpers -----------------------------------------------------------------
 
@@ -75,7 +88,13 @@ rulesets() { # rulesets <ruleset json>...
 }
 branch() { answer "repos/$repo/branches/$1" "{\"name\":\"$1\",\"commit\":{\"sha\":\"$2\"}}"; }
 checks() { answer "repos/$repo/commits/$1/check-runs" "$2"; }
-deployments() { answer "repos/$repo/deployments" "$1"; }
+deployments() { # deployments <deployments json>
+  local d
+  answer "repos/$repo/deployments" "$(jq -c 'map(del(._statuses))' <<<"$1")"
+  while IFS= read -r d; do
+    answer "repos/$repo/deployments/$(jq -r .id <<<"$d")/statuses" "$(jq -c ._statuses <<<"$d")"
+  done < <(jq -c '.[] | select(has("_statuses"))' <<<"$1")
+}
 
 passed=0
 failed=0
@@ -126,7 +145,7 @@ rulesets "$MAIN_RULESET" "$LIVE_RULESET"
 branch main "$OLD_SHA"
 branch live "$OLD_SHA"
 checks "$OLD_SHA" "$CHECKS_DEPLOYED"
-deployments "[$(mintlify_deployment_of live 2026-12-02T10:00:00Z helpingwithtech),$(mintlify_deployment_of main 2026-11-30T13:32:58Z)]"
+deployments "[$(deployment_of live 2026-12-02T10:00:00Z helpingwithtech https://eggz.ai),$(mintlify_publish_of main 2026-11-30T13:32:58Z)]"
 expect fail "the newest deployment of live was not made by Mintlify, whose newest is still of main"
 
 new_case no-mintlify-deployment
@@ -245,6 +264,65 @@ branch live "$OLD_SHA"
 checks "$OLD_SHA" "$CHECKS_DEPLOYED"
 deployments "$DEPLOYMENTS_OF_LIVE"
 expect fail "the checks on main's new head could not be read"
+
+new_case preview-after-switch
+rulesets "$MAIN_RULESET" "$LIVE_RULESET"
+branch main "$OLD_SHA"
+branch live "$OLD_SHA"
+checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+deployments "[$(mintlify_preview_of docs/some-preview 2026-12-03T10:00:00Z),$(mintlify_publish_of live 2026-12-02T10:00:00Z)]"
+expect pass "after the switch, Mintlify built a pull request preview after its last build of live"
+
+new_case only-previews
+rulesets "$MAIN_RULESET" "$LIVE_RULESET"
+branch main "$OLD_SHA"
+branch live "$OLD_SHA"
+checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+deployments "[$(mintlify_preview_of docs/some-preview 2026-12-03T10:00:00Z),$(mintlify_preview_of live 2026-12-02T10:00:00Z)]"
+expect fail "Mintlify's deployments are all previews, so the branch it publishes is unknown"
+
+# GitHub does not answer for the statuses of Mintlify's newest deployment, so
+# whether it was a publish of main is unknown.
+new_case deployment-statuses-unreadable
+rulesets "$MAIN_RULESET" "$LIVE_RULESET"
+branch main "$OLD_SHA"
+branch live "$OLD_SHA"
+checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+deployments "[$(mintlify_publish_of main 2026-12-03T10:00:00Z | jq -c 'del(._statuses)'),$(mintlify_publish_of live 2026-12-02T10:00:00Z)]"
+expect fail "the statuses of Mintlify's newest deployment could not be read"
+
+new_case live-excluded
+rulesets "$MAIN_RULESET" "$(jq -c '.conditions.ref_name.exclude = ["refs/heads/live"]' <<<"$LIVE_RULESET")"
+branch main "$OLD_SHA"
+branch live "$OLD_SHA"
+checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+deployments "$DEPLOYMENTS_OF_LIVE"
+expect fail "the live ruleset includes and also excludes refs/heads/live, so it does not protect live"
+
+# GitHub matches a ruleset's ref patterns with File.fnmatch and
+# File::FNM_PATHNAME (docs.github.com, "Using fnmatch syntax"): `*`, `?` and
+# `[...]` match within one part of the ref name and never across `/`, and
+# `**/` matches any number of parts, none included.
+switched_with_ruleset live-excluded-by-star '.conditions.ref_name.exclude = ["refs/heads/*"]'
+expect fail "the live ruleset excludes refs/heads/*, which matches live"
+
+switched_with_ruleset live-excluded-by-any-folders '.conditions.ref_name.exclude = ["**/live"]'
+expect fail "the live ruleset excludes **/live, which matches live"
+
+switched_with_ruleset live-excluded-by-no-folders '.conditions.ref_name.exclude = ["refs/heads/**/live"]'
+expect fail "the live ruleset excludes refs/heads/**/live, which matches live"
+
+switched_with_ruleset live-excluded-by-one-character '.conditions.ref_name.exclude = ["refs/heads/l?v[a-e]"]'
+expect fail "the live ruleset excludes refs/heads/l?v[a-e], which matches live"
+
+switched_with_ruleset live-excluded-by-all '.conditions.ref_name.exclude = ["~ALL"]'
+expect fail "the live ruleset excludes every branch"
+
+switched_with_ruleset star-stops-at-slash '.conditions.ref_name.exclude = ["refs/*"]'
+expect pass "the live ruleset excludes refs/*, which does not reach past a slash to live"
+
+switched_with_ruleset other-branches-excluded '.conditions.ref_name.exclude = ["refs/heads/live-*", "~DEFAULT_BRANCH"]'
+expect pass "the live ruleset excludes other branches, not live"
 
 echo
 echo "$passed passed, $failed failed"

@@ -43,6 +43,9 @@ LIVE_RULESET="$(jq -c '. + {id: 2}' "$here/live-branch-ruleset.json")"
 
 CHECKS_DEPLOYED='{"total_count":2,"check_runs":[{"name":"mintlify","status":"completed","conclusion":"success","app":{"slug":"github-actions"}},{"name":"Mintlify Deployment","status":"completed","conclusion":"success","app":{"slug":"mintlify"},"output":{"title":"Deployment Succeeded"}}]}'
 CHECKS_NOT_DEPLOYED='{"total_count":1,"check_runs":[{"name":"mintlify","status":"completed","conclusion":"success","app":{"slug":"github-actions"}}]}'
+# What Mintlify posts on a commit it did not publish (seen on this repo's
+# pull request heads, 2 Dec 2026).
+CHECKS_SKIPPED='{"total_count":2,"check_runs":[{"name":"mintlify","status":"completed","conclusion":"success","app":{"slug":"github-actions"}},{"name":"Mintlify Deployment","status":"completed","conclusion":"skipped","app":{"slug":"mintlify"},"output":{"title":"Skipping deployment","summary":"No eligible deployments found for changes"}}]}'
 
 # --- helpers -----------------------------------------------------------------
 
@@ -103,6 +106,22 @@ branch live "$OLD_SHA"
 checks "$OLD_SHA" "$CHECKS_DEPLOYED"
 checks "$NEW_SHA" "$CHECKS_NOT_DEPLOYED"
 expect pass "a help page merged to main after the switch was not deployed"
+
+new_case merged-after-switch-skipped
+rulesets "$MAIN_RULESET" "$LIVE_RULESET"
+branch main "$NEW_SHA"
+branch live "$OLD_SHA"
+checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+checks "$NEW_SHA" "$CHECKS_SKIPPED"
+expect pass "a merge to main after the switch that Mintlify marked skipped was not deployed"
+
+new_case main-deploy-failed
+rulesets "$MAIN_RULESET" "$LIVE_RULESET"
+branch main "$NEW_SHA"
+branch live "$OLD_SHA"
+checks "$OLD_SHA" "$CHECKS_DEPLOYED"
+checks "$NEW_SHA" "$(jq -c '(.check_runs[] | select(.name == "Mintlify Deployment")) |= (.conclusion = "failure")' <<<"$CHECKS_DEPLOYED")"
+expect fail "Mintlify tried to deploy main's new head (and failed)"
 
 new_case main-still-deploys
 rulesets "$MAIN_RULESET" "$LIVE_RULESET"

@@ -3,9 +3,9 @@
 # branch, so a help page merged to `main` stays off the site until its batch
 # is released. Exits 0 when every line says "ok", 1 otherwise.
 #
-# Run: bash scripts/check-live-branch.sh   (needs `gh` signed in with admin
-# access to the repo, because GitHub shows a ruleset's bypass list only to
-# admins)
+# Run: bash scripts/check-live-branch.sh   (needs `gh` signed in as a repo
+# admin: GitHub returns a ruleset's bypass list only to someone who can edit
+# the ruleset)
 #
 # What it checks, and why:
 #   1. A ruleset on `live` stops deletion and force pushes and lets nothing
@@ -13,7 +13,8 @@
 #   2. The commit at the head of `live` has a green "Mintlify Deployment"
 #      check: Mintlify deployed it, so it is what customers see.
 #   3. When `main` is ahead of `live`, main's head has no "Mintlify
-#      Deployment" check: merging to `main` did not publish.
+#      Deployment" check, or only one Mintlify marked skipped ("Skipping
+#      deployment"): merging to `main` did not publish.
 set -u
 
 repo="${HELP_REPO:-helpingwithtech/eggzHelpWebApp}"
@@ -71,12 +72,13 @@ fi
 # 3. Merging to main does not publish ------------------------------------------
 
 if main_sha="$(gh api "repos/$repo/branches/main" --jq '.commit.sha')"; then
+  main_deployment="$(mintlify_deployment "$main_sha")"
   if [ "$main_sha" = "$live_sha" ]; then
     ok "main's head is the same commit as live's"
-  elif [ -n "$(mintlify_deployment "$main_sha")" ]; then
-    problem "main's head $main_sha has a Mintlify Deployment check: merging to main still publishes"
+  elif [ -z "$main_deployment" ] || [ "$main_deployment" = "completed skipped" ]; then
+    ok "main's head $main_sha was not deployed by Mintlify"
   else
-    ok "main's head $main_sha has no Mintlify Deployment check"
+    problem "main's head $main_sha has a Mintlify Deployment check ($main_deployment): merging to main still publishes"
   fi
 else
   problem "could not read main's head"

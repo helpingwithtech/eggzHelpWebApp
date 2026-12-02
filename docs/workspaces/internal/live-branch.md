@@ -42,11 +42,13 @@ It fails unless all of these are true:
 1. An active ruleset on `refs/heads/live` has the deletion, force push and update rules, and its only
    bypass is a deploy key.
 2. The head of `live` has a green `Mintlify Deployment` check.
-3. When `main` is ahead of `live`, main's head has no `Mintlify Deployment` check.
+3. When `main` is ahead of `live`, main's head has no `Mintlify Deployment` check, or only one that
+   Mintlify marked skipped ("Skipping deployment"). Mintlify posts that skipped check on commits it does
+   not publish, such as pull request heads.
 
 Until `main` moves past `live`, the third line cannot tell `main` and `live` apart, because both point at the same
-commit. The first merge to `main` after the switch is the real proof: main's new head must get no
-`Mintlify Deployment` check.
+commit. The first merge to `main` after the switch is the real proof: main's new head must not get a
+green or running `Mintlify Deployment` check.
 
 ## What changes for Mintlify's own tools
 

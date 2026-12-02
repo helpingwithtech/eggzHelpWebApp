@@ -23,7 +23,6 @@ set -u
 
 repo="${HELP_REPO:-helpingwithtech/eggzHelpWebApp}"
 problems=0
-unused_on_purpose=1
 ok() { echo "ok:   $*"; }
 problem() { echo "FAIL: $*"; problems=$((problems + 1)); }
 
@@ -34,7 +33,7 @@ live_ruleset_ok='
   and .enforcement == "active"
   and any(.conditions.ref_name.include[]; . == "refs/heads/live")
   and ([.rules[].type] | contains(["deletion", "non_fast_forward", "update"]))
-  and (.bypass_actors | length) >= 1
+  and (.bypass_actors | length) == 1
   and .bypass_actors[0].actor_type == "DeployKey"
 '
 

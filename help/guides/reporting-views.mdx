@@ -1,6 +1,6 @@
 ---
 title: "Understanding your three reporting views"
-description: "Switch your dashboard between Billed, Collected, and Outstanding to see what you earned, what reached the bank, and what is still owed. Your data never changes."
+description: "Switch your dashboard between Accrual, Cash, and Outstanding to see what you earned, what reached the bank, and what is still owed. Your data never changes."
 icon: "eye"
 ---
 
@@ -8,8 +8,8 @@ icon: "eye"
 
 At the top of your dashboard, a button shows the view you're on. Click it to pick one of three:
 
-- **Billed (Accrual):** based on invoice date
-- **Collected (Cash):** based on payment date
+- **Accrual:** based on invoice date
+- **Cash:** based on payment date
 - **Outstanding:** invoiced and unpaid
 
 Switching changes every dashboard card at once, so the whole page tells one consistent story. On a phone, the list opens from the bottom of the screen.
@@ -24,12 +24,12 @@ Your dashboard opens on your business's **Accounting method**, set in **Settings
 
 | Accounting method | Dashboard opens on |
 |-------------------|--------------------|
-| **Money in and out (Cash)** | **Collected (Cash)** |
-| **Invoices and bills (Accrual)** | **Billed (Accrual)** |
+| **Cash** | **Cash** |
+| **Accrual** | **Accrual** |
 
-A business that hasn't picked a method opens on **Collected (Cash)**. If you've [pinned a view](#worth-knowing), yours opens on that instead.
+A business that hasn't picked a method opens on **Cash**. If you've [pinned a view](#worth-knowing), yours opens on that instead.
 
-If you only see the documents you captured yourself, a Cash business opens on **Billed (Accrual)** for you. Collected is worked out from the whole business's payments, which you don't see.
+If you only see the documents you captured yourself, a Cash business opens on **Accrual** for you. Collected is worked out from the whole business's payments, which you don't see.
 
 ### A quick example
 
@@ -39,13 +39,13 @@ That single invoice is the same in all three views — you're just looking at it
 
 ## What each view means
 
-### Billed (Accrual)
+### Accrual
 
 What you earned or owed, by the date documents were issued, **whether or not they've been paid**. Invoices and bills count once they're approved, as in Xero: a draft, or one awaiting approval, doesn't count until then. Revenue and spending are both before GST, here and in Collected, as they are in Xero's Profit and Loss. If your business isn't registered for GST, you see the full amounts. This is the view for "how much business did I do this month?"
 
 <Note>Receipts with no transaction date are left out of month totals here until they're dated — see [Receipts without a date](/help/guides/receipt-dates). eggheadz counts them under **Receipts not in any month yet**.</Note>
 
-### Collected (Cash)
+### Cash
 
 Money that actually moved. A payment shows up in the month it arrived, not the month the invoice was raised. **Partial payments count only the portion that was paid**, split between the document and its GST in proportion. As in Billed, the card counts that portion before GST, and the **Total** column in the list behind a month shows what landed in the bank. This is the number owners tend to feel day to day.
 
@@ -109,8 +109,8 @@ Tap a chart to see its details in a tooltip — tap **Show More** inside the too
     They almost never match exactly, and that's expected — it's a question of timing. Billed counts a document in the month it was issued; Collected counts the money in the month it actually arrived. Using the example above: an invoice sent in January but paid in February shows under Billed in January and under Collected in February. Across a full year the totals converge, but in any single month they'll differ by whatever is still waiting to be paid.
   </Accordion>
 
-  <Accordion title="Where does a supplier refund show in Collected view?">
-    In Collected (Cash) view, a refund from a supplier comes off Monthly Spend and the Expense Breakdown alike, so the two cards show the same total. A refund has no category, so it comes off **Uncategorised**, and **Show All Details** lists it as a negative row. If the refunds are bigger than that month's Uncategorised spending, the slice goes below zero.
+  <Accordion title="Where does a supplier refund show in Cash view?">
+    In Cash view, a refund from a supplier comes off Monthly Spend and the Expense Breakdown alike, so the two cards show the same total. A refund has no category, so it comes off **Uncategorised**, and **Show All Details** lists it as a negative row. If the refunds are bigger than that month's Uncategorised spending, the slice goes below zero.
   </Accordion>
 
   <Accordion title="What does 'N with no due date' mean?">

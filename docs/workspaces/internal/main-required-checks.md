@@ -42,13 +42,15 @@ Keep in mind when editing the workflow:
 ## Checking it
 
 ```bash
-bash scripts/check-main-required-checks.sh        # needs gh signed in
-bash scripts/check-main-required-checks.test.sh   # its tests; they fake GitHub's answer
+bash scripts/check-main-required-checks.sh        # needs gh signed in as a repo admin, and ruby
+bash scripts/check-main-required-checks.test.sh   # its tests; they fake GitHub's answers
 ```
 
-The script reads the rules GitHub applies to `main` (`gh api repos/helpingwithtech/eggzHelpWebApp/rules/branches/main`)
-and the workflow file, and fails unless `main` requires a pull request, blocks force pushes and deletion,
-and requires `mintlify` from GitHub Actions, and the workflow runs on every pull request.
+The script reads the rules GitHub applies to `main` (`gh api repos/helpingwithtech/eggzHelpWebApp/rules/branches/main`),
+the ruleset that requires the check, and the workflow file. It fails unless `main` requires a pull
+request, blocks force pushes and deletion, and requires `mintlify` from GitHub Actions; nobody can skip
+that ruleset (GitHub shows the bypass list only to a repo admin); and the workflow's `pull_request`
+trigger has no filter at all (no paths, branches or types), read as YAML.
 
 ## When a pull request says merging is blocked
 

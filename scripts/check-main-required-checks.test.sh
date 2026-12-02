@@ -18,6 +18,7 @@ trap 'rm -rf "$work"' EXIT
 
 # Stand-in for `gh api <path> [--jq <expr>]`: prints the answer saved for
 # <path>, or fails like gh does on a 404.
+RULESET_ID=27448097
 mkdir -p "$work/bin"
 cat > "$work/bin/gh" <<'FAKE'
 #!/usr/bin/env bash
@@ -37,8 +38,19 @@ chmod +x "$work/bin/gh"
 # main, one entry per rule. GitHub adds where each rule came from; the check
 # reads only type and parameters.
 rules_of() { # rules_of <ruleset json>
-  jq -c '[.rules[] | . + {ruleset_source_type: "Repository", ruleset_source: "helpingwithtech/eggzHelpWebApp", ruleset_id: 27448097}]' <<<"$1"
+  jq -c --argjson id "$RULESET_ID" '[.rules[] | . + {ruleset_source_type: "Repository", ruleset_source: "helpingwithtech/eggzHelpWebApp", ruleset_id: $id}]' <<<"$1"
 }
+
+# What `gh api repos/<repo>/rulesets/<id>` answers for the ruleset on main
+# from scripts/main-branch-ruleset.json. GitHub adds the id and other fields;
+# the check reads only bypass_actors.
+RULESET_AFTER="$(jq -c --argjson id "$RULESET_ID" '. + {id: $id}' "$here/main-branch-ruleset.json")"
+
+# The same, with repository admins allowed to skip it.
+RULESET_ADMIN_BYPASS="$(jq -c '.bypass_actors = [{actor_id: 5, actor_type: "RepositoryRole", bypass_mode: "always"}]' <<<"$RULESET_AFTER")"
+
+# What GitHub answers someone who cannot edit the ruleset: no bypass list.
+RULESET_NO_BYPASS_LIST="$(jq -c 'del(.bypass_actors)' <<<"$RULESET_AFTER")"
 
 # The ruleset on main as it was before this change (read 3 Dec 2026): a pull
 # request, no force push, no deletion, and no required check.
@@ -97,6 +109,69 @@ jobs:
 YAML
 }
 
+# A paths filter written as a YAML inline mapping, after a comment at the
+# trigger's own indent.
+workflow_with_inline_paths() {
+  cat <<'YAML'
+name: Validate docs
+
+on:
+  # pull requests
+  pull_request: { paths: ["help/**"] }
+  push:
+    branches: [main]
+
+jobs:
+  mintlify:
+    runs-on: ubuntu-latest
+YAML
+}
+
+workflow_with_branches_ignore() {
+  cat <<'YAML'
+name: Validate docs
+
+on:
+  pull_request:
+    branches-ignore: [main]
+  push:
+    branches: [main]
+
+jobs:
+  mintlify:
+    runs-on: ubuntu-latest
+YAML
+}
+
+workflow_with_types() {
+  cat <<'YAML'
+name: Validate docs
+
+on:
+  pull_request:
+    types: [opened]
+  push:
+    branches: [main]
+
+jobs:
+  mintlify:
+    runs-on: ubuntu-latest
+YAML
+}
+
+# The short list form runs on every pull request.
+workflow_as_list() {
+  cat <<'YAML'
+name: Validate docs
+
+on: [pull_request, push]
+
+jobs:
+  mintlify:
+    runs-on: ubuntu-latest
+YAML
+}
+
 workflow_without_pull_request() {
   cat <<'YAML'
 name: Validate docs
@@ -114,10 +189,14 @@ YAML
 # --- helpers -----------------------------------------------------------------
 
 case_dir=""
-new_case() { # new_case <name> <rules json>
+answer() { # answer <api path> <json>
+  printf '%s' "$2" > "$case_dir/$(printf '%s' "$1" | tr '/' '_').json"
+}
+new_case() { # new_case <name> <rules json> [<ruleset json>]
   case_dir="$work/case-$1"
   mkdir -p "$case_dir"
-  printf '%s' "$2" > "$case_dir/$(printf '%s' "repos/$repo/rules/branches/main" | tr '/' '_').json"
+  answer "repos/$repo/rules/branches/main" "$2"
+  answer "repos/$repo/rulesets/$RULESET_ID" "${3:-$RULESET_AFTER}"
 }
 
 failures=0
@@ -139,6 +218,10 @@ expect() { # expect <pass|fail> <description> <workflow file>
 
 workflow_with_paths > "$work/with-paths.yml"
 workflow_with_paths_ignore > "$work/with-paths-ignore.yml"
+workflow_with_inline_paths > "$work/with-inline-paths.yml"
+workflow_with_branches_ignore > "$work/with-branches-ignore.yml"
+workflow_with_types > "$work/with-types.yml"
+workflow_as_list > "$work/as-list.yml"
 workflow_without_pull_request > "$work/without-pull-request.yml"
 
 new_case before "$RULES_BEFORE"
@@ -162,8 +245,26 @@ expect fail "pull requests run the check only when they change listed paths" "$w
 new_case paths-ignore "$RULES_AFTER"
 expect fail "pull requests that change only ignored paths skip the check" "$work/with-paths-ignore.yml"
 
+new_case inline-paths "$RULES_AFTER"
+expect fail "a paths filter written inline, after a comment" "$work/with-inline-paths.yml"
+
+new_case branches-ignore "$RULES_AFTER"
+expect fail "pull requests into main skip the check" "$work/with-branches-ignore.yml"
+
+new_case types "$RULES_AFTER"
+expect fail "pull requests run the check only when opened, not on later pushes" "$work/with-types.yml"
+
+new_case as-list "$RULES_AFTER"
+expect pass "the workflow lists pull_request with no filter" "$work/as-list.yml"
+
 new_case no-pull-request-trigger "$RULES_AFTER"
 expect fail "the workflow does not run on pull requests at all" "$work/without-pull-request.yml"
+
+new_case admin-bypass "$RULES_AFTER" "$RULESET_ADMIN_BYPASS"
+expect fail "repository admins can skip the ruleset that requires the check" "$WORKFLOW_NOW"
+
+new_case no-bypass-list "$RULES_AFTER" "$RULESET_NO_BYPASS_LIST"
+expect fail "GitHub does not show who can skip the ruleset" "$WORKFLOW_NOW"
 
 case_dir="$work/case-no-answer"
 mkdir -p "$case_dir"

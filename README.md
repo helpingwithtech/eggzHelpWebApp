@@ -32,7 +32,14 @@ View your local preview at `http://localhost:3000`.
 
 Merging to `main` does not publish. The live help site at eggz.ai/help is built from the `live` branch, and Mintlify publishes every push to `live`. The help release moves `live` when a batch is released; the ruleset on `live` lets only a deploy key push to it. A page merged to `main` stays off the live site until its batch is released.
 
-`bash scripts/check-live-branch.sh` checks that this still holds. The branch, the Mintlify setting, the ruleset on `live` and the check are described in [`docs/workspaces/internal/live-branch.md`](docs/workspaces/internal/live-branch.md).
+The staging copy shows the last cut batch, so a batch's help pages can be read before the batch is released. It is a second Mintlify project that publishes the `staging` branch to its own `.mintlify.site` address, and only members of the Mintlify organization can read it. The batch cut moves `staging`; the ruleset on `staging` stops anyone deleting or force pushing it. The staging address is on that project's Domain setup page in the Mintlify dashboard.
+
+Where to check help pages:
+
+- Before the cut: from help `main`, run `mint dev` and open `http://localhost:3000/help/...` in real Chrome.
+- After the cut: on the staging address, in real Chrome, signed in to Mintlify with the agent login.
+
+`bash scripts/check-live-branch.sh` checks that this still holds. The branch, the Mintlify setting, the ruleset on `live` and the check are described in [`docs/workspaces/internal/live-branch.md`](docs/workspaces/internal/live-branch.md); the staging copy in [`docs/workspaces/internal/staging-copy.md`](docs/workspaces/internal/staging-copy.md).
 
 ## Need help?
 

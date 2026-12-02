@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Checks that the live help site (eggz.ai/help) publishes only from the `live`
 # branch, so a help page merged to `main` stays off the site until its batch
-# is released. Exits 0 when every line says "ok", 1 otherwise.
+# is released, and that the staging copy of the help site shows the `staging`
+# branch, the last cut batch. Exits 0 when every line says "ok", 1 otherwise.
 #
 # Run: bash scripts/check-live-branch.sh   (needs `gh` signed in as a repo
 # admin: GitHub returns a ruleset's bypass list only to someone who can edit
@@ -19,6 +20,11 @@
 #   4. When `main` is ahead of `live`, main's head has no "Mintlify
 #      Deployment" check, or only one Mintlify marked skipped ("Skipping
 #      deployment"): merging to `main` did not publish.
+#   5. A ruleset on `staging` stops deletion and force pushes for everyone (no
+#      bypass), and its exclude list does not match `staging`.
+#   6. `staging` exists, and the staging copy's newest build of it (a Mintlify
+#      deployment of `staging` to a .mintlify.site address) is of its head and
+#      succeeded: the staging copy shows what `staging` holds.
 set -u
 
 repo="${HELP_REPO:-helpingwithtech/eggzHelpWebApp}"
@@ -59,29 +65,36 @@ ref_matches() { # ref_matches <pattern> <ref>
   fi
 }
 
-# Whether the ruleset protects live: it is live_ruleset_ok, and no pattern in
-# its exclude list matches refs/heads/live (GitHub does not apply a ruleset to
-# a ref its exclude list matches, whatever its include list says). Says no
+# Whether the ruleset protects the ref: the jq verdict on it is true, and no
+# pattern in its exclude list matches the ref (GitHub does not apply a ruleset
+# to a ref its exclude list matches, whatever its include list says). Says no
 # when GitHub does not answer.
-protects_live() { # protects_live <ruleset id>
+protects() { # protects <ruleset id> <ref> <jq verdict>
   local verdict pattern
   {
     read -r verdict
     [ "$verdict" = true ] || return 1
     while IFS= read -r pattern; do
-      ref_matches "$pattern" refs/heads/live && return 1
+      ref_matches "$pattern" "$2" && return 1
     done
     return 0
-  } <<<"$(gh api "repos/$repo/rulesets/$1" --jq "($live_ruleset_ok), .conditions.ref_name.exclude[]?")"
+  } <<<"$(gh api "repos/$repo/rulesets/$1" --jq "($3), .conditions.ref_name.exclude[]?")"
 }
 
-if ruleset_ids="$(gh api "repos/$repo/rulesets" --jq '.[].id')"; then
-  found=""
-  for id in $ruleset_ids; do
-    if protects_live "$id"; then
+# Prints the id of a ruleset that protects the ref (see protects), or nothing
+# when none does. Fails when GitHub does not list the repo's rulesets.
+ruleset_protecting() { # ruleset_protecting <ref> <jq verdict>
+  local ids id found=""
+  ids="$(gh api "repos/$repo/rulesets" --jq '.[].id')" || return 1
+  for id in $ids; do
+    if protects "$id" "$1" "$2"; then
       found="$id"
     fi
   done
+  echo "$found"
+}
+
+if found="$(ruleset_protecting refs/heads/live "$live_ruleset_ok")"; then
   if [ -n "$found" ]; then
     ok "ruleset $found protects live: no deletion, no force push, only a deploy key can move it"
   else
@@ -165,6 +178,73 @@ if main_sha="$(gh api "repos/$repo/branches/main" --jq '.commit.sha')"; then
   fi
 else
   problem "could not read main's head"
+fi
+
+# 5. The staging ruleset ---------------------------------------------------------
+
+# No bypass at all: GitHub lists the bypass actors only to someone who can
+# edit the ruleset, so a missing list is not an empty one.
+staging_ruleset_ok='
+  .target == "branch"
+  and .enforcement == "active"
+  and any(.conditions.ref_name.include[]; . == "refs/heads/staging")
+  and ([.rules[].type] | contains(["deletion", "non_fast_forward"]))
+  and (.bypass_actors | type) == "array"
+  and (.bypass_actors | length) == 0
+'
+
+if found="$(ruleset_protecting refs/heads/staging "$staging_ruleset_ok")"; then
+  if [ -n "$found" ]; then
+    ok "ruleset $found protects staging: no one can delete or force push it"
+  else
+    problem "no active ruleset applies to staging (included, not excluded) that stops deletion and force pushes for everyone"
+  fi
+else
+  problem "could not read the repo's rulesets"
+fi
+
+# 6. What the staging copy built -----------------------------------------------
+
+# The staging copy is a second Mintlify project that publishes `staging` to its
+# own .mintlify.site address. Its builds are Mintlify deployments of staging
+# whose status points at that address; a publish of staging to the help site
+# is not the staging copy.
+staging_site_pattern='^https://[a-z0-9-]+\.mintlify\.site(/.*)?$'
+
+# Prints "<sha> <state> <address>" of the staging copy's newest build of
+# staging among Mintlify's 100 newest deployments of staging, or nothing when
+# there is none. Fails when GitHub does not answer.
+staging_build() {
+  local deployments id sha status
+  deployments="$(gh api "repos/$repo/deployments?ref=staging&per_page=100" --jq \
+    '.[] | select(.creator.login == "mintlify[bot]" and .ref == "staging") | "\(.id) \(.sha)"')" || return 1
+  while read -r id sha; do
+    [ -n "$id" ] || continue
+    status="$(gh api "repos/$repo/deployments/$id/statuses?per_page=1" --jq '.[0] | "\(.state) \(.environment_url // "")"')" || return 1
+    if [[ ${status#* } =~ $staging_site_pattern ]]; then
+      echo "$sha $status"
+      return 0
+    fi
+  done <<<"$deployments"
+}
+
+if staging_sha="$(gh api "repos/$repo/branches/staging" --jq '.commit.sha' 2>/dev/null)"; then
+  if ! build="$(staging_build)"; then
+    problem "could not read the repo's deployments of staging or their statuses"
+  elif [ -z "$build" ]; then
+    problem "the staging copy has never built staging: Mintlify has no deployment of staging to a .mintlify.site address"
+  else
+    read -r built_sha state address <<<"$build"
+    if [ "$built_sha" != "$staging_sha" ]; then
+      problem "the staging copy's newest build of staging is of $built_sha, not staging's head $staging_sha"
+    elif [ "$state" != success ]; then
+      problem "the staging copy's newest build of staging's head $staging_sha is $state, not success"
+    else
+      ok "the staging copy at $address built staging's head $staging_sha"
+    fi
+  fi
+else
+  problem "there is no staging branch"
 fi
 
 [ "$problems" -eq 0 ]

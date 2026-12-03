@@ -1,6 +1,6 @@
 ---
 title: "How Xero receipts become expenses"
-description: "eggz turns each Xero receipt into an expense, or keeps it as proof of payment on a bill, so the same purchase is never counted twice."
+description: "eggz turns each Xero receipt into an expense, or keeps it as proof of payment on a bill, so the same purchase is never included twice."
 icon: "link"
 ---
 
@@ -10,7 +10,7 @@ When you capture a receipt, eggz treats it as evidence that a purchase happened.
 
 There are two outcomes:
 
-- **It becomes proof of payment on an existing bill.** If the same purchase is already in eggz as a bill from that supplier, the receipt is kept on that bill as proof you paid it. Nothing is counted twice, because the bill already carries the amount.
+- **It becomes proof of payment on an existing bill.** If the same purchase is already in eggz as a bill from that supplier, the receipt is kept on that bill as proof you paid it. Nothing is included twice, because the bill already carries the amount.
 - **It becomes an expense.** If there's no matching bill, the receipt becomes an expense in your reports.
 
 ### How eggz decides
@@ -21,19 +21,19 @@ eggz looks for a bill from the **same supplier**, for the **same amount**, aroun
 
 ## Two documents, one purchase
 
-The same purchase often reaches eggz twice: a supplier emails you an invoice, and later you photograph the payment receipt. Or the invoice arrives by [email-in](/help/guides/email-in) while you upload the receipt by hand. To eggz these are not two expenses. They are two documents for **the same purchase**, and eggz **combines** them so the purchase is counted once.
+The same purchase often reaches eggz twice: a supplier emails you an invoice, and later you photograph the payment receipt. Or the invoice arrives by [email-in](/help/guides/email-in) while you upload the receipt by hand. To eggz these are not two expenses. They are two documents for **the same purchase**, and eggz **combines** them so the purchase is included once.
 
 A combined pair shows as one purchase. One document is the **Main record** (usually the invoice) and carries the amount; the other is kept alongside it as evidence. Both files stay openable, and you can undo the combination at any time with **Separate**.
 
 ### When eggz is sure
 
-If two documents clearly describe the same purchase, eggz combines them for you. On the main document's page you'll see a **Same purchase** card saying *"Combined — counted once. Both files are kept and open below."*, with a **Separate** button right there if eggz got it wrong.
+If two documents clearly describe the same purchase, eggz combines them for you. On the main document's page you'll see a **Same purchase** card saying *"Combined and included once. Both files are kept and open below."*, with a **Separate** button right there if eggz got it wrong.
 
 ### When eggz asks first
 
 When the match is likely but not certain, eggz proposes instead of deciding. A **"Looks like the same purchase"** card shows both documents side by side, with a plain line explaining what they share, such as *Same supplier · same amount · same date*. You choose:
 
-- **Yes, same purchase** combines them. A toast confirms *"Combined — counted once."*
+- **Yes, same purchase** combines them. A toast confirms *"Combined and included once."*
 - **No, keep separate** leaves them as two records. That answer is remembered, so the suggestion doesn't come back.
 
 If neither document is obviously the main one, the card asks you to pick first: *"Choose which document is the main record before combining."* Click **Make this the main record** on the one that should carry the amount.
@@ -44,11 +44,11 @@ Two documents with the same supplier, amount and printed date but different refe
 
 ### Proof of payment arrived
 
-There's one special case. When a receipt matches an invoice that's still marked unpaid, the card is headed **"Proof of payment arrived"** and explains: *"Looks like proof you paid \{supplier\}. Combining keeps both files, marks the invoice paid, and counts it once."* The button reads **Yes, attach proof of payment**, and answering yes does exactly what the card promises, including marking the invoice paid. The toast confirms *"Combined — marked paid."*
+There's one special case. When a receipt matches an invoice that's still marked unpaid, the card is headed **"Proof of payment arrived"** and explains: *"Looks like proof you paid \{supplier\}. Combining keeps both files, marks the invoice paid, and includes it once."* The button reads **Yes, attach proof of payment**, and answering yes does exactly what the card promises, including marking the invoice paid. The toast confirms *"Combined — marked paid."*
 
 ### Combining by hand
 
-You can also combine two documents yourself. On any receipt, open the **More actions** menu (**⋯**) and choose **Combine with another document…**. The **Same purchase?** dialog lets you pick the other document; eggz combines them and counts the purchase once. You can separate them again anytime. (Combining is an admin action, so the menu item only appears for admins.)
+You can also combine two documents yourself. On any receipt, open the **More actions** menu (**⋯**) and choose **Combine with another document…**. The **Same purchase?** dialog lets you pick the other document; eggz combines them and includes the purchase once. You can separate them again anytime. (Combining is an admin action, so the menu item only appears for admins.)
 
 ### Separating
 
@@ -70,10 +70,10 @@ The **Process** panel names the receipt's stage and explains it in a line:
 | **Out of documents** | Your workspace had no documents left when processing was attempted, so it's held. **Upgrade your plan** or buy a pack, then press **Try again**. |
 | **Needs review** | Something's missing before it can be recorded. A chip shows what: **No date**, **No amount**, **No supplier**, **No currency** or **No exchange rate**. For **No currency**, pick the currency in the **Currency** list on the page. For **No exchange rate**, press **Edit rate** under the converted amount and enter the rate or the amount in your own currency. (On the Receipts list, a missing date shows as a **Needs date** chip in the Transaction date column — see [Receipts without a date](/help/guides/receipt-dates).) |
 | **Needs a decision** | eggz needs you to choose how to record it: it's proof of payment for a bill, or its own expense. |
-| **Looks like a bill** | An invoice still to be paid. It isn't counted until you record it. |
+| **Looks like a bill** | An invoice still to be paid. It isn't included until you record it. |
 | **Expense** | Recorded as its own expense. |
-| **Proof of payment** | Attached to a bill as proof of payment. The bill carries the amount, so the purchase is counted once, not twice. |
-| **Combined** | Combined with another document as the same purchase. The main document carries the amount, so it's counted once, not twice. |
+| **Proof of payment** | Attached to a bill as proof of payment. The bill carries the amount, so the purchase is included once, not twice. |
+| **Combined** | Combined with another document as the same purchase. The main document carries the amount, so it's included once, not twice. |
 | **Published to Xero** | Sent to Xero. |
 | **Waiting for approval** | The receipt came from someone whose only role is Expenses. An admin or accountant approves it before it can go to Xero. See [Approving receipts from the Expenses role](/help/guides/team-receipt-approval). |
 | **Sent back** | An approver sent it back with a reason. Edit the receipt and it goes for approval again. |
@@ -89,9 +89,9 @@ The button at the top of the page matches the stage:
 
 ### Attaching proof of payment to a bill
 
-Choosing **Attach as proof of payment…** opens a dialog headed **Proof of payment for a bill?**. Pick the bill this receipt pays: search by merchant or reference, and any bill whose total matches the receipt is flagged **Matches amount** and floated to the top, so the likely one is right there. Pick it and a toast confirms *"Attached as proof of payment — counted once."*
+Choosing **Attach as proof of payment…** opens a dialog headed **Proof of payment for a bill?**. Pick the bill this receipt pays: search by merchant or reference, and any bill whose total matches the receipt is flagged **Matches amount** and floated to the top, so the likely one is right there. Pick it and a toast confirms *"Attached as proof of payment and included once."*
 
-<Note>Attaching never counts the money twice. The bill carries the amount, and the receipt rides along as evidence.</Note>
+<Note>Attaching never includes the money twice. The bill carries the amount, and the receipt rides along as evidence.</Note>
 
 ### Checking the figures — GST first
 
@@ -117,9 +117,9 @@ When eggz reads an invoice that's still to be paid, the receipt's stage is **Loo
 
 ### This is actually a bill
 
-Sometimes what eggz recorded as an expense is really a bill: money you still owe, not money already spent. Click **This is actually a bill** and eggz records it as a draft bill. Once you [approve the bill](/help/guides/expenses#approve-a-captured-bill), it counts as a bill to pay, once.
+Sometimes what eggz recorded as an expense is really a bill: money you still owe, not money already spent. Click **This is actually a bill** and eggz records it as a draft bill. Once you [approve the bill](/help/guides/expenses#approve-a-captured-bill), it's included as a bill to pay, once.
 
-If a matching bill already exists, an orange note headed **"This purchase may already be a bill"** warns that a second bill would count the same purchase twice. If the document itself looks like proof the payment was made, a note headed **"This looks like proof of payment"** points out that turning it into an unpaid bill may misstate what's outstanding. Either way the choice stays yours: **Create the bill anyway** or **Keep as expense**.
+If a matching bill already exists, an orange note headed **"This purchase may already be a bill"** warns that a second bill would include the same purchase twice. If the document itself looks like proof the payment was made, a note headed **"This looks like proof of payment"** points out that turning it into an unpaid bill may misstate what's outstanding. Either way the choice stays yours: **Create the bill anyway** or **Keep as expense**.
 
 Changed your mind afterwards? Click **Undo — restore as its own expense** and the receipt goes back to being an expense. If the bill you created has since had activity, such as a payment, eggz keeps the bill and tells you so.
 

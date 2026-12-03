@@ -12,7 +12,7 @@ eggz uses AI to automatically extract data from your receipts and bills. Upload 
 
 | Format | Extensions | Notes |
 |--------|-----------|-------|
-| PDF | `.pdf` | Single and multi-page supported. A multi-page PDF is one upload and uses one document credit. |
+| PDF | `.pdf` | Single and multi-page supported. A multi-page PDF is one upload and uses one document. |
 | JPEG | `.jpg`, `.jpeg` | Photos of receipts work well |
 | PNG | `.png` | Screenshots and scanned documents |
 | WebP | `.webp` | Compressed web images |
@@ -78,7 +78,7 @@ If you use **eggz Tab Manager & Bill Capture** with a [connected eggz account](/
 - **File the bill on this page**, or **Save to eggz** on the banner that appears when a page holds a bill. A PDF is sent as the original file, not a picture. See [Capture bills from any page](/help/unscrambled-tabs/capture-bills).
 - **Collect a whole billing page** — three or more documents on one page becomes a single approval, and anything eggz already holds is skipped. See [Collect every bill on a page](/help/unscrambled-tabs/collect-bills).
 
-Extension uploads use the **same document credits and pipeline** as the dashboard. Files appear in eggz like any other upload, and extraction starts automatically.
+Extension uploads go through the **same pipeline** as the dashboard and use the same documents. Files appear in eggz like any other upload, and extraction starts automatically.
 
 <Tip>Don't have it yet? [Add eggz Tab Manager & Bill Capture](https://chromewebstore.google.com/detail/eggz-tab-manager-bill-cap/gfjdjhpcemmakhoaggnihfcohkmfcfcc). It's free, and it can even [capture bills from any page](/help/unscrambled-tabs/capture-bills) you're browsing.</Tip>
 
@@ -146,9 +146,9 @@ Packs are sold on every plan except Scale. Scale's documents are unlimited, so t
 - **Packs run from 100 to 10,000 documents.** A pack of 100 to 499 documents costs A\$0.40 a document. From 500 documents, it's A\$0.30 a document.
 - **Repeating packs come in blocks of 100 documents**, at A\$0.30 a document billed monthly or A\$0.15 a document billed yearly.
 
-### How document credits are counted {#how-document-credits-are-counted}
+### What uses a document {#what-uses-a-document}
 
-- **One document, one credit.** eggz charges one document credit for each document it processes, however many pages it has. A 3-page PDF is one document and uses one credit, not three. Only documents eggz successfully processes count towards your usage.
+- **One upload, one document.** Each upload uses one document, however many pages it has. A 3-page PDF uses one document, not three. An upload eggz fails to process doesn't use one.
 - **A file eggz already holds is not charged again.** Drop, pick or capture a file eggz already has, byte for byte, and eggz says *receipt.pdf is already in eggz.* instead of processing it, even when you're out of documents. When eggz Tab Manager & Bill Capture [collects the invoices or receipts listed on a page](/help/unscrambled-tabs/collect-bills), it also recognises documents it already holds from that same website, and the approval card tells you the split before you decide, as *3 new, 51 you already have*. A new copy whose bytes differ, such as a fresh **Take a screenshot** or a PDF the website makes again, is a new document and counts.
 
 ## Troubleshooting
@@ -175,15 +175,15 @@ Packs are sold on every plan except Scale. Scale's documents are unlimited, so t
   <Accordion title="I've hit my document limit">
     Your plan has a document allowance. If you run out part-way through a drop, the eggheadz panel shows a card saying how many of your files are waiting. The waiting files stay in the page. Add documents by upgrading from **Settings > Billing** or buying a [document pack](#document-packs), then press **Collect the remaining N** to send them on. On Solo, Growth and Business (billed monthly or yearly, the allowance refills every month either way), you can also wait for the refill. On Free the allowance does not refill, so upgrading or buying a pack is the way to process more.
 
-    With no plan documents left, eggz reads up to 50 documents a day without using credits, shared between uploads and email. After that allowance is used, an arriving document, by email for example, is kept as a receipt with the status **Out of documents**. Its page offers **Upgrade your plan**, and **Try again** reads it once you have documents.
+    With no plan documents left, eggz still reads up to 50 documents a day free of charge, shared between uploads and email. After that allowance is used, an arriving document, by email for example, is kept as a receipt with the status **Out of documents**. Its page offers **Upgrade your plan**, and **Try again** reads it once you have documents.
   </Accordion>
 
-  <Accordion title="Does a multi-page PDF use more than one credit?">
-    No. One document is one document credit, however many pages it has. See [How document credits are counted](#how-document-credits-are-counted).
+  <Accordion title="Does a multi-page PDF use more than one document?">
+    No. A multi-page PDF uses one document, however many pages it has. See [What uses a document](#what-uses-a-document).
   </Accordion>
 
   <Accordion title="Am I charged again for a document eggz already has?">
-    Not for the same file. eggz recognises a file it already holds, byte for byte, however it arrives, and tells you it's already in eggz. A [collect](/help/unscrambled-tabs/collect-bills) also skips documents eggz already holds from the same website. A new copy whose bytes differ, such as a fresh tab screenshot, is processed as a new document and counts. See [How document credits are counted](#how-document-credits-are-counted).
+    Not for the same file. eggz recognises a file it already holds, byte for byte, however it arrives, and tells you it's already in eggz. A [collect](/help/unscrambled-tabs/collect-bills) also skips documents eggz already holds from the same website. A new copy whose bytes differ, such as a fresh tab screenshot, is processed as a new document and counts. See [What uses a document](#what-uses-a-document).
   </Accordion>
 
   <Accordion title="I can't publish to Xero">

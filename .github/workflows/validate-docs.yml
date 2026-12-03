@@ -39,3 +39,8 @@ jobs:
             fi
           done < <(find help -name '*.mdx' -type f)
           exit $missing
+
+      # The check that proves .mintignore keeps internal docs off the help
+      # site runs against a live site, so here only its own tests run.
+      - name: Internal docs check tests
+        run: bash scripts/check-internal-docs-hidden.test.sh

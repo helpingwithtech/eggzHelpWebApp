@@ -1,0 +1,11 @@
+# Files Mintlify leaves out of the help site. Same syntax as .gitignore:
+# https://www.mintlify.com/docs/organize/mintignore
+# Only help/ holds pages for customers. Everything below is for the team and
+# its agents: it stays in the repo and is never published, not even at an
+# address left out of the navigation.
+# Check: bash scripts/check-internal-docs-hidden.sh <site address>
+
+/AGENTS.md
+/CLAUDE.md
+/CONTEXT.md
+/docs/

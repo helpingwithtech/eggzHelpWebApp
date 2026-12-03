@@ -41,7 +41,7 @@ passed=0
 failed=0
 answers="$work/answers"
 
-new_case() { : > "$answers"; unset FAKE_SITE_DOWN; }
+new_case() { : > "$answers"; unset FAKE_SITE_DOWN GIT_DIR; }
 answer() { echo "$1 $2" >> "$answers"; } # answer <path> <status>
 
 expect() { # expect pass|fail <description> [check arguments...]
@@ -99,6 +99,14 @@ new_case
 FAKE_SITE_DOWN=1
 export FAKE_SITE_DOWN
 expect fail "nothing answers at the site address" "$site"
+
+# The check lists the pages to ask for from git. Outside a git checkout (an
+# unpacked download of the repo) git lists nothing, and a check that asked the
+# site about no pages must not pass.
+new_case
+GIT_DIR="$work/not-a-git-checkout"
+export GIT_DIR
+expect fail "outside a git checkout, where there are no pages to check" "$site"
 
 new_case
 expect fail "no site address given"

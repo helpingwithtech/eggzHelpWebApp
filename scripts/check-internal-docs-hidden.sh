@@ -29,6 +29,13 @@ site="${site%/}"
 
 cd "$(dirname "$0")/.." || exit 2
 
+# The pages to check are listed from git. Outside a git checkout git lists
+# none, and a check that asked the site about no pages must not pass.
+if [ -z "$(git ls-files -- 'help/*.mdx' 2>/dev/null)" ]; then
+  echo "found no help pages to check: run this from a git checkout of the help repo" >&2
+  exit 2
+fi
+
 problems=0
 ok() { echo "ok:   $*"; }
 problem() { echo "FAIL: $*"; problems=$((problems + 1)); }

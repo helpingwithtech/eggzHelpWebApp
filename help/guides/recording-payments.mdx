@@ -1,6 +1,6 @@
 ---
 title: "Recording payments and partial payments"
-description: "Record a full or partial payment against an approved invoice in eggz, and see how it flows into your Billed, Collected, and Outstanding views."
+description: "Record a full or partial payment against an approved invoice in eggz, and see how it flows into your Accrual, Cash, and Outstanding views."
 icon: "money-check-dollar"
 ---
 
@@ -31,7 +31,7 @@ If eggz turns a payment down, the dialog says why and what to do instead.
 ## Full and partial payments
 
 - **Full payment** — pay off the whole remaining balance and the invoice is marked **paid**.
-- **Partial payment** — pay part of the balance and the remainder stays **Outstanding**. The portion you recorded shows up in **Collected** for the month it arrived.
+- **Partial payment** — pay part of the balance and the remainder stays **Outstanding**. The portion you recorded shows up in **Cash** for the month it arrived.
 
 <Note>Overpayments aren't supported yet — you can record up to the remaining balance, but not more than what's owed.</Note>
 
@@ -41,8 +41,8 @@ A payment doesn't just mark an invoice paid — it flows into your [reporting vi
 
 | View | What a payment does |
 |------|---------------------|
-| **Accrual** | No change. The invoice already counted once it was approved, in the month it's dated |
-| **Cash** | The amount you recorded counts in the month the payment arrived, before GST if your business is registered for GST |
+| **Accrual** | No change. The invoice already shows up in the month it's dated, once it's approved |
+| **Cash** | The amount you recorded shows up in the month the payment arrived, before GST if your business is registered for GST |
 | **Outstanding** | The remaining balance drops; if the invoice is now fully paid, it leaves Outstanding entirely |
 
 <Tip>See every payment applied to an invoice — in order, with a running balance — in its [settlement history](/help/guides/invoices-and-quotes#settlement-history) on the invoice detail page.</Tip>

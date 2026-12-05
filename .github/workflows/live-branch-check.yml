@@ -1,0 +1,31 @@
+name: Live branch check
+
+# Runs the live branch check's tests and shellcheck whenever a pull request
+# changes scripts/, so a change cannot break the check unnoticed. The tests
+# replay saved GitHub answers through a stand-in `gh`: they need no token and
+# never call GitHub.
+
+on:
+  pull_request:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/live-branch-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  live-branch-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: shellcheck
+        run: |
+          shellcheck --version
+          shellcheck scripts/check-live-branch.sh scripts/check-live-branch.test.sh
+
+      # Runs even when shellcheck fails, so one run reports both.
+      - name: Tests
+        if: ${{ !cancelled() }}
+        run: bash scripts/check-live-branch.test.sh

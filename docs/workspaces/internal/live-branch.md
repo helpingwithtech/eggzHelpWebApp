@@ -1,6 +1,6 @@
 # The `live` branch: what customers see at eggz.ai/help
 
-Last updated: 2 Dec 2026
+Last updated: 3 Dec 2026
 
 Merging a help pull request to `main` does not publish it. The live help site is built from the `live`
 branch, and only the help release moves `live`, when a batch is released. Until then a merged page waits
@@ -58,6 +58,10 @@ Until `main` moves past `live`, the second and fourth lines cannot tell `main` a
 both point at the same commit; the third line is what proves the switch. The first merge to `main` after
 the switch is the further proof: main's new head must not get a green or running `Mintlify Deployment`
 check.
+
+On every pull request that changes `scripts/`, the `Live branch check` workflow
+(`.github/workflows/live-branch-check.yml`) runs the script's tests and `shellcheck` on the script and
+its tests.
 
 ## What changes for Mintlify's own tools
 

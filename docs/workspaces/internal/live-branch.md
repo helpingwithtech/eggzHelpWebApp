@@ -19,9 +19,9 @@ Alex's release of a batch moves `live`, and nothing else can. When he merges a b
 request into the web app's `production` branch, the web app's "Release check" workflow records the
 release, then runs "Publish the batch's help pages" (`scripts/batch/help-release.sh` in eggzWebApp). It:
 
-1. waits until app.eggz.ai serves the release;
-2. refuses, moving nothing, unless the batch record marks the batch passed (Alex passed every goal, it
-   counts, and it records this release);
+1. refuses, moving nothing, unless the batch record marks the batch passed (Alex passed every goal, it
+   counts, and it records this release), and unless production is still on this release;
+2. waits until app.eggz.ai serves the release, then makes the same checks again;
 3. when the batch has a help tag, fast-forwards `live` to it, and refuses a move that is not a
    fast-forward;
 4. waits for a new `Mintlify Deployment` check on that commit to succeed (the skipped check Mintlify

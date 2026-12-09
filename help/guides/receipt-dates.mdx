@@ -19,7 +19,7 @@ An undated receipt is still real money — eggz just won't place it in a month i
 
 | Where | What happens |
 |-------|--------------|
-| **Billed and Collected — month totals** | The receipt is **left out** of month-by-month numbers in both views, so no month is padded with a guess. eggheadz lists it under **Receipts not in any month yet**. |
+| **Accrual and Cash — month totals** | The receipt is **left out** of month-by-month numbers in both views, so no month is padded with a guess. eggheadz lists it under **Receipts not in any month yet**. |
 | **Outstanding** | If the receipt is unpaid, it's still **included** in what you owe — shown as its own **Undated** column in the aging chart (only while any exist), and tagged **Undated** in the list instead of a days-overdue band, since eggz can't tell how overdue it is. |
 | **Publishing to Xero** | Blocked until a date is set — see below. |
 
@@ -47,7 +47,7 @@ Either way, a confirmation appears: **"Date set — reports updated"**.
 
 The moment a date is set, the receipt leaves the Needs-date state on its own:
 
-- It joins the correct month in **Billed** and **Collected** totals.
+- It joins the correct month in **Accrual** and **Cash** totals.
 - It leaves the **Undated** tag in Outstanding and ages normally from its real date.
 - The number beside **Receipts not in any month yet** drops (and the row disappears at zero).
 - Publishing to Xero unlocks.
@@ -64,7 +64,7 @@ If eggz sent a dateless receipt to Xero, Xero would silently stamp it with **tod
   </Accordion>
 
   <Accordion title="Is an undated receipt missing from my totals?">
-    From **month totals in Billed and Collected**, because eggz can't honestly say which month it belongs to. It still shows up in **Outstanding** if unpaid, and eggheadz lists it under **Receipts not in any month yet** so nothing slips out of sight.
+    From **month totals in Accrual and Cash**, because eggz can't honestly say which month it belongs to. It still shows up in **Outstanding** if unpaid, and eggheadz lists it under **Receipts not in any month yet** so nothing slips out of sight.
   </Accordion>
 
   <Accordion title="How is 'Undated' different from 'N with no due date'?">

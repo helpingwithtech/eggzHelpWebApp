@@ -1,13 +1,9 @@
 name: Validate docs
 
 on:
+  # Every pull request, whatever it changes: main requires this job's check
+  # (`mintlify`), so a pull request that never got it could never merge.
   pull_request:
-    paths:
-      - "help/**"
-      - "docs.json"
-      - "docs/**"
-      - "cloudflare/**"
-      - ".github/workflows/validate-docs.yml"
   push:
     branches: [main]
     paths:

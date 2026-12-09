@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "mintlify": {
+      "commit": "c6808a8a05e6b3328d2b3aaddfbd9f9396d906ef",
+      "computedHash": "43b870e31397dac6adf8e0d610990d9285e399d7df06b2e025ae997d63521e46",
+      "installMode": "copy",
+      "skillPath": "skills/mintlify/SKILL.md",
+      "source": "mintlify/mintlify-claude-plugin",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

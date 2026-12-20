@@ -13,7 +13,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "0e41c5c97ca01701d13aa31081898502a26b9a270524145f9b707cefba172965"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "019febc8aa9082398a5fc8dc1c11f022ebd196492de1b3f2ca52f356f22864cc"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "56701131b31c4702c2fdc74b461afc3e5da0d0979ec783df8667665be1d228e7"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "fee7ba230d7a7e41175f2733762f862603d7c46581e741c51b0f434aaaf1b953"
@@ -37,7 +37,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "73cb6ecde0d8e8b01a1fdd982d3167009ec3df8b3a12350100fa909e41ac451f"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "289e439d5779d95aef3472fd78dadafb6bef8c0293098f9b13ee102043aa8334"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "c98d743dcdc8707dff4ebb5a21a69a975c8abb722e73be834a26ba4a691fff39"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": "a19cd421c881476730f4aa35fd8fc944149177bb4939543bbfb090d0f84bc2b0"
@@ -53,5 +53,5 @@
     }
   },
   "doc": "475b50637524a569323299fa6f192234fd6013be84a4b45950c975d747964e66",
-  "reason": "eggzChromeExtension PR 940 added tick boxes to OrganiseGroupList.jsx that no screen turns on yet. I checked that the Organise sheet does not pass `marking`, so every Organise step in this guide is still true."
+  "reason": "The steps to select tabs, the three icon buttons, their order and their names are unchanged; only a second press under a still pointer changed."
 }

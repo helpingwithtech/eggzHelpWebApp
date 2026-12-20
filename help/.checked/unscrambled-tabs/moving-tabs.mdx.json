@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "78f1a84e770eb4f4b52c82355467e123b1a2e80dd08bb1fe63a1237b491f5703"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "855ea14bb1bdd0451f221adb467b997abaa30c8b3cfcacafd49cab9d7cbd1a0c"
+      "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
     },
     "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": "a202d00a9e5f13bb63b5eb9120942b71f890350ea634b698a0dad06c4766c4df"
@@ -47,5 +47,5 @@
     }
   },
   "doc": "0ee39ecace0f1b085eb9930999a76927dca7797234164d4bd90172c94d36b7bc",
-  "reason": "Read the statements on windows and workspaces against eggzChromeExtension PR 846 at 7db6d21e. That PR changes only where Organise can send a tab. The drag, Move menu, copy and undo steps on this page use code it does not change."
+  "reason": "Read against eggzChromeExtension PR 847 at 75fa8aaa. That PR only raises the message above the new icon buttons while tabs are selected. Its words, its Undo button and its 10 seconds, and how to select and drag several tabs, are still as the page says."
 }

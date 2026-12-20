@@ -13,7 +13,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "54a6e758a88a6fc7166ef7eaef76129a03b0d01a354185036d2f19d67d4f0c1e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "21c6a7effa0ebc6c7364795c600ed9842e2c35921378b33c56a79159972c0f00"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "0c6ef07db6dba7810edf00afded8688fbd0a264061beafa1d2299790bbca6bb8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "8b5772abea2b58f5823baf133e9945dadf754467f18f78acdfac47652ee348f9"
@@ -37,7 +37,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "59a239de797164cb395b961ae12feaebc574dfb16e889edf48c7a28da5a12d88"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "4c1217743264f1d69c5011574cb8f66fb8bdb93c2c5ec7aa33c0118a703d154c"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "28478318a8ea5c147c93f0d448744d38be91eaebe6373d6105d6d5af1685e730"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": "a19cd421c881476730f4aa35fd8fc944149177bb4939543bbfb090d0f84bc2b0"
@@ -52,6 +52,6 @@
       "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "16e3b01ab63bba851bd37caa77b59e899105674017e1b9c7b9304046d5fb59bc"
     }
   },
-  "doc": "398dd3909ed15cef4af8a2a8a33bae5dec3a26e4cc9142a505caaaeaea77fb2c",
-  "reason": "Read the Organise section against eggzChromeExtension PR 846 at 7db6d21e. Move to window in the Group preview lists every other open window and leaves incognito windows out, as the new sentence says. No other statement on the page depends on the code that PR changes."
+  "doc": "475b50637524a569323299fa6f192234fd6013be84a4b45950c975d747964e66",
+  "reason": "Read the selection and tab group sections against eggzChromeExtension PR 847 at 75fa8aaa. The count, Select all and Clear at the top of the list, the three icon buttons above the ask box with their order and names, and their return when the chat closes are as the page says."
 }

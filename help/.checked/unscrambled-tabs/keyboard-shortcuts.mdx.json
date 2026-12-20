@@ -58,7 +58,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/tasks/approvals/RejectReason.jsx": "c55608ec51cd9ffe58a6577c7d3490a84d79a26b86d03f6280e38d07995e8818"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ui/AnchoredPopover.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ui/AnchoredPopover.jsx": "6f3c1db5a6a42b98a311c3a42eed4b7679506c31a68da955fe0e2309d5acbf99"
+      "helpingwithtech/eggzChromeExtension:src/components/ui/AnchoredPopover.jsx": "3c5f2f8f1bf10d4a95b5b13f8dd67701756876919e18211233a0158f26aa52e0"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ui/InlineRenameInput.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ui/InlineRenameInput.jsx": "73bcac22c68c289821b39a518f616613c27a725cf980f35df4bdafeeaebde499"
@@ -107,5 +107,5 @@
     }
   },
   "doc": "c30a95b249d090214bcb05c98050064860c8e06adb967c6340e339642d95b93a",
-  "reason": "Compared the manifest keys and every key handler in the extension at b6470640 (PR 843) with the tables. The keys, the save picker messages and the newest-first undo are correct."
+  "reason": "Read the guide against eggzChromeExtension PR 845 at 6db9b606. AnchoredPopover.jsx gains only an optional hover delay that is 0 unless a caller sets it. Esc still closes an open menu through the same unchanged code, and no key, key handler or menu step in the guide changes."
 }

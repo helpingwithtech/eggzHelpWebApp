@@ -3,7 +3,7 @@ title: "Moving tabs into workspaces"
 description: "Drag a tab into a workspace to move or copy it, or use its Move menu, with 10 seconds to undo the move or copy"
 icon: "arrow-right-arrow-left"
 keywords: ['drag and drop', 'move tab', 'copy tab', 'undo', 'option key', 'alt key']
-version: 12
+version: 13
 created: 2026-08-01
 updated: 2026-12-20
 covers:
@@ -24,7 +24,7 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
   - helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx
 ---
-Version 12. First written 1 Aug 2026. This version 20 Dec 2026.
+Version 13. First written 1 Aug 2026. This version 20 Dec 2026.
 
 The supplier price list you opened this morning belongs with Marchmont Cafe, not with the job you are actually doing. Dragging is how it gets there.
 
@@ -143,7 +143,7 @@ Dragging is not the only route.
 
 In the Open Tabs list, hover over a row and click **Move**, or right-click the row, to open the Move menu. You can choose **Move tab to workspace…**, **Copy tab to workspace…**, **Move to group…**, **Move to window…** or **Ungroup tab**. A move to a tab group, to a window or out of a group has no **Undo** button. Use the same menu to move the tab back. See [Open Tabs view](/help/unscrambled-tabs/open-tabs#what-you-can-do-with-a-tab).
 
-Right-click any web page and choose **eggz Tab Manager & Bill Capture → Move tab to workspace**, then pick a workspace. The tab is saved there and closes. To keep the tab open, choose **eggz Tab Manager & Bill Capture → Copy tab to workspace**, directly below **Move tab to workspace**, then pick a workspace. The page is saved there and the tab stays open. A page that is already in that workspace is not added again. If that workspace is open in another window, the copy opens there as a tab in the background. For both, no message shows, and there is no **Undo** button. To take it back, see [Undo](#undo). A pinned tab is saved and stays open. A Chrome page, an eggz page or an incognito tab is not moved or copied, and no message says so. The tab just stays open. In both lists, your most recently used workspaces are listed first, up to 200 of them, and archived workspaces are left out. If you have more, the last line reads **Showing 200 of N — open the panel for the rest**.
+Right-click any web page and choose **eggz Tab Manager & Bill Capture → Move tab to workspace**, then pick a workspace. The tab is saved there and closes. To keep the tab open, choose **eggz Tab Manager & Bill Capture → Copy tab to workspace**, directly below **Move tab to workspace**, then pick a workspace. The page is saved there and the tab stays open. A page that is already in that workspace is not added again. A tab you gave a different name is added as a second page. If that workspace is open in another window, the copy opens there as a tab in the background. For both, no message shows, and there is no **Undo** button. To take it back, see [Undo](#undo). A pinned tab is saved and stays open. A Chrome page, an eggz page or an incognito tab is not moved or copied, and no message says so. The tab just stays open. In both lists, your most recently used workspaces are listed first, up to 200 of them, and archived workspaces are left out. If you have more, the last line reads **Showing 200 of N — open the panel for the rest**.
 
 On the dashboard, press **⌘K** (**Ctrl+K**), type *move*, and choose **Move tab to workspace…**. Or type *copy* and choose **Copy tab to workspace…**. It saves the page and keeps the tab open. See [the command bar](/help/unscrambled-tabs/ai-and-search#the-command-bar).
 

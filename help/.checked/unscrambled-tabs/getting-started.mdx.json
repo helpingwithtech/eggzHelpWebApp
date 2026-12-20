@@ -44,5 +44,5 @@
     }
   },
   "doc": "0e5aee762ec85514c682fe583d0256bc8ad99399edb32151c8af09b604a245f2",
-  "reason": "Read in full against eggzChromeExtension PR 851 at bfdfe70b. With the floating card door, the toolbar button opens the full card when nothing shows, as step 1 says. No statement here became untrue."
+  "reason": "eggzChromeExtension PR 844 (ticket 832): read in full against the extension at 9c033695. The PR adds icon landing helpers that nothing on screen uses yet, so no step or sentence in this guide changes. No words changed."
 }

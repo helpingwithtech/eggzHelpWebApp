@@ -3,7 +3,13 @@ title: "Open Tabs view"
 description: "See every tab in every Chrome window in one tidy list, then jump, rename, suspend, save, group, organize, and close duplicates from one place"
 icon: "table-columns"
 keywords: ['open tabs', 'all tabs', 'save window', 'suspend others', 'close duplicates', 'tab groups', 'organize']
+version: 2
+created: 2026-06-15
+updated: 2026-12-20
+covers:
+  - helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx
 ---
+Version 2. First written 15 Jun 2026. This version 20 Dec 2026.
 
 You know the tab is open. You just cannot find which of your four windows it is in.
 
@@ -41,15 +47,15 @@ Click any row and you go straight to that tab, even if it is in another window. 
 |--------|--------------|
 | **Rename tab** | Type your own name right in the row. Enter saves, Esc cancels. See [why renaming helps](/help/unscrambled-tabs/manage-tabs#rename-any-tab). |
 | **Free memory** | Puts that tab to sleep and frees its memory. It stays on the tab strip and reloads when you click it. Hidden on the tab you are using and on tabs already asleep. |
-| **Save to workspace** | Saves the tab into a workspace so it is safe to close. Click it to pick a workspace, or click it again to save straight to your active one. |
+| **Copy to workspace** | Copies the tab into another workspace while leaving it open where it is. Click the Copy icon to open a list of workspaces (the workspace the tab is in is not listed), then click a workspace to put a copy there. You can also open the row's **Move** menu and choose **Copy tab to workspace…**. |
 | **Save as resource** | Files the tab into a workspace's saved links instead. It picks the same way. |
 | **Close tab** | Closes it, right from the list. |
 
-The two save buttons only show once you have at least one workspace.
+**Copy to workspace** only shows when you have at least one workspace other than the one the tab is in, and does not show for an incognito tab or a Chrome page. After a copy, a message with an **Undo** button shows for 10 seconds. Click **Undo**, or press **⌘Z** on a Mac (**Ctrl+Z** on Windows and Linux) while the message shows, to undo the copy. **Save as resource** shows once you have at least one workspace.
 
 Two small markers help you triage. A green dot means that tab is front-and-centre in its window. A green check means it is already saved in the workspace you are viewing.
 
-On the dashboard you can drag any row onto a workspace in the sidebar to file the tab there. Hold **⌥ Option** (**Alt** on Windows and Linux) as you let go to copy instead of move, and you can undo any drop for ten seconds afterwards. In the card and side panel, your workspaces are on another tab, so use the row's **Save to workspace** button instead. See [Moving tabs](/help/unscrambled-tabs/moving-tabs).
+On the dashboard you can drag any row onto a workspace in the sidebar to file the tab there. Hold **⌥ Option** (**Alt** on Windows and Linux) as you let go to copy instead of move, and you can undo any drop for ten seconds afterwards. In the card and side panel, your workspaces are on another tab, so use the row's **Copy to workspace** icon or **Move** menu instead. See [Moving tabs](/help/unscrambled-tabs/moving-tabs).
 
 To take several at once, hover a row and a small square appears where its icon was. Click it to start selecting, then **⌘-click** (**Ctrl-click**) for one more row or **Shift-click** for a run of them. Drag any selected row and the whole selection goes together.
 

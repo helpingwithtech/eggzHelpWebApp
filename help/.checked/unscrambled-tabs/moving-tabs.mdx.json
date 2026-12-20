@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0ff6149def80091c7f5c88b62f9e2aaeb18b5e88ea36bf0ba75c39e195e13f0"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "9bfdb10ece96e0012f6719e1efcb86323947c95740042709026af1ab950c97b8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
@@ -47,5 +47,5 @@
     }
   },
   "doc": "0ee39ecace0f1b085eb9930999a76927dca7797234164d4bd90172c94d36b7bc",
-  "reason": "Read the whole page against eggzChromeExtension PR 849 at c8d8e6d2. That PR adds a worker and store action that moves a whole tab group to another workspace, and nothing in the UI calls it yet. A dragged group still only moves and has no Undo button, and the Undo of a tab works as the page says."
+  "reason": "Read in full against eggzChromeExtension PR 851 at bfdfe70b. The PR changes only the toolbar press; no move, copy or undo changes."
 }

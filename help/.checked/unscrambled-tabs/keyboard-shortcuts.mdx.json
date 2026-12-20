@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "18c0016d45e3693bb74b0e097018a29867e6dd85708baba8d09d22fa444db339"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0ff6149def80091c7f5c88b62f9e2aaeb18b5e88ea36bf0ba75c39e195e13f0"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "9bfdb10ece96e0012f6719e1efcb86323947c95740042709026af1ab950c97b8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
@@ -64,10 +64,10 @@
       "helpingwithtech/eggzChromeExtension:src/components/ui/InlineRenameInput.jsx": "73bcac22c68c289821b39a518f616613c27a725cf980f35df4bdafeeaebde499"
     },
     "helpingwithtech/eggzChromeExtension:src/content/content.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/content.js": "3a43f349ba7a6cc32022f83957b2562af16a23ab34bc1ebab21b81c2c5ec0507"
+      "helpingwithtech/eggzChromeExtension:src/content/content.js": "0654e96f62a425f9c5dff06a9e23898de00485c12a34a94ad199444f4b7645e8"
     },
     "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "3c8d2895f9cd35f9f2b1dd7ac2ea7ac32934fe845f3ff346f8da7a7740da32b3"
+      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "1eb38bf58882b487023f744d190f4d31edff4599865885b80649a4fb218e0f69"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
@@ -107,5 +107,5 @@
     }
   },
   "doc": "7c5c84958f1a4d7fb9370f897a8e30ad1b20934b8c08342e8f7a04ea52311ff5",
-  "reason": "Read the whole page against eggzChromeExtension PR 849 at c8d8e6d2. That PR adds a worker and store action that moves a whole tab group to another workspace, and nothing in the UI calls it yet. No shortcut changes, and the Undo shortcut covers the same actions as before."
+  "reason": "Read in full against eggzChromeExtension PR 851 at bfdfe70b. The PR changes only the toolbar press; the shortcuts, Esc on the card and Enter or Space on the pill work as before."
 }

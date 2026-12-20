@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0ff6149def80091c7f5c88b62f9e2aaeb18b5e88ea36bf0ba75c39e195e13f0"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "9bfdb10ece96e0012f6719e1efcb86323947c95740042709026af1ab950c97b8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
@@ -44,5 +44,5 @@
     }
   },
   "doc": "0e5aee762ec85514c682fe583d0256bc8ad99399edb32151c8af09b604a245f2",
-  "reason": "Read the whole page against eggzChromeExtension PR 849 at c8d8e6d2. That PR adds a worker and store action that moves a whole tab group to another workspace, and nothing in the UI calls it yet. The first workspace, move, copy and drag steps stay as the page says."
+  "reason": "Read in full against eggzChromeExtension PR 851 at bfdfe70b. With the floating card door, the toolbar button opens the full card when nothing shows, as step 1 says. No statement here became untrue."
 }

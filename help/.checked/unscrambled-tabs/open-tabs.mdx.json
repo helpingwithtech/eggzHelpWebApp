@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0ff6149def80091c7f5c88b62f9e2aaeb18b5e88ea36bf0ba75c39e195e13f0"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "9bfdb10ece96e0012f6719e1efcb86323947c95740042709026af1ab950c97b8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
@@ -53,5 +53,5 @@
     }
   },
   "doc": "475b50637524a569323299fa6f192234fd6013be84a4b45950c975d747964e66",
-  "reason": "Read the whole page against eggzChromeExtension PR 849 at c8d8e6d2. That PR adds a worker and store action that moves a whole tab group to another workspace, and nothing in the UI calls it yet. The group menu, the Move menu, group drag and Organise stay as the page says."
+  "reason": "Read in full against eggzChromeExtension PR 851 at bfdfe70b. The PR changes only the toolbar press; the Open Tabs list and its actions do not change."
 }

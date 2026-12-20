@@ -25,7 +25,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx": "3e66e886d2f505c2103795263ea080f429716ee5e09a321b71b1534ec8a33fe6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "019febc8aa9082398a5fc8dc1c11f022ebd196492de1b3f2ca52f356f22864cc"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "56701131b31c4702c2fdc74b461afc3e5da0d0979ec783df8667665be1d228e7"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
@@ -82,7 +82,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": "0cd642f9728c8d0a46fcc255d8d5b9f740687ace95002e1b389b603681822116"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "289e439d5779d95aef3472fd78dadafb6bef8c0293098f9b13ee102043aa8334"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "c98d743dcdc8707dff4ebb5a21a69a975c8abb722e73be834a26ba4a691fff39"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "3c232552439c3f226028154502f92504850c4970e8b35b0792f5ddbbad63f440"
@@ -110,5 +110,5 @@
     }
   },
   "doc": "c3231862a953937b28a4b1c7d177aed025801fc421d7a9f1b30ad7e13258c1f0",
-  "reason": "PR 932 changes no key. Enter still sends from the ask bar, and every shortcut the guide lists does the same as before."
+  "reason": "Command-click, Shift-click for a range, Esc and the arrow keys on the icons still do what the table says."
 }

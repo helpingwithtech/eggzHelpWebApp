@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "0e41c5c97ca01701d13aa31081898502a26b9a270524145f9b707cefba172965"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "019febc8aa9082398a5fc8dc1c11f022ebd196492de1b3f2ca52f356f22864cc"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "56701131b31c4702c2fdc74b461afc3e5da0d0979ec783df8667665be1d228e7"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "73cb6ecde0d8e8b01a1fdd982d3167009ec3df8b3a12350100fa909e41ac451f"
@@ -44,5 +44,5 @@
     }
   },
   "doc": "0e5aee762ec85514c682fe583d0256bc8ad99399edb32151c8af09b604a245f2",
-  "reason": "Read the move and copy steps against the code of eggzChromeExtension PR 859. The row menu, the Copy icon, the workspace list and Undo work as the page says."
+  "reason": "Its Open Tabs steps use the row's Move and Copy buttons and drag, which this change does not touch."
 }

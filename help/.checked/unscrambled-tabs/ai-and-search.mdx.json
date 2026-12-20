@@ -13,7 +13,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "019febc8aa9082398a5fc8dc1c11f022ebd196492de1b3f2ca52f356f22864cc"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "56701131b31c4702c2fdc74b461afc3e5da0d0979ec783df8667665be1d228e7"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "2b19e363d53e9ba27641918600cdb57de09b2f9ca1572f1027ccc272b2232553",
-  "reason": "PR 932 changes only where the ask bar keeps a question asked signed out. The guide says a signed-out chat shows a Sign in to eggz card and describes the ask bar, Recent and New chat. Those words and steps are unchanged, and the guide says nothing about a question held while signed out."
+  "reason": "The ask bar stays live and in the same place, and the guide does not describe selected tabs."
 }

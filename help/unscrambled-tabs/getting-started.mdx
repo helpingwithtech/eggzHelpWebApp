@@ -3,13 +3,24 @@ title: "Getting started"
 description: "Install eggz Tab Manager & Bill Capture, make your first workspace, and move your first tab into it, in about five minutes start to finish"
 icon: "rocket"
 keywords: ['getting started', 'first workspace', 'quick start', 'setup', 'install']
-version: 2
+version: 5
 created: 2026-08-01
 updated: 2026-12-20
 covers:
-  - helpingwithtech/eggzChromeExtension:sidepanel.html
+  - helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/WorkspaceIconSlot.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/WorkspaceList.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/dragChip.js
+  - helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js
 ---
-Version 2. First written 1 Aug 2026. This version 20 Dec 2026.
+Version 5. First written 1 Aug 2026. This version 20 Dec 2026.
 
 Your Birdsong Pottery tabs and your Marchmont Cafe tabs are currently the same pile. That is the problem this page fixes.
 
@@ -35,7 +46,7 @@ The first time you open it, a short welcome walks you through four screens:
 
 1. **Welcome to eggz Tab Manager & Bill Capture** tells you what it is for: saving tabs as tasks, organising tabs into workspaces, and grabbing invoices and receipts. Click **Get started**.
 2. **Connect your eggz account** offers **Sign in to eggz** or **Skip for now**. Signing in is optional. Workspaces, tab tools, memory saving, snapshots and backup all work without an account. Signing in adds eggheadz, document upload and [bill capture](/help/unscrambled-tabs/capture-bills).
-3. **One workspace to start** is the same form as step 2 below, offering to turn the tabs you already have open into your first workspace. Choose **Skip for now** and eggz makes a pinned starter workspace called **My First Workspace** instead, so you are never left with an empty list. If you are already signed in, the second screen shows **Connected as** your name with a **Continue** button.
+3. **One workspace to start** turns the tabs you have open into your first workspace. Type a name under **Workspace name**, choose an icon and a colour if you like, then click **Create workspace**. Choose **Skip for now** and eggz makes a pinned starter workspace called **My First Workspace** instead, so you are never left with an empty list. If you are already signed in, the second screen shows **Connected as** your name with a **Continue** button.
 4. **You're all set** finishes up. Click **Ask eggheadz** and you are into the app.
 
 ## Step 2: Make your first workspace
@@ -49,7 +60,13 @@ The welcome offers to build your first one out of the tabs you already have open
     In the card (or side panel), find the **Workspaces** heading and click **New** beside it.
   </Step>
   <Step title="Name it and pick a look">
-    Type a name, such as "Birdsong Pottery" or "Quarterly numbers", then choose an icon and a colour from the rows underneath. A name is required. The rest have sensible defaults.
+    Type a name in **Workspace name**, such as "Birdsong Pottery" or "Quarterly numbers". A name is required.
+
+    Click the icon button to the left of the name to open the emoji picker and choose your own. Otherwise, eggz picks an icon from the name you type.
+
+    Use **Folder** to put the workspace in one of your folders or a new one. **Folder** is optional.
+
+    Click a colour in the **Color** row to choose it. One is chosen already.
   </Step>
   <Step title="Click Create Workspace">
     The tabs you already have open are added to it automatically, so your current session is saved the moment the workspace exists.
@@ -62,25 +79,35 @@ You now have something to switch to. Click a different workspace's name and this
 
 Say you have a supplier's price list open, and it belongs with a different client.
 
+Before you start, you need two workspaces, so do step 2 again with a different name if you only have one.
+
 <Steps>
-  <Step title="Find the tab in the list">
-    In the card (or side panel), **Open Tabs** is the first tab in the row, and it lists every tab you have open. Your tab is in there.
+  <Step title="Open the page">
+    Open the web page that belongs in the other workspace.
   </Step>
-  <Step title="Move or copy it to another workspace">
-    You need another workspace besides the one this window shows. A new workspace takes the open tabs of its window, and the window then shows that workspace—so right after step 2 your open tabs are already saved in it. Create a second workspace first if you only have one.
-
-    To move the tab, hover its row and click **Move** to open the menu. Click **Move tab to workspace…** to list your other workspaces, then click the workspace you want. The tab is saved there and closed here.
-
-    To copy the tab instead, click the **Copy to workspace** icon on its row to list your other workspaces, then click the workspace you want. A copy is put there and the tab stays open where it is.
-
-    Both lists show every workspace except the one this window shows. If **Move tab to workspace…** and the **Copy to workspace** icon do not show, create another workspace first—or check whether the tab is an incognito tab or a Chrome page, which cannot be saved to a workspace.
-
-    After a move or a copy, a message with an **Undo** button shows for 10 seconds. Click **Undo** to reverse it.
+  <Step title="Open the tab list">
+    In the card or side panel, click **Open Tabs**. Your open tabs appear in a list.
   </Step>
-  <Step title="Or drag it">
-    Dragging onto a workspace works from the full-page dashboard, where the sidebar lists your workspaces. Open it with **Open Dashboard** in the header. Press and hold on the tab's row in **Open Tabs**, then drag it onto a workspace in the sidebar. A small card follows your cursor saying what will happen, for example **"Moving 1 tab to Marchmont Cafe — hold ⌥ Option to copy"**. Let go and the tab is saved into that workspace and closed here. A message appears at the corner of the screen, **"Moved 1 tab to Marchmont Cafe."**, with an **Undo** button beside it for ten seconds.
+  <Step title="Open the menu">
+    Hover the row of that tab and click **Move**. A menu opens.
+  </Step>
+  <Step title="List your other workspaces">
+    Click **Move tab to workspace…**. A list shows every workspace except the one the tab's window shows.
+  </Step>
+  <Step title="Pick the workspace">
+    Click the workspace you want. The tab is saved in that workspace and closes here. A pinned tab is saved and stays open. A message with an **Undo** button shows for 10 seconds. Click **Undo** to bring the tab back.
   </Step>
 </Steps>
+
+If **Move tab to workspace…** does not show, you either need a second workspace, or the tab is an incognito tab or a Chrome page.
+
+To copy a tab and keep it open where it is, hover its row, click the **Copy to workspace** icon, then click the workspace.
+
+### Drag a tab to a workspace on the dashboard
+
+1. Click **Open Dashboard** in the header of the card or side panel. The dashboard opens.
+2. Click **Open Tabs** at the top of the sidebar. Your open tabs appear in a list.
+3. Drag the row of the tab onto a workspace in the sidebar and let go. A small card follows your cursor while you drag and says what will happen when you let go. The same message with an **Undo** button shows.
 
 <Tip>
 Want to keep the tab open where it is and file a copy? Hold **⌥ Option** (**Alt** on Windows and Linux) while you let go. The card following your cursor changes to **"Copying…"**, so you can see the change before you commit to it.

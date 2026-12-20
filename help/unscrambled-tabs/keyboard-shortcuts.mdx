@@ -3,13 +3,29 @@ title: "Keyboard shortcuts"
 description: "Every eggz Tab Manager & Bill Capture keyboard shortcut in one place: search, eggheadz, the workspace quick switcher, saving tabs, and how to change any of them"
 icon: "keyboard"
 keywords: ['shortcuts', 'hotkeys', 'keyboard', 'quick switcher', 'command bar', 'undo']
-version: 2
+version: 6
 created: 2026-07-30
 updated: 2026-12-20
 covers:
   - helpingwithtech/eggzChromeExtension:public/manifest.json
+  - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
+  - helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/askChord.js
+  - helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/tasks/TasksView.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/tasks/approvals/RejectReason.jsx
 ---
-Version 2. First written 30 Jul 2026. This version 20 Dec 2026.
+Version 6. First written 30 Jul 2026. This version 20 Dec 2026.
 
 Once you are bouncing between Birdsong Pottery and Marchmont Cafe a dozen times a day, reaching for the mouse starts to grate. This page lists every shortcut, tells you what each one actually opens, and shows you how to change them.
 
@@ -53,7 +69,7 @@ Opens search over your workspaces, open tabs, saved tabs and saved links. Normal
 
 ### Ask eggheadz
 
-Opens the side panel straight onto the chat and raises a small ask box over it, so you can type at once. See [Ask eggheadz & search](/help/unscrambled-tabs/ai-and-search).
+When the card or the side panel is already open in that window, the chat opens there. When neither is open, the side panel opens on the chat. A small ask box shows over the chat, ready to type in. See [Ask eggheadz & search](/help/unscrambled-tabs/ai-and-search).
 
 ### Jump to a workspace {#jump-to-a-workspace-alta}
 
@@ -65,11 +81,11 @@ The useful part is where the highlight starts. It lands on your previous workspa
 
 Opens a small **Save to workspace** picker: your workspaces grouped by folder, with a search field ready for typing, and a green check on any workspace that already has this page. Choose one and the tab you are on is saved into it. The tab itself stays open.
 
-To move a tab, meaning save it there and close it here, drag it or use the right-click menu. See [Moving tabs](/help/unscrambled-tabs/moving-tabs).
+To move a tab, meaning save it there and close it here, drag it, use the **Move** menu on its row in **Open Tabs**, or right-click the web page. See [Moving tabs](/help/unscrambled-tabs/moving-tabs).
 
 ### Undo
 
-While an undo message is still on screen, **⌘Z** (**Ctrl+Z**) takes the newest one back. That covers a drop (**"Moved 1 tab to…"**), a copy of a tab into a workspace (**"Copied 1 tab to…"**), a task you ticked (**Done. Nice work.**), and an approval or rejection. Press it again for the one before. It never steals ⌘Z from a text box you are typing in. See [Undo](/help/unscrambled-tabs/moving-tabs#undo) and [Tasks](/help/unscrambled-tabs/tasks).
+While an undo message is still on screen, **⌘Z** (**Ctrl+Z**) takes the newest one back. That covers a tab moved or copied into a workspace, a page added to **Resources** by dragging, an **Organise** change (**Group**, **Reorder** or **Bookmark**), a task you ticked (**Done. Nice work.**), and an approval or rejection. Only the newest move or copy can be undone. A second move or copy replaces the first, so pressing the shortcut again does not bring back an older move. When two messages with **Undo** are on screen at once, such as a move and a ticked task, **⌘Z** (**Ctrl+Z**) takes the newest first. Press it again for the other one. It never steals ⌘Z from a text box you are typing in. See [Undo](/help/unscrambled-tabs/moving-tabs#undo) and [Tasks](/help/unscrambled-tabs/tasks).
 
 ## Shortcuts in the lists
 
@@ -77,6 +93,9 @@ These work inside the side panel, the card and the dashboard once the thing they
 
 | Where | Key | What it does |
 |-------|-----|--------------|
+| **Open Tabs**, a row | ⌘-click (Ctrl-click) | Select one more tab |
+| **Open Tabs**, a row | **Shift**-click | Select each tab between the last one and this one |
+| **Open Tabs** | **Esc** | Clear the selection |
 | Ask bar search | ↑ / ↓, **Enter**, **Esc** | Move through results, open one, close search |
 | Chat | ⌘I (Ctrl+I) | Put the cursor in the chat's own box |
 | Tasks, search | **Esc** | Close task search |

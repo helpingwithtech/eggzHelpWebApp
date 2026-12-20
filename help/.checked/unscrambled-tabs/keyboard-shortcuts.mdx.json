@@ -1,0 +1,111 @@
+{
+  "covers": {
+    "helpingwithtech/eggzChromeExtension:public/manifest.json": {
+      "helpingwithtech/eggzChromeExtension:public/manifest.json": "18c0016d45e3693bb74b0e097018a29867e6dd85708baba8d09d22fa444db339"
+    },
+    "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e55256eedf3105256e34aad6d18354c692955f491966379cf915d3c33de011a7"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "855ea14bb1bdd0451f221adb467b997abaa30c8b3cfcacafd49cab9d7cbd1a0c"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx": "82ebd646271ecfe569acf3b45730bb2eec200a97db42acdb5f1e7c3d026c59eb"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/FolderField.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/FolderField.jsx": "c89cc2d51e54218685f5b0cb7593becc4548b5beec6895dfa7ae6f573536f418"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx": "3e66e886d2f505c2103795263ea080f429716ee5e09a321b71b1534ec8a33fe6"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "21c6a7effa0ebc6c7364795c600ed9842e2c35921378b33c56a79159972c0f00"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "e3f081d41413df4ea86ed458dd4caf857096e0298748b60a8e8b0b2784c9de3b"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx": "69dff1713724c5dc007a97921bb26fa635c99e1175b73c58158e07c09dab0b59"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx": "433d5fb07d460f3260016593677867c77b84a55f53d7a250ab3d848e775bd187"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx": "541d86d42a83b5d74b2d30003d2780d4b19a4b13faa80221da8a6c1ea1296dbe"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "1a4077a5dd474c320289c2843bf22c157c7666e9f055332bd2ced2637e72acc0"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": "8e8c2aae5dc1c5e5b8ce904c1075a0d4d22bb155186e30223785181183b93f97"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/eggheadz/MentionMenu.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/eggheadz/MentionMenu.jsx": "c885d37fafa890d6cce9341d8e168cb5bbcd5485180e48a5f713aff24b9c9d58"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "07c245182ded405b8acfa60f000a90db5684cbd4fb7d1590fa4dbc1bb974e35b"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/tasks/TasksView.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/tasks/TasksView.jsx": "656e5b25462b5697cb52d86c7baed4d489428aff1ca03e61a4b9e408c3d99e17"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/tasks/approvals/ApprovalTaskRow.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/tasks/approvals/ApprovalTaskRow.jsx": "3f49d4359cada807c9482e26e7c25958cdd76854e462f050ee1f3060dcec4ee4"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/tasks/approvals/RejectReason.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/tasks/approvals/RejectReason.jsx": "c55608ec51cd9ffe58a6577c7d3490a84d79a26b86d03f6280e38d07995e8818"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ui/AnchoredPopover.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ui/AnchoredPopover.jsx": "6f3c1db5a6a42b98a311c3a42eed4b7679506c31a68da955fe0e2309d5acbf99"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ui/InlineRenameInput.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ui/InlineRenameInput.jsx": "73bcac22c68c289821b39a518f616613c27a725cf980f35df4bdafeeaebde499"
+    },
+    "helpingwithtech/eggzChromeExtension:src/content/content.js": {
+      "helpingwithtech/eggzChromeExtension:src/content/content.js": "3a43f349ba7a6cc32022f83957b2562af16a23ab34bc1ebab21b81c2c5ec0507"
+    },
+    "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": {
+      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "3c8d2895f9cd35f9f2b1dd7ac2ea7ac32934fe845f3ff346f8da7a7740da32b3"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "9a4fcc467e29bb0dcea183c2fb0decaf05de6df543d5b6f5526ba730ce974496"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": "0cd642f9728c8d0a46fcc255d8d5b9f740687ace95002e1b389b603681822116"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "4c1217743264f1d69c5011574cb8f66fb8bdb93c2c5ec7aa33c0118a703d154c"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "3c232552439c3f226028154502f92504850c4970e8b35b0792f5ddbbad63f440"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "662b62c67f2563e29b0f91b5a170bd69292329a66899d56ec532c980fc4982a9"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/askChord.js": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/askChord.js": "f516ca9f2a37e2bafdd5bd332c0e512e5d25f536b2e85ae55cfe7567cef13195"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/collectOverlay.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/collectOverlay.js": "4a2cb804cc814bae7c878776df72ae10485c799eb317ec7a45fe8b24a0004150"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/useApprovalTasks.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/useApprovalTasks.js": "b08dd2f3938e68571b3cb3cc035865de2e3886ca4e5b849679a8b824a7e72a97"
+    },
+    "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "cc0f9cf8f6f073d5129a56658cfd61866cefa40294c62984def5d6aa57bfeb4d"
+    },
+    "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "fd4ab066ed1bcf7bd1623831b303660ff4c3bc695e78ee572a2b071e4add6eed"
+    }
+  },
+  "doc": "c30a95b249d090214bcb05c98050064860c8e06adb967c6340e339642d95b93a",
+  "reason": "Compared the manifest keys and every key handler in the extension at b6470640 (PR 843) with the tables. The keys, the save picker messages and the newest-first undo are correct."
+}

@@ -1,9 +1,31 @@
 ---
 title: "Open Tabs view"
-description: "See every tab in every Chrome window in one tidy list, then jump, rename, suspend, save, group, organize, and close duplicates from one place"
+description: "See every open tab in every Chrome window in one list: jump to a tab, rename it, put it to sleep, save, move or group it, close duplicates and use Organise"
 icon: "table-columns"
 keywords: ['open tabs', 'all tabs', 'save window', 'suspend others', 'close duplicates', 'tab groups', 'organize']
+version: 18
+created: 2026-06-15
+updated: 2026-12-20
+covers:
+  - helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OrganiseSheet.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/Settings.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/openTabs.js
+  - helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js
+  - helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js
+  - helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx
+  - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
+  - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
 ---
+Version 18. First written 15 Jun 2026. This version 20 Dec 2026.
 
 You know the tab is open. You just cannot find which of your four windows it is in.
 
@@ -19,7 +41,7 @@ Open Tabs is a live list. As you open, close, and jump between tabs, the view ke
 
 Open Tabs is in both surfaces.
 
-In the card and side panel it is the first of three tabs along the top: **Open Tabs**, **Workspaces** and **Tasks**. Its heading shows how many tabs you have open, with **Organize** and, when there are duplicates, a close-duplicates button beside it.
+In the card and side panel it is the first of three tabs along the top: **Open Tabs**, **Workspaces** and **Tasks**. Its heading shows how many tabs you have open, with **Organise** and, when there are duplicates, a close-duplicates button beside it.
 
 On the dashboard, click **Open Tabs** at the top of the sidebar, where it shows how many tabs you have, kept up to date. The whole main area becomes the list, with room to breathe.
 
@@ -27,7 +49,7 @@ On the dashboard, click **Open Tabs** at the top of the sidebar, where it shows 
 
 Two settings shape the list on both surfaces, both under **Settings → Open Tabs view**.
 
-**Group by window** is on by default. The list gets a divider per Chrome window, **This window** and **Window 2** and so on. A private window reads **(Incognito)** after its name. Turn it off for one flat **All open tabs** list. Click a window's divider, or its arrow, to fold that window's tabs away.
+**Group by window** is on by default. The list gets a divider per Chrome window, named after the workspace that window shows. When two windows show the same workspace, the divider also shows which one it is, such as **Birdsong Pottery · window 1 of 2**. A window that shows no workspace reads **Unsaved** with a number and its tab count, such as **Unsaved 1 · 6 tabs**. The divider for the window you are in starts with **This window**, then a middle dot and the workspace name, or its unsaved name. A private window reads **(Incognito)** after its name. Turn it off for one flat **All open tabs** list. Click a window's divider, or its arrow, to fold that window's tabs away.
 
 **Sort tabs by** offers **Window order (tab strip)** to mirror the order of your real tabs, **Most recently active** to float what you touched last, or **Site name (A–Z)** to group by site.
 
@@ -41,15 +63,15 @@ Click any row and you go straight to that tab, even if it is in another window. 
 |--------|--------------|
 | **Rename tab** | Type your own name right in the row. Enter saves, Esc cancels. See [why renaming helps](/help/unscrambled-tabs/manage-tabs#rename-any-tab). |
 | **Free memory** | Puts that tab to sleep and frees its memory. It stays on the tab strip and reloads when you click it. Hidden on the tab you are using and on tabs already asleep. |
-| **Save to workspace** | Saves the tab into a workspace so it is safe to close. Click it to pick a workspace, or click it again to save straight to your active one. |
-| **Save as resource** | Files the tab into a workspace's saved links instead. It picks the same way. |
-| **Close tab** | Closes it, right from the list. |
+| **Copy to workspace** | Copies the tab into another workspace while leaving it open where it is. Click the Copy icon to open a list of workspaces (the workspace the tab is in is not listed), then click a workspace to put a copy there. You can also open the row's **Move** menu and choose **Copy tab to workspace…**. |
+| **Save as resource** | Click to open a list of workspaces, then click one to save the page there as a link. There is no **Undo** button. To take it back, delete the link in the **Resources** pane of that workspace. |
+| **Close tab** | Closes the tab right from the list, with no **Undo** button in eggz. |
 
-The two save buttons only show once you have at least one workspace.
+**Copy to workspace** only shows when you have at least one workspace other than the one the tab is in, and does not show for an incognito tab or a Chrome page. After a copy, a message with an **Undo** button shows for 10 seconds. Click **Undo**, or press **⌘Z** on a Mac (**Ctrl+Z** on Windows and Linux) while the message shows, to undo the copy. After 10 seconds a copy has no **Undo**, so open the dashboard, go to the **Tabs** pane of that workspace, hover the page and click **Remove tab**. If that workspace was showing in another window, the copy also opened a tab there, so close that tab instead. **Save as resource** shows once you have at least one workspace.
 
 Two small markers help you triage. A green dot means that tab is front-and-centre in its window. A green check means it is already saved in the workspace you are viewing.
 
-On the dashboard you can drag any row onto a workspace in the sidebar to file the tab there. Hold **⌥ Option** (**Alt** on Windows and Linux) as you let go to copy instead of move, and you can undo any drop for ten seconds afterwards. In the card and side panel, your workspaces are on another tab, so use the row's **Save to workspace** button instead. See [Moving tabs](/help/unscrambled-tabs/moving-tabs).
+On the dashboard you can drag any row onto a workspace in the sidebar to file the tab there. Hold **⌥ Option** (**Alt** on Windows and Linux) as you let go to copy instead of move, and you can undo a drop on a workspace for ten seconds afterwards. In the card and side panel, your workspaces are on another tab, so use the row's **Copy to workspace** icon or **Move** menu instead. See [Moving tabs](/help/unscrambled-tabs/moving-tabs).
 
 To take several at once, hover a row and a small square appears where its icon was. Click it to start selecting, then **⌘-click** (**Ctrl-click**) for one more row or **Shift-click** for a run of them. Drag any selected row and the whole selection goes together.
 
@@ -58,44 +80,131 @@ While you are selecting, the heading is replaced by a bar reading **N selected**
 | Button | What it does |
 |--------|--------------|
 | **Select all** | Selects every tab in the list |
-| **Group tabs** | Puts the selected tabs into one Chrome tab group. See [Chrome tab groups](#chrome-tab-groups) |
-| **Free memory** | Puts the selected tabs to sleep |
-| **Close** | Closes the selected tabs |
+| **Group tabs** | Makes one Chrome tab group in each window that has selected tabs, and no tab changes window. See [Chrome tab groups](#chrome-tab-groups) |
+| **Free memory** | Puts the selected tabs to sleep, skipping the tab in use in each window and tabs already asleep. A sleeping tab wakes when you click it |
+| **Close** | Closes the selected tabs, with no **Undo** button in eggz |
 | **Clear** | Ends the selection. **Esc** does the same |
+
+Chrome can reopen a closed tab with its own shortcut, **⌘Shift+T** on a Mac or **Ctrl+Shift+T** on Windows and Linux. Each press reopens the last thing that closed.
+
+### Move a tab from the Move menu
+
+The **Move** menu is not available while you are selecting tabs or renaming one.
+
+1. Hover a row and click **Move**, or right-click the row. The menu opens.
+2. Click an item in the menu.
+3. If a list opens, click a group, a window or a workspace. The tab moves or copies straight away.
+
+| Item | What it does |
+|------|--------------|
+| **Move to group…** | Puts the tab in another Chrome tab group in the same window, or in a new one with **New group**. A pinned tab asks you to confirm first, because Chrome unpins it. |
+| **Move to window…** | Puts the tab at the end of another window, where it stays open. Shown only when another Chrome window is open. |
+| **Move tab to workspace…** | Saves the tab there and closes it here, though a pinned tab stays open. Shows an **Undo** button. |
+| **Copy tab to workspace…** | Saves a copy there and leaves the tab open here. Shows an **Undo** button. |
+| **Ungroup tab** | Takes the tab out of its group. Shown only for a tab in a group. |
+
+**Move to group…**, **Move to window…** and **Ungroup tab** have no **Undo** button. To reverse one, open the tab's **Move** menu again and move it back.
 
 ## Whole-window moves {#whole-window-moves}
 
-When grouping by window is on, each window's divider carries two bigger levers. On the dashboard they are words. In the side panel they are small icons that show on hover, each with a tooltip.
+When grouping by window is on, each window's divider carries two bigger levers. On both the dashboard and the side panel, they show only while the pointer is on the divider, so hover it first. On the dashboard they are the words **Save all** and **Free memory**. In the side panel they are small icons. On both, a tooltip says what each button does.
 
-**Save all** saves every tab in that window into a new workspace. In the side panel its tooltip reads **Save all tabs in this window to a workspace**. It opens the same **New Workspace** box as **New**, with the window's name typed in and highlighted so you can type over it. Under **Folder**, choose **No folder**, one of your folders, or **New folder**. Click **Create Workspace** and the whole window is saved, and the window now uses that workspace. This is the one to use when the window *is* the project.
+**Save all** saves every web page in a window into a new workspace.
 
-**Free memory** in a window's header puts every eligible background tab in that window to sleep at once, leaving your current tab awake. In the side panel it is a small moon icon, and its tooltip reads **Suspend all background tabs in this window**. Private windows don't have it.
+1. Hover the window's divider. **Save all** appears.
+2. Click **Save all**. Its tooltip reads **Save all tabs in this window to a workspace**. The **New Workspace** box opens with a name typed in.
+3. Type a new name if you want a different one.
+4. Under **Folder**, choose a folder if you want one.
+5. Click **Create Workspace**. The box closes.
+
+An Unsaved window then uses the new workspace. A window that already shows a workspace stays on it, and the new workspace gets a copy of its tabs.
+
+There is no Undo button, so to take it back, delete the new workspace.
+
+**Free memory** in a window's header puts every eligible background tab in that window to sleep at once, leaving your current tab awake. In the side panel it is a small moon icon. Its tooltip reads **Suspend all background tabs in this window**. After you click it, a message says how many tabs it freed, or reads **Nothing here to free**. A sleeping tab wakes when you click it. Private windows don't have it.
 
 ## Chrome tab groups {#chrome-tab-groups}
 
 Tabs you have grouped in Chrome show up as a heading with the group's name and colour, and its tabs sit underneath. Click the heading's arrow to fold the group away.
 
-The heading's **⋯** menu, or a right-click on it, has **Rename**, a row of colours, **Ungroup** and **Close group**.
+The heading's **⋯** menu, or a right-click on it, has a row of colours, **Rename**, **Ungroup** and **Close group** (with the group's tab count). **Ungroup** breaks up the group and leaves its tabs open. **Close group** closes every tab in it, and has no Undo button in eggz. Chrome can reopen a closed tab with its own shortcut, ⌘Shift+T on a Mac or Ctrl+Shift+T on Windows and Linux. Each press reopens the last thing that closed.
 
 You can also drag a group. Drag its heading up or down to reorder it, or onto another window's divider to move the whole group to that window. Drag a tab above or below another tab, or onto a group's heading, to move it in your tab strip and into that group.
 
-To make a group from tabs you already have, select them and click **Group tabs** on the bar that appears. Chrome unpins a tab when it joins a group, so if your selection includes pinned tabs, a box reads **Group a pinned tab** (or **Group pinned tabs**) and asks you to confirm with **Group and unpin it** (or **Group and unpin them**).
+To make a group from tabs you already have open:
+
+1. Hover a row and click the small square to select the tab.
+2. Select the other tabs the same way.
+3. Click **Group tabs** on the bar that appears. A heading appears over the selected tabs.
+
+Chrome unpins a tab when it joins a group. If your selection includes pinned tabs, a box reads **Group a pinned tab** (or **Group pinned tabs**) and asks you to confirm with **Group and unpin it** (or **Group and unpin them**).
+
+**Group tabs** makes one group in each window that has selected tabs. No tab changes window. When it makes one group, a name field opens so you can type a name. When it makes two or more, no field opens. To name one of those, choose **Rename** in its **⋯** menu.
+
+**Group tabs** has no Undo button. To undo it, choose **Ungroup** in the group's **⋯** menu. A pinned tab that was unpinned stays unpinned.
+
+When Chrome refuses some tabs, a message says Chrome would not group them and that they are still selected. Click **Group tabs** again to try again.
 
 Groups show as headings when **Sort tabs by** is **Window order (tab strip)**. In the other two sorts the tabs are spread out, so each tab wears a coloured dot and its group's name instead.
 
 Your workspaces keep their tab groups too. See [Workspaces](/help/unscrambled-tabs/workspaces#the-tabs-inside-a-workspace).
 
-## Organize with AI {#organize-with-ai}
+## Organise open tabs {#organize-with-ai}
 
-**Organise** sits in the Open Tabs heading, in the card, the side panel and the dashboard. Click it and eggz reads your open tabs across every window and proposes a tidy-up in an **AI Organize** box with three modes:
+**Organise** groups, reorders or bookmarks your open tabs.
+
+1. Click **Organise** beside the **Open Tabs** heading. With little room, the button is an icon alone. The **Organise tabs** box opens while eggz reads your tabs.
+2. Click **Group**, **Reorder** or **Bookmark** at the top of the box. A preview appears.
+3. Click the gold button at the bottom of the box to apply it.
+
+Click **Stop** while eggz reads to close the box and change nothing. Once the preview appears, **Cancel**, the **Close** cross and **Esc** close the box and leave your tabs as they are.
 
 | Mode | What it does | Button |
 |------|--------------|--------|
-| **Group** | Sorts your tabs into named groups | **Apply Groups** |
-| **Reorder** | Puts your tabs in a sensible order | **Reorder Tabs** |
-| **Bookmark** | Proposes where to file each group in your workspaces | **Save to Workspaces** |
+| **Group** | Puts your tabs into Chrome tab groups. | **Group tabs**. Off when nothing would change. |
+| **Reorder** | Puts your tabs in order inside each window. | Shows how many tabs will move, such as **Reorder 12 tabs**. With none to move, it shows **Reorder tabs**. Clicking it then shows **All your tabs are in order already**. |
+| **Bookmark** | Saves each group as a folder in the **Resources** of a workspace. Your tabs stay open. | Shows the tab count, such as **Bookmark 12 tabs**. |
 
-Organize needs you to be signed in to eggz and at least 3 open tabs. If either is missing, a short message tells you so.
+### Choose how to group your tabs
+
+- **Group by** (**Group**): Pick **Job**, **Customer**, **Website** or **Type your own…**. Picking one groups your tabs again at once. Any edits you made in the preview are lost. The box then says **Regrouped. Your earlier edits were cleared.**
+- **Type your own…** (**Group**): Opens a field for one sentence of up to 200 characters that says how to group your tabs. Click **Regroup** or press **Enter**. Press **Esc** to close only that field.
+- **Windows** (**Group**): Shows when two or more windows are open. Pick **All windows** or one window to change the preview at once. Under an **Unsaved** window that has web pages, click **Save as new workspace…** to open the **New Workspace** box and save that window.
+- **Order by** (**Reorder**): Shows what the order follows. It follows your choice in **Group by**. Go back to **Group** to change it.
+- **Save to** (**Bookmark**): Each group has its own **Save to** field, so each group can go to a different workspace. It shows a workspace eggz matched, or **New workspace**. **New workspace** makes a workspace with the name of the group.
+
+### Change the preview
+
+Nothing in your tabs changes until you click the gold button. Right-click a tab row to open the same menu as **Move**.
+
+| To do this | How | Works in |
+|------------|-----|----------|
+| Rename a group | Click its name and type. Press **Enter** to save, or **Esc** to leave it as it was. | **Group**, **Bookmark** |
+| Move a tab to another group | Drag it onto that group, or hover its row, click **Move** and choose **Move to group…**. Choose **New group** in that list to make a new one. In **Reorder**, a tab goes only to a group in the same window. | **Group**, **Reorder**, **Bookmark** |
+| Move a tab to another window | Hover its row, click **Move** and choose **Move to window…**. Only other windows that show the same workspace appear. | **Group** |
+| Take a tab out of its group | Hover its row, click **Move** and choose **Ungroup tab**. It moves to a **Not grouped** list. You can also drag a tab there. | **Group** |
+| Break up a group | Hover the group and click **Ungroup**. A line with its own **Undo** button then appears in the box. | **Group** |
+
+### Undo what Organise did
+
+After you apply any mode, a message with an **Undo** button shows for 10 seconds. Click **Undo**, or press **⌘Z** on a Mac or **Ctrl+Z** on Windows and Linux.
+
+- After **Group** or **Reorder**, only the **Undo** button goes early if you close, move or regroup one of those tabs. The message stays.
+- After **Bookmark**, the **Undo** button stays for the full 10 seconds. **Undo** takes the saved pages out again and deletes each workspace that **Bookmark** made.
+
+After the message is gone, take it back by hand:
+
+- **Group**: Choose **Ungroup** in the **⋯** menu of each group that **Organise** made.
+- **Reorder**: Drag the tabs back in the **Open Tabs** list.
+- **Bookmark**: In a workspace you already had, delete the folder in its **Resources** pane. If **Bookmark** made a new workspace, delete that workspace.
+
+### When Organise cannot group your tabs
+
+- **Website** grouping works without signing in. **Reorder** also works without signing in, in order by website. **Job**, **Customer**, **Type your own…** and **Bookmark** open a box with **Sign in to eggz**, **Create a free account** and **Back to Website**. Sign in or create a free account to continue, or click **Back to Website** to return to **Website** grouping.
+- **Organise** leaves pinned tabs alone in **Group** and **Reorder**. In **Group**, tabs already in a group stay in it unless you move them in the preview.
+- With no web page open, a message says **No web pages are open to organise**. Open a web page, then press **Organise** again. If the window picked in **Windows** has no web page, the box says **Nothing to organise**. Click **Close**, press **Organise** again and pick another window.
+- **Bookmark** needs at least 2 open web pages. With fewer, the box says **Need at least 2 open tabs to organize into workspaces**. Open another page, then pick **Bookmark** again.
+- If eggz cannot be reached, a message says **Organise couldn't reach eggz**. Check your connection, then press **Organise** again.
 
 ## Close duplicates in one click {#close-duplicates-in-one-click}
 
@@ -103,7 +212,7 @@ Opened the same page three times across two windows? When the list spots duplica
 
 In the side panel, hover the button before you click. A box reads **Closes 3 duplicate tabs** and **One copy of each stays open.**, then lists each page with how many copies are open, such as *open twice* or *open 3 times*. Nothing closes until you click.
 
-One click closes the extras across every window. It always keeps the copy you are using, and it never touches pinned tabs or tabs you have renamed apart on purpose. The full rules are on [Rename & tidy tabs](/help/unscrambled-tabs/manage-tabs#close-duplicate-tabs-in-one-click).
+One click closes the extras across every window. A message says how many it closed, such as **Closed 3 duplicate tabs.** It always keeps the copy you are using, and it never touches pinned tabs or tabs you have renamed apart on purpose. There is no Undo button in eggz. One copy of each page is still open, so no page is lost. To get a closed tab back in Chrome, press ⌘Shift+T on a Mac or Ctrl+Shift+T on Windows and Linux. Each press reopens the last thing that closed. The full rules are on [Rename & tidy tabs](/help/unscrambled-tabs/manage-tabs#close-duplicate-tabs-in-one-click).
 
 ## eggheadz knows about these tabs too
 

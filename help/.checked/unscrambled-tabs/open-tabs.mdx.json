@@ -1,0 +1,57 @@
+{
+  "covers": {
+    "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e55256eedf3105256e34aad6d18354c692955f491966379cf915d3c33de011a7"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx": "0c7a3992f65691f6dde49b8ce176d68c4816d9a60f6cf5cde8dd973330713047"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "54a6e758a88a6fc7166ef7eaef76129a03b0d01a354185036d2f19d67d4f0c1e"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "21c6a7effa0ebc6c7364795c600ed9842e2c35921378b33c56a79159972c0f00"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "d099c5f74ae562a45d8e52b233556d000cc28a70d4e91473416ad2ef834b296c"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OrganiseSheet.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OrganiseSheet.jsx": "954edf7dac594bb6020401367cec2fa92066c1737bb9030579617558938edf62"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "e3f081d41413df4ea86ed458dd4caf857096e0298748b60a8e8b0b2784c9de3b"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": "bfee9d88036667ac49c1949391ce27807ac0cf8b9ff7a91d23d51304f222b5f8"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": "6988fe798e7a0e2be4df3f516bd59115a45292ab7015ec3861bc74e2a46993a9"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "59a239de797164cb395b961ae12feaebc574dfb16e889edf48c7a28da5a12d88"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "4c1217743264f1d69c5011574cb8f66fb8bdb93c2c5ec7aa33c0118a703d154c"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": "a19cd421c881476730f4aa35fd8fc944149177bb4939543bbfb090d0f84bc2b0"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "8a25a677cded302a0a8c750da653d096e9b825d6a4056de025d270e46f0b4573"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
+    },
+    "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "fd4ab066ed1bcf7bd1623831b303660ff4c3bc695e78ee572a2b071e4add6eed"
+    }
+  },
+  "doc": "8c12ecb0129d6281578978e90f4e373c1febcc1be738f0359f25a8bb3fb35d2e",
+  "reason": "Compared each statement with the extension at b6470640 (PR 843). The row copy, the selection bar, window levers, tab groups, Close duplicates and the three Organise modes act as the page says, and each task has its Undo or the way back after it."
+}

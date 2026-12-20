@@ -3,7 +3,47 @@ title: "Keyboard shortcuts"
 description: "Every eggz Tab Manager & Bill Capture keyboard shortcut in one place: search, eggheadz, the workspace quick switcher, saving tabs, and how to change any of them"
 icon: "keyboard"
 keywords: ['shortcuts', 'hotkeys', 'keyboard', 'quick switcher', 'command bar', 'undo']
+version: 10
+created: 2026-07-30
+updated: 2026-12-20
+covers:
+  - helpingwithtech/eggzChromeExtension:public/manifest.json
+  - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
+  - helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/askChord.js
+  - helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/tasks/TasksView.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/tasks/approvals/RejectReason.jsx
+  - helpingwithtech/eggzChromeExtension:src/content/content.js
+  - helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js
+  - helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/FolderField.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/eggheadz/MentionMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/tasks/approvals/ApprovalTaskRow.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ui/AnchoredPopover.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ui/InlineRenameInput.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/collectOverlay.js
+  - helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js
+  - helpingwithtech/eggzChromeExtension:src/lib/useApprovalTasks.js
+  - helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx
+  - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
 ---
+Version 10. First written 30 Jul 2026. This version 20 Dec 2026.
 
 Once you are bouncing between Birdsong Pottery and Marchmont Cafe a dozen times a day, reaching for the mouse starts to grate. This page lists every shortcut, tells you what each one actually opens, and shows you how to change them.
 
@@ -45,9 +85,11 @@ These work while the dashboard tab itself is the one you are looking at.
 
 Opens search over your workspaces, open tabs, saved tabs and saved links. Normally it focuses the ask bar in the extension with its search showing. If the dashboard is the tab you are on, it opens the dashboard's [command bar](/help/unscrambled-tabs/ai-and-search#the-command-bar) instead, which is the same search plus actions you can run by name. On the dashboard you can also just press **/**.
 
+On Windows and Linux, press **Alt+K** on a web page when you are not typing in a box to open the side panel with search showing, or inside the side panel or the card to open its ask bar with search showing. **Alt+K** does nothing on a Mac, on the dashboard or on Chrome's own pages. It is fixed, so Chrome does not list it with the other shortcuts and you cannot change it.
+
 ### Ask eggheadz
 
-Opens the side panel straight onto the chat and raises a small ask box over it, so you can type at once. See [Ask eggheadz & search](/help/unscrambled-tabs/ai-and-search).
+When the card or the side panel is already open in that window, the chat opens there. When neither is open, the side panel opens on the chat. A small ask box shows over the chat, ready to type in. See [Ask eggheadz & search](/help/unscrambled-tabs/ai-and-search).
 
 ### Jump to a workspace {#jump-to-a-workspace-alta}
 
@@ -57,13 +99,17 @@ The useful part is where the highlight starts. It lands on your previous workspa
 
 ### Save tab to a workspace
 
-Opens a small **Save to workspace** picker: your workspaces grouped by folder, with a search field ready for typing, and a green check on any workspace that already has this page. Choose one and the tab you are on is saved into it. The tab itself stays open.
+Opens a small **Save to workspace** picker: your workspaces grouped by folder, with a search field ready for typing, and a green check on any workspace that already has this page. Choose one and the tab you are on is copied into it. The tab itself stays open.
 
-To move a tab, meaning save it there and close it here, drag it or use the right-click menu. See [Moving tabs](/help/unscrambled-tabs/moving-tabs).
+A message confirms the copy, such as "Copied 1 tab to Birdsong Pottery", and shows an **Undo** button for 10 seconds. After 10 seconds, take the copy back from the dashboard: open the **Tabs** pane of that workspace, hover the page and click **Remove tab**. If that workspace was showing in another window, the copy also opened a tab there, so close that tab instead.
+
+If the page is already in that workspace, the message starts with "Already in" and the workspace name, and nothing changes. A Chrome page, the New Tab page or an eggz page is not saved, and the message is "This page can’t be saved to a workspace." An incognito tab is not saved either, and the message is "Incognito tabs can’t be copied to a workspace."
+
+To move a tab, meaning save it there and close it here, drag it, use the **Move** menu on its row in **Open Tabs**, or right-click the web page. See [Moving tabs](/help/unscrambled-tabs/moving-tabs).
 
 ### Undo
 
-While an undo message is still on screen, **⌘Z** (**Ctrl+Z**) takes the newest one back. That covers a drop (**"Moved 1 tab to…"**), a task you ticked (**Done. Nice work.**), and an approval or rejection. Press it again for the one before. It never steals ⌘Z from a text box you are typing in. See [Undo](/help/unscrambled-tabs/moving-tabs#undo) and [Tasks](/help/unscrambled-tabs/tasks).
+While an undo message is still on screen, **⌘Z** (**Ctrl+Z**) takes the newest one back. That covers a tab moved or copied into a workspace, a page added to **Resources** by dragging, an **Organise** change (**Group**, **Reorder** or **Bookmark**), a task you ticked (**Done. Nice work.**), and an approval or rejection. Only the newest move or copy can be undone. A second move or copy replaces the first, so pressing the shortcut again does not bring back an older move. When two messages with **Undo** are on screen at once, such as a move and a ticked task, **⌘Z** (**Ctrl+Z**) takes the newest first. Press it again for the other one. It never steals ⌘Z from a text box you are typing in. See [Undo](/help/unscrambled-tabs/moving-tabs#undo) and [Tasks](/help/unscrambled-tabs/tasks).
 
 ## Shortcuts in the lists
 
@@ -71,13 +117,30 @@ These work inside the side panel, the card and the dashboard once the thing they
 
 | Where | Key | What it does |
 |-------|-----|--------------|
+| **Open Tabs**, a row | ⌘-click (Ctrl-click) | Select one more tab |
+| **Open Tabs**, a row | **Shift**-click | Select each tab between the last one and this one |
+| **Open Tabs** | **Esc** | Clear the selection |
+| Dashboard, open workspace **Tabs** list | ⌘-click (Ctrl-click), **Shift**-click, **Esc** | Select one more tab, select each tab between the last one and this one, clear the selection |
+| Dashboard sidebar, ticked workspaces | **Esc** | Clear the ticks |
+| Dragging a tab | Hold ⌥ **Option** (**Alt**) as you let go | Copy the tab instead of moving it. With **Keep the original tab open when dragging to a workspace** turned on, move an open tab instead of copying it. |
+| Command bar | ↑ / ↓, **Enter**, **Esc** | Move through results, pick one, go back a step or close it |
 | Ask bar search | ↑ / ↓, **Enter**, **Esc** | Move through results, open one, close search |
 | Chat | ⌘I (Ctrl+I) | Put the cursor in the chat's own box |
+| Ask bar and chat box | **Enter**, **Shift**+**Enter** | Send, or start a new line |
+| Ask bar or chat box, list after typing @ | ↑ / ↓, **Home**, **End**, ← / →, **Enter** or **Tab**, **Esc** | Move through the list, change the kind, pick one, close it |
 | Tasks, search | **Esc** | Close task search |
 | Tasks, a task | **Space** or **Enter** | Tick it |
+| Tasks, an approval | ⌘-click (Ctrl-click), **Shift**-click, **Esc** | Tick one more approval, tick each approval between the last one and this one, clear the ticks or close the open approval |
 | Tasks, reject reason | ⌘Enter (Ctrl+Enter), **Esc** | Send the reason and reject, or keep the task |
 | The **+** menu | ↑ / ↓, **Home**, **End** | Move through its rows |
+| **Workspace name** field, when you make a workspace | **Enter** | Create the workspace |
+| **New Workspace**, **Folder** list | ↑ / ↓, **Home**, **End**, **Enter**, **Esc** | Move through it, pick one, close the list |
+| **Organise**, **Type your own…** field | **Enter**, **Esc** | Regroup the tabs, or close only that field and keep the box open |
+| A name or link you are editing | **Enter**, **Esc** | Save it, or leave it as it was |
 | Floating card | **Esc** | Fold the card away |
+| The pill the card folds into | **Enter** or **Space** | Open the card again |
+| Stripe billing page, eggz tick boxes | **Shift**-click | Tick each row between the last one and this one |
+| An open menu or box | **Esc** | Close it. The two password boxes for backups close with **Cancel** only. |
 
 ## Change or add shortcuts {#change-or-add-shortcuts}
 

@@ -1,9 +1,29 @@
 ---
 title: "Moving tabs into workspaces"
-description: "Drag tabs into a workspace, folder or saved-links section, move by default, hold ⌥ Option or Alt to copy, and undo any drop"
+description: "Drag a tab into a workspace to move or copy it, or use its Move menu, with 10 seconds to undo the move or copy"
 icon: "arrow-right-arrow-left"
 keywords: ['drag and drop', 'move tab', 'copy tab', 'undo', 'option key', 'alt key']
+version: 10
+created: 2026-08-01
+updated: 2026-12-20
+covers:
+  - helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/Settings.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/ResourcesPanel.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/SidebarRail.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/commands.js
+  - helpingwithtech/eggzChromeExtension:src/lib/dragChip.js
+  - helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js
+  - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
+  - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
 ---
+Version 10. First written 1 Aug 2026. This version 20 Dec 2026.
 
 The supplier price list you opened this morning belongs with Marchmont Cafe, not with the job you are actually doing. Dragging is how it gets there.
 
@@ -23,7 +43,16 @@ You can also drag a saved tab, meaning any row in a workspace's **Tabs** pane on
 
 ## Where you can drop it
 
-In the card and side panel, **Open Tabs** and **Workspaces** are separate tabs, so an open tab and a workspace are never on screen together there. Dragging an open tab onto a workspace happens on the dashboard, where the Open Tabs list sits beside the sidebar. In the card and side panel, click the row's **Save to workspace** button instead.
+In the card and side panel, **Open Tabs** and **Workspaces** are separate tabs, so you cannot drag an open tab onto a workspace there. Dragging works on the dashboard, where the **Open Tabs** list sits beside the sidebar with your workspaces.
+
+To move a tab from the card or side panel:
+
+1. Hover over the row to show the **Move** button.
+2. Click **Move** to open the menu.
+3. Click **Move tab to workspace…** to see your other workspaces.
+4. Click a workspace. The tab is saved there and closed here. A pinned tab stays open.
+
+To copy a tab instead and keep it open where it is, hover over the row, click the **Copy to workspace** icon, then click a workspace. Both choices appear only when you have another workspace besides the one the tab's window shows, and they do not appear for an incognito tab or a Chrome page.
 
 | Drop it on | What happens |
 |---|---|
@@ -31,7 +60,7 @@ In the card and side panel, **Open Tabs** and **Workspaces** are separate tabs, 
 | A pinned workspace's icon on the dashboard's slim sidebar | The same thing, with no need to open the sidebar first |
 | A folder | Hold still over the folder for a moment and it opens, then drop on a workspace inside it. Dropping on the folder itself does nothing, because a folder holds workspaces rather than tabs |
 | A workspace in the dashboard, from the side panel | Drag a tab out of the side panel's Open Tabs list and drop it on a workspace in the dashboard, and the other way round. Both need to be open in the same browser |
-| The **Resources** pane, or one of its named sections, on the dashboard | A saved tab is filed as a saved link instead of a tab |
+| The **Resources** pane, or one of its named sections, on the dashboard | A saved tab becomes a saved link and is no longer in the **Tabs** pane. An open tab is saved as a link and stays open |
 | Another row in the Open Tabs list | The tab moves to that spot in your tab strip, joining a tab group if you drop it on or inside one. This works when **Sort tabs by** is **Window order (tab strip)** |
 
 ## Move is the default, hold a key to copy
@@ -62,9 +91,17 @@ This setting is about open browser tabs only. Dragging a saved tab or a saved li
 
 ## Undo {#undo}
 
-Every drop can be taken back.
+After a tab is moved or copied into a workspace, or a tab or a link is added to the **Resources** pane, a message shows in the corner for ten seconds. It says what happened, such as **"Moved 1 tab to Marchmont Cafe."**, with an **Undo** button and the undo shortcut beside it. Click **Undo**, or press **⌘Z** on a Mac or **Ctrl+Z** on Windows and Linux.
 
-When a drop lands, a message appears in the corner, **"Moved 1 tab to Marchmont Cafe."**, with an **Undo** button and the undo shortcut beside it. You have ten seconds, and two ways to use them: click **Undo**, or press **⌘Z** (**Ctrl+Z** on Windows and Linux).
+These moves have no **Undo** button:
+
+- A tab dropped on another row in the **Open Tabs** list.
+- A tab group dragged to another place or another window.
+- A saved tab dragged to a new place in its own list.
+- A saved link dragged to a new place in its list or to another section.
+- A tab moved by right-clicking a web page and choosing **Move tab to workspace**. No message shows for it.
+
+To reverse one of the first four, drag the item back to where it was. To reverse a tab moved with **Move tab to workspace**, follow [Take back a move or a copy after the message has gone](#take-back-a-move-or-a-copy-after-the-message-has-gone).
 
 <Note>
 The keyboard shortcut only works while the message is on screen, and it never takes ⌘Z away from a text box. If you are typing in a rename field or the search box, ⌘Z undoes your typing, as it should.
@@ -78,17 +115,33 @@ Undoing a move puts the tab back where it was. Where Chrome still has the tab in
 
 Undoing a copy removes the copy and closes any tab the copy opened.
 
-Either way, a short message confirms it: **"Move undone. 1 tab reopened."**
+After **Undo**, a short message says what was undone. After a move, it reads **"Move undone."** After a copy, it reads **"Copy undone."** When a tab is opened again, the message also gives the number of tabs reopened, such as **"Move undone. 1 tab reopened."**
 
 <Warning>
 Undo covers the last drop only, and only for ten seconds. It also stays out of the way of anything else you did in the meantime. If you renamed a workspace or added a link somewhere else while the message was up, that is left exactly as you left it.
 </Warning>
 
+### Take back a move or a copy after the message has gone
+
+Before you start, use the dashboard in a window that does not show the workspace the page went to. In a window that shows the workspace, **Remove tab** also closes the open page. If that is the only window open, open a new Chrome window and open the dashboard there. Select the workspace and hover over the page in its **Tabs** pane to see its buttons.
+
+To take back a move:
+
+1. Click **Open in new tab**. The page opens in a new browser tab.
+2. Switch back to the dashboard tab.
+3. Click **Remove tab** on that page. The page leaves the workspace.
+
+To take back a copy, click **Remove tab** on that page. If that workspace was showing in another window, the copy also opened a tab there. Close that tab instead.
+
+To take back a link added to **Resources**, delete the link in the **Resources** pane.
+
 ## Other ways to move a tab
 
 Dragging is not the only route.
 
-Right-click any web page and choose **eggz Tab Manager & Bill Capture → Move tab to workspace**, then pick one. The tab is saved there and closed here. A pinned tab is saved and stays open. Your most recently used workspaces are listed first, up to 200 of them, and archived workspaces are left out. If you have more, the last line reads **Showing 200 of N — open the panel for the rest**.
+In the Open Tabs list, hover over a row and click **Move**, or right-click the row, to open the Move menu. You can choose **Move tab to workspace…**, **Move to group…**, **Move to window…** or **Ungroup tab**. A move to a tab group, to a window or out of a group has no **Undo** button. Use the same menu to move the tab back. See [Open Tabs view](/help/unscrambled-tabs/open-tabs#what-you-can-do-with-a-tab).
+
+Right-click any web page and choose **eggz Tab Manager & Bill Capture → Move tab to workspace**, then pick a workspace. The tab is saved there and closes. No message shows, and there is no **Undo** button. To take it back, see [Undo](#undo). A pinned tab is saved and stays open. A Chrome page, an eggz page or an incognito tab is not moved, and no message says so. The tab just stays open. Your most recently used workspaces are listed first, up to 200 of them, and archived workspaces are left out. If you have more, the last line reads **Showing 200 of N — open the panel for the rest**.
 
 On the dashboard, press **⌘K** (**Ctrl+K**), type *move*, and choose **Move tab to workspace…**. See [the command bar](/help/unscrambled-tabs/ai-and-search#the-command-bar).
 

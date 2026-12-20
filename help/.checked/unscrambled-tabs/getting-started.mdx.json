@@ -1,0 +1,48 @@
+{
+  "covers": {
+    "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e55256eedf3105256e34aad6d18354c692955f491966379cf915d3c33de011a7"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": "a202d00a9e5f13bb63b5eb9120942b71f890350ea634b698a0dad06c4766c4df"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "54a6e758a88a6fc7166ef7eaef76129a03b0d01a354185036d2f19d67d4f0c1e"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "21c6a7effa0ebc6c7364795c600ed9842e2c35921378b33c56a79159972c0f00"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "59a239de797164cb395b961ae12feaebc574dfb16e889edf48c7a28da5a12d88"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx": "433d5fb07d460f3260016593677867c77b84a55f53d7a250ab3d848e775bd187"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/WorkspaceIconSlot.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/WorkspaceIconSlot.jsx": "44fa82284c8bbab12bffd04e1f3efb08c45b163ffb9094458e307a51ab16e573"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/WorkspaceList.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/WorkspaceList.jsx": "b7af743a9216c158239f42fc2da1ba22b9ff659aa69704bc08efe2846dea73c2"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": "260ab641112a66662d8dc8fa4249b725bd6fdbacd824544a77e0eaa49b9eeeea"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
+    },
+    "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "fd4ab066ed1bcf7bd1623831b303660ff4c3bc695e78ee572a2b071e4add6eed"
+    }
+  },
+  "doc": "0e5aee762ec85514c682fe583d0256bc8ad99399edb32151c8af09b604a245f2",
+  "reason": "Walked the welcome screens, the New Workspace box and the move, copy and drag steps against the extension at b6470640 (PR 843). The words on screen, the order of the steps and the way to take back a copy are correct."
+}

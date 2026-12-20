@@ -1,0 +1,51 @@
+{
+  "covers": {
+    "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e55256eedf3105256e34aad6d18354c692955f491966379cf915d3c33de011a7"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "855ea14bb1bdd0451f221adb467b997abaa30c8b3cfcacafd49cab9d7cbd1a0c"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": "a202d00a9e5f13bb63b5eb9120942b71f890350ea634b698a0dad06c4766c4df"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "54a6e758a88a6fc7166ef7eaef76129a03b0d01a354185036d2f19d67d4f0c1e"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": "bfee9d88036667ac49c1949391ce27807ac0cf8b9ff7a91d23d51304f222b5f8"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "59a239de797164cb395b961ae12feaebc574dfb16e889edf48c7a28da5a12d88"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/ResourcesPanel.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/ResourcesPanel.jsx": "2a1f220423e73592bdda550a7d133d98e0ae269dcf7dea0513f8fbe621c63c69"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "3c232552439c3f226028154502f92504850c4970e8b35b0792f5ddbbad63f440"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarRail.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarRail.jsx": "ec7bb3133886a60da70c886b3b55a16af562698dcdd9b8844518d95c73ec4e7c"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "662b62c67f2563e29b0f91b5a170bd69292329a66899d56ec532c980fc4982a9"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/commands.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/commands.js": "cc8ffacf517c8174d844320e8687f9aade8f6741ced3f8bbf0940f46bed16254"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": "260ab641112a66662d8dc8fa4249b725bd6fdbacd824544a77e0eaa49b9eeeea"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
+    },
+    "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "fd4ab066ed1bcf7bd1623831b303660ff4c3bc695e78ee572a2b071e4add6eed"
+    }
+  },
+  "doc": "0ee39ecace0f1b085eb9930999a76927dca7797234164d4bd90172c94d36b7bc",
+  "reason": "Compared each drop target, the drag label, the messages and the Move menu with the extension at b6470640 (PR 843). The page names the moves with no Undo and gives a working way to take back a move or a copy after ten seconds."
+}

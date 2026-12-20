@@ -43,7 +43,7 @@
       "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": "a19cd421c881476730f4aa35fd8fc944149177bb4939543bbfb090d0f84bc2b0"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "1ffa83b7d713399fc65a8739e75c9d2d70e29c7a3dd717dcf98ec14097b735f2"
+      "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "c3e5c6c9f5a88d29a6015129b7b9d7ac4e6b90df9808b90cdb42e7a962ec1b0e"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
@@ -53,5 +53,5 @@
     }
   },
   "doc": "475b50637524a569323299fa6f192234fd6013be84a4b45950c975d747964e66",
-  "reason": "eggzChromeExtension PR 848: the worker gains two messages for files dropped on the small icon, which no screen sends yet. The guide was read in full and no step in it changes."
+  "reason": "eggzChromeExtension PR 886: the Organise section was read against the change to organisePlan.js. No screen uses the new marks yet, so no step in the guide changes."
 }

@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "18c0016d45e3693bb74b0e097018a29867e6dd85708baba8d09d22fa444db339"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e55256eedf3105256e34aad6d18354c692955f491966379cf915d3c33de011a7"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "78f1a84e770eb4f4b52c82355467e123b1a2e80dd08bb1fe63a1237b491f5703"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "855ea14bb1bdd0451f221adb467b997abaa30c8b3cfcacafd49cab9d7cbd1a0c"
@@ -25,7 +25,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "21c6a7effa0ebc6c7364795c600ed9842e2c35921378b33c56a79159972c0f00"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "e3f081d41413df4ea86ed458dd4caf857096e0298748b60a8e8b0b2784c9de3b"
+      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
     },
     "helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx": "69dff1713724c5dc007a97921bb26fa635c99e1175b73c58158e07c09dab0b59"
@@ -103,9 +103,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "cc0f9cf8f6f073d5129a56658cfd61866cefa40294c62984def5d6aa57bfeb4d"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "fd4ab066ed1bcf7bd1623831b303660ff4c3bc695e78ee572a2b071e4add6eed"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "16e3b01ab63bba851bd37caa77b59e899105674017e1b9c7b9304046d5fb59bc"
     }
   },
   "doc": "c30a95b249d090214bcb05c98050064860c8e06adb967c6340e339642d95b93a",
-  "reason": "Read the guide against eggzChromeExtension PR 845 at 6db9b606. AnchoredPopover.jsx gains only an optional hover delay that is 0 unless a caller sets it. Esc still closes an open menu through the same unchanged code, and no key, key handler or menu step in the guide changes."
+  "reason": "Read the statements on Organise, windows and workspaces against eggzChromeExtension PR 846 at 7db6d21e. That PR changes only where Organise can send a tab. No key, key handler or undo step in the guide changes."
 }

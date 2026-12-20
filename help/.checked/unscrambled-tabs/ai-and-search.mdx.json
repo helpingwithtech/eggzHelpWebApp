@@ -7,7 +7,7 @@
       "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "075022ef94e4d4e3e9e287bf1ab7badb1ec7d3a690fb3cfb8674fe141cf90611"
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "1daa594df7ba2b4c86f0c9433da595c6dc84769af8c5b03ab37ab0a67b7fa439"
     },
     "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "2b19e363d53e9ba27641918600cdb57de09b2f9ca1572f1027ccc272b2232553",
-  "reason": "The ask bar stays live and in the same place, and the guide does not describe selected tabs."
+  "reason": "eggzChromeExtension PR 924 changes only what the chat's waiting line says and what a screen reader hears while eggheadz works; this guide names neither, and no step, button or task in it changes."
 }

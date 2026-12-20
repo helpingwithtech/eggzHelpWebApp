@@ -3,7 +3,7 @@ title: "Open Tabs view"
 description: "See every open tab in every Chrome window in one list: jump to a tab, rename it, put it to sleep, save, move or group it, close duplicates and use Organise"
 icon: "table-columns"
 keywords: ['open tabs', 'all tabs', 'save window', 'suspend others', 'close duplicates', 'tab groups', 'organize']
-version: 19
+version: 21
 created: 2026-06-15
 updated: 2026-12-20
 covers:
@@ -25,7 +25,7 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
   - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
 ---
-Version 19. First written 15 Jun 2026. This version 20 Dec 2026.
+Version 21. First written 15 Jun 2026. This version 20 Dec 2026.
 
 You know the tab is open. You just cannot find which of your four windows it is in.
 
@@ -75,7 +75,9 @@ On the dashboard you can drag any row onto a workspace in the sidebar to file th
 
 To take several at once, hover a row and a small square appears where its icon was. Click it to start selecting, then **⌘-click** (**Ctrl-click**) for one more row or **Shift-click** for a run of them. Drag any selected row and the whole selection goes together.
 
-While you are selecting, the heading is replaced by a bar reading **N selected**, with four actions and a way out:
+While tabs are selected, the number selected shows at the top of the list, with **Select all** and **Clear** beside it. Three icon buttons appear above the ask box at the bottom, in this order: **Group tabs**, **Free memory** and **Close**. Point at an icon to see its name.
+
+The three icon buttons hide while the chat is open, and come back with the same tabs selected when you close the chat.
 
 | Button | What it does |
 |--------|--------------|
@@ -135,7 +137,7 @@ To make a group from tabs you already have open:
 
 1. Hover a row and click the small square to select the tab.
 2. Select the other tabs the same way.
-3. Click **Group tabs** on the bar that appears. A heading appears over the selected tabs.
+3. Click the **Group tabs** icon above the ask box. A heading appears over the selected tabs.
 
 Chrome unpins a tab when it joins a group. If your selection includes pinned tabs, a box reads **Group a pinned tab** (or **Group pinned tabs**) and asks you to confirm with **Group and unpin it** (or **Group and unpin them**).
 

@@ -1,0 +1,90 @@
+{
+  "covers": {
+    "helpingwithtech/eggzChromeExtension:public/manifest.json": {
+      "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
+    },
+    "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "075022ef94e4d4e3e9e287bf1ab7badb1ec7d3a690fb3cfb8674fe141cf90611"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "019febc8aa9082398a5fc8dc1c11f022ebd196492de1b3f2ca52f356f22864cc"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "ae19d04b968890312c79448320af3d9d93df003b75a44c87d427c27f371664e6"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": "6e719c485e4e4685dd648e7596dc217533685c2e0d2d8b9c2159b6e181818d92"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": "e3f183fa12f3703fab252183e6adad0949db81d74939a3125c877ca42a0ab9dd"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": "32f46c0294a4cb06427f3c02b94a2354e96a59dacf774cc7cd7a59b34a343e87"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/eggheadz/ChatSuggestions.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/eggheadz/ChatSuggestions.jsx": "e8d2fd3962a1e930dcc3b0597fb1b1bd19137b728421e8fd04c384fad80da721"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/eggheadz/EggheadzPalette.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/eggheadz/EggheadzPalette.jsx": "51ff083fbf427803e5e40a422bb0bacebea7509dba2de9ce8b639b5eaa5acfbc"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/tasks/TasksView.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/tasks/TasksView.jsx": "656e5b25462b5697cb52d86c7baed4d489428aff1ca03e61a4b9e408c3d99e17"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ui/markdown-content.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ui/markdown-content.jsx": "f89a4ea1a3ed8724b1ea97f1f216ebb85aad22e1ebc0c3f1746b70f73d5c98e7"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "9a4fcc467e29bb0dcea183c2fb0decaf05de6df543d5b6f5526ba730ce974496"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardChat.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardChat.jsx": "8f181685521c1175a5ae141cb347b902e4bbf953677303eacc7a653d706629a5"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/aiContext.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/aiContext.js": "ee6ccf22f1284077d16f2681b016f6432bf918edcfc3b19eab1c41a4e0652903"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/ask/askHints.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/ask/askHints.js": "11e501dd92e62d99e35c6e37c3dbf30d56da89a8f9e63eb01ed674e3ceb64473"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/ask/recentItems.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/ask/recentItems.js": "543450029f2d723af944c8546a62b08b53c28592e52ebd2ae3f73d656aaae0ab"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/ask/searchRows.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/ask/searchRows.js": "969a547f8245ed3aac9b4011cd4949d6d68ed0fdb6a1519710281e7e4078232f"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/commands.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/commands.js": "29bc7cf9979d4e14d52496c06e3805597fceaf884e9668ebbb2c257c29024087"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestionSelectors.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestionSelectors.js": "ddcacacd74bf192cfbad06410a64d7f92dd78ee53497ef3667bbb8b49b5ba82b"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestions.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestions.js": "61274aeccfa0d7fb9541560300458fa030daa735ff4076f5374b25ce7d787359"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/pageExtract.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/pageExtract.js": "477e7da31919e252a4d7ca816e9acc3c9ce09aa5e3d06f2f71583067250ad9fb"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/searchWords.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/searchWords.js": "19db8582f3528c4880f9a3511e2660d5fda111f5898d93d413da842f0493b346"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "8b9518762617c95c1c3d1ef4c917e6015e4a1baea4a9d9387b231def21e1ac92"
+    },
+    "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "5f43d7b553c2e1841cd98f9703c4700eba9202143424bedafd8e0fbeb294e08f"
+    }
+  },
+  "doc": "2b19e363d53e9ba27641918600cdb57de09b2f9ca1572f1027ccc272b2232553",
+  "reason": "Read the changed command bar rows against src/lib/commands.js of eggzChromeExtension PR 859: Move tab to workspace and Copy tab to workspace are right, and Save this tab to is gone."
+}

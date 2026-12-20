@@ -7,7 +7,7 @@
       "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "78f1a84e770eb4f4b52c82355467e123b1a2e80dd08bb1fe63a1237b491f5703"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "855ea14bb1bdd0451f221adb467b997abaa30c8b3cfcacafd49cab9d7cbd1a0c"
+      "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
@@ -22,7 +22,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx": "3e66e886d2f505c2103795263ea080f429716ee5e09a321b71b1534ec8a33fe6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "21c6a7effa0ebc6c7364795c600ed9842e2c35921378b33c56a79159972c0f00"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "0c6ef07db6dba7810edf00afded8688fbd0a264061beafa1d2299790bbca6bb8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
@@ -37,7 +37,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx": "541d86d42a83b5d74b2d30003d2780d4b19a4b13faa80221da8a6c1ea1296dbe"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "1a4077a5dd474c320289c2843bf22c157c7666e9f055332bd2ced2637e72acc0"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "ae19d04b968890312c79448320af3d9d93df003b75a44c87d427c27f371664e6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": "8e8c2aae5dc1c5e5b8ce904c1075a0d4d22bb155186e30223785181183b93f97"
@@ -79,7 +79,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": "0cd642f9728c8d0a46fcc255d8d5b9f740687ace95002e1b389b603681822116"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "4c1217743264f1d69c5011574cb8f66fb8bdb93c2c5ec7aa33c0118a703d154c"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "28478318a8ea5c147c93f0d448744d38be91eaebe6373d6105d6d5af1685e730"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "3c232552439c3f226028154502f92504850c4970e8b35b0792f5ddbbad63f440"
@@ -106,6 +106,6 @@
       "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "16e3b01ab63bba851bd37caa77b59e899105674017e1b9c7b9304046d5fb59bc"
     }
   },
-  "doc": "c30a95b249d090214bcb05c98050064860c8e06adb967c6340e339642d95b93a",
-  "reason": "Read the statements on Organise, windows and workspaces against eggzChromeExtension PR 846 at 7db6d21e. That PR changes only where Organise can send a tab. No key, key handler or undo step in the guide changes."
+  "doc": "7c5c84958f1a4d7fb9370f897a8e30ad1b20934b8c08342e8f7a04ea52311ff5",
+  "reason": "Read the list shortcuts against eggzChromeExtension PR 847 at 75fa8aaa. The left and right arrows, Home and End move between the three icons above the ask box, and Esc still clears the selection. That PR changes no other shortcut."
 }

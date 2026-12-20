@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "54a6e758a88a6fc7166ef7eaef76129a03b0d01a354185036d2f19d67d4f0c1e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "21c6a7effa0ebc6c7364795c600ed9842e2c35921378b33c56a79159972c0f00"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "0c6ef07db6dba7810edf00afded8688fbd0a264061beafa1d2299790bbca6bb8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "59a239de797164cb395b961ae12feaebc574dfb16e889edf48c7a28da5a12d88"
@@ -44,5 +44,5 @@
     }
   },
   "doc": "0e5aee762ec85514c682fe583d0256bc8ad99399edb32151c8af09b604a245f2",
-  "reason": "Read the statements on windows and workspaces against eggzChromeExtension PR 846 at 7db6d21e. That PR changes only where Organise can send a tab. The first workspace, move, copy and drag steps use code it does not change."
+  "reason": "Read the move, copy and drag steps against eggzChromeExtension PR 847 at 75fa8aaa. That PR changes only what shows while tabs are selected, and this page has no step that selects tabs."
 }

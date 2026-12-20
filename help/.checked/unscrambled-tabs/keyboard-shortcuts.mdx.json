@@ -40,7 +40,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx": "541d86d42a83b5d74b2d30003d2780d4b19a4b13faa80221da8a6c1ea1296dbe"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "ae19d04b968890312c79448320af3d9d93df003b75a44c87d427c27f371664e6"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "2fc32e95f7abfe82433769b240f9f926b2e56385819b17e324f70055b8eb5c2b"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": "8e8c2aae5dc1c5e5b8ce904c1075a0d4d22bb155186e30223785181183b93f97"
@@ -110,5 +110,5 @@
     }
   },
   "doc": "c3231862a953937b28a4b1c7d177aed025801fc421d7a9f1b30ad7e13258c1f0",
-  "reason": "Read the changed Alt+D section against the code of eggzChromeExtension PR 859. The heading and the table have the name that Settings shows, and the menu, messages and Undo work as the page says."
+  "reason": "PR 932 changes no key. Enter still sends from the ask bar, and every shortcut the guide lists does the same as before."
 }

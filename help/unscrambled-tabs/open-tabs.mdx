@@ -3,7 +3,7 @@ title: "Open Tabs view"
 description: "See every open tab in every Chrome window in one list: jump to a tab, rename it, put it to sleep, save, move or group it, close duplicates and use Organise"
 icon: "table-columns"
 keywords: ['open tabs', 'all tabs', 'save window', 'suspend others', 'close duplicates', 'tab groups', 'organize']
-version: 11
+version: 12
 created: 2026-06-15
 updated: 2026-12-20
 covers:
@@ -19,9 +19,10 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx
   - helpingwithtech/eggzChromeExtension:src/components/Settings.jsx
   - helpingwithtech/eggzChromeExtension:src/lib/openTabs.js
+  - helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js
   - helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js
 ---
-Version 11. First written 15 Jun 2026. This version 20 Dec 2026.
+Version 12. First written 15 Jun 2026. This version 20 Dec 2026.
 
 You know the tab is open. You just cannot find which of your four windows it is in.
 
@@ -130,7 +131,7 @@ Groups show as headings when **Sort tabs by** is **Window order (tab strip)**. I
 
 Your workspaces keep their tab groups too. See [Workspaces](/help/unscrambled-tabs/workspaces#the-tabs-inside-a-workspace).
 
-## Organize with AI {#organize-with-ai}
+## Organise open tabs {#organize-with-ai}
 
 **Organise** groups, reorders or bookmarks your open tabs.
 
@@ -144,7 +145,7 @@ Your workspaces keep their tab groups too. See [Workspaces](/help/unscrambled-ta
 | **Reorder** | Puts your tabs in order. | Shows how many tabs will move, such as **Reorder 12 tabs** |
 | **Bookmark** | Saves each group as a folder in the **Resources** of the workspace you pick in **Save to**. Your tabs stay open. Needs at least 2 open tabs. | Shows the tab count, such as **Bookmark 12 tabs** |
 
-Grouping by **Website** works without signing in. **Job**, **Customer**, **Type your own…** and **Bookmark** ask you to click **Sign in to eggz**. **Organise** leaves pinned tabs alone. In **Group**, tabs already in a group stay in it. After each mode, a message with an **Undo** button shows for 10 seconds. It goes away early if you close, move or regroup one of those tabs.
+Grouping by **Website** works without signing in. **Reorder** also works without signing in. It then puts your tabs in order by website. **Job**, **Customer**, **Type your own…** and **Bookmark** ask you to click **Sign in to eggz**. **Organise** leaves pinned tabs alone. In **Group**, tabs already in a group stay in it. After each mode, a message with an **Undo** button shows for 10 seconds. It goes away early if you close, move or regroup one of those tabs.
 
 ## Close duplicates in one click {#close-duplicates-in-one-click}
 

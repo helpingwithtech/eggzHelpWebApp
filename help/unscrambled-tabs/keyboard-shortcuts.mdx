@@ -3,7 +3,7 @@ title: "Keyboard shortcuts"
 description: "Every eggz Tab Manager & Bill Capture keyboard shortcut in one place: search, eggheadz, the workspace quick switcher, saving tabs, and how to change any of them"
 icon: "keyboard"
 keywords: ['shortcuts', 'hotkeys', 'keyboard', 'quick switcher', 'command bar', 'undo']
-version: 6
+version: 8
 created: 2026-07-30
 updated: 2026-12-20
 covers:
@@ -24,8 +24,22 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx
   - helpingwithtech/eggzChromeExtension:src/components/tasks/TasksView.jsx
   - helpingwithtech/eggzChromeExtension:src/components/tasks/approvals/RejectReason.jsx
+  - helpingwithtech/eggzChromeExtension:src/content/content.js
+  - helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js
+  - helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/FolderField.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/eggheadz/MentionMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/tasks/approvals/ApprovalTaskRow.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ui/AnchoredPopover.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ui/InlineRenameInput.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/collectOverlay.js
+  - helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js
+  - helpingwithtech/eggzChromeExtension:src/lib/useApprovalTasks.js
 ---
-Version 6. First written 30 Jul 2026. This version 20 Dec 2026.
+Version 8. First written 30 Jul 2026. This version 20 Dec 2026.
 
 Once you are bouncing between Birdsong Pottery and Marchmont Cafe a dozen times a day, reaching for the mouse starts to grate. This page lists every shortcut, tells you what each one actually opens, and shows you how to change them.
 
@@ -67,6 +81,8 @@ These work while the dashboard tab itself is the one you are looking at.
 
 Opens search over your workspaces, open tabs, saved tabs and saved links. Normally it focuses the ask bar in the extension with its search showing. If the dashboard is the tab you are on, it opens the dashboard's [command bar](/help/unscrambled-tabs/ai-and-search#the-command-bar) instead, which is the same search plus actions you can run by name. On the dashboard you can also just press **/**.
 
+On Windows and Linux, press **Alt+K** on a web page when you are not typing in a box to open the side panel with search showing, or inside the side panel or the card to open its ask bar with search showing. **Alt+K** does nothing on a Mac, on the dashboard or on Chrome's own pages. It is fixed, so Chrome does not list it with the other shortcuts and you cannot change it.
+
 ### Ask eggheadz
 
 When the card or the side panel is already open in that window, the chat opens there. When neither is open, the side panel opens on the chat. A small ask box shows over the chat, ready to type in. See [Ask eggheadz & search](/help/unscrambled-tabs/ai-and-search).
@@ -96,13 +112,25 @@ These work inside the side panel, the card and the dashboard once the thing they
 | **Open Tabs**, a row | ⌘-click (Ctrl-click) | Select one more tab |
 | **Open Tabs**, a row | **Shift**-click | Select each tab between the last one and this one |
 | **Open Tabs** | **Esc** | Clear the selection |
+| Dashboard, open workspace **Tabs** list | ⌘-click (Ctrl-click), **Shift**-click, **Esc** | Select one more tab, select each tab between the last one and this one, clear the selection |
+| Dashboard sidebar, ticked workspaces | **Esc** | Clear the ticks |
+| Dragging a tab | Hold ⌥ **Option** (**Alt**) as you let go | Copy the tab instead of moving it. With **Keep the original tab open when dragging to a workspace** turned on, move an open tab instead of copying it. |
+| Command bar | ↑ / ↓, **Enter**, **Esc** | Move through results, pick one, go back a step or close it |
 | Ask bar search | ↑ / ↓, **Enter**, **Esc** | Move through results, open one, close search |
 | Chat | ⌘I (Ctrl+I) | Put the cursor in the chat's own box |
+| Ask bar and chat box | **Enter**, **Shift**+**Enter** | Send, or start a new line |
+| Ask bar or chat box, list after typing @ | ↑ / ↓, **Home**, **End**, ← / →, **Enter** or **Tab**, **Esc** | Move through the list, change the kind, pick one, close it |
 | Tasks, search | **Esc** | Close task search |
 | Tasks, a task | **Space** or **Enter** | Tick it |
+| Tasks, an approval | ⌘-click (Ctrl-click), **Shift**-click, **Esc** | Tick one more approval, tick each approval between the last one and this one, clear the ticks or close the open approval |
 | Tasks, reject reason | ⌘Enter (Ctrl+Enter), **Esc** | Send the reason and reject, or keep the task |
 | The **+** menu | ↑ / ↓, **Home**, **End** | Move through its rows |
+| **New Workspace**, **Folder** list | ↑ / ↓, **Home**, **End**, **Enter**, **Esc** | Move through it, pick one, close the list |
+| A name or link you are editing | **Enter**, **Esc** | Save it, or leave it as it was |
 | Floating card | **Esc** | Fold the card away |
+| The pill the card folds into | **Enter** or **Space** | Open the card again |
+| Stripe billing page, eggz tick boxes | **Shift**-click | Tick each row between the last one and this one |
+| An open menu or box | **Esc** | Close it. The two password boxes for backups close with **Cancel** only. |
 
 ## Change or add shortcuts {#change-or-add-shortcuts}
 

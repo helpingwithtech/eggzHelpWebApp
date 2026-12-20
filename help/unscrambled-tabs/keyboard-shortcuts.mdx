@@ -3,7 +3,7 @@ title: "Keyboard shortcuts"
 description: "Every eggz Tab Manager & Bill Capture keyboard shortcut in one place: search, eggheadz, the workspace quick switcher, saving tabs, and how to change any of them"
 icon: "keyboard"
 keywords: ['shortcuts', 'hotkeys', 'keyboard', 'quick switcher', 'command bar', 'undo']
-version: 8
+version: 10
 created: 2026-07-30
 updated: 2026-12-20
 covers:
@@ -38,8 +38,12 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/lib/collectOverlay.js
   - helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js
   - helpingwithtech/eggzChromeExtension:src/lib/useApprovalTasks.js
+  - helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx
+  - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
 ---
-Version 8. First written 30 Jul 2026. This version 20 Dec 2026.
+Version 10. First written 30 Jul 2026. This version 20 Dec 2026.
 
 Once you are bouncing between Birdsong Pottery and Marchmont Cafe a dozen times a day, reaching for the mouse starts to grate. This page lists every shortcut, tells you what each one actually opens, and shows you how to change them.
 
@@ -95,7 +99,11 @@ The useful part is where the highlight starts. It lands on your previous workspa
 
 ### Save tab to a workspace
 
-Opens a small **Save to workspace** picker: your workspaces grouped by folder, with a search field ready for typing, and a green check on any workspace that already has this page. Choose one and the tab you are on is saved into it. The tab itself stays open.
+Opens a small **Save to workspace** picker: your workspaces grouped by folder, with a search field ready for typing, and a green check on any workspace that already has this page. Choose one and the tab you are on is copied into it. The tab itself stays open.
+
+A message confirms the copy, such as "Copied 1 tab to Birdsong Pottery", and shows an **Undo** button for 10 seconds. After 10 seconds, take the copy back from the dashboard: open the **Tabs** pane of that workspace, hover the page and click **Remove tab**. If that workspace was showing in another window, the copy also opened a tab there, so close that tab instead.
+
+If the page is already in that workspace, the message starts with "Already in" and the workspace name, and nothing changes. A Chrome page, the New Tab page or an eggz page is not saved, and the message is "This page can’t be saved to a workspace." An incognito tab is not saved either, and the message is "Incognito tabs can’t be copied to a workspace."
 
 To move a tab, meaning save it there and close it here, drag it, use the **Move** menu on its row in **Open Tabs**, or right-click the web page. See [Moving tabs](/help/unscrambled-tabs/moving-tabs).
 
@@ -125,7 +133,9 @@ These work inside the side panel, the card and the dashboard once the thing they
 | Tasks, an approval | ⌘-click (Ctrl-click), **Shift**-click, **Esc** | Tick one more approval, tick each approval between the last one and this one, clear the ticks or close the open approval |
 | Tasks, reject reason | ⌘Enter (Ctrl+Enter), **Esc** | Send the reason and reject, or keep the task |
 | The **+** menu | ↑ / ↓, **Home**, **End** | Move through its rows |
+| **Workspace name** field, when you make a workspace | **Enter** | Create the workspace |
 | **New Workspace**, **Folder** list | ↑ / ↓, **Home**, **End**, **Enter**, **Esc** | Move through it, pick one, close the list |
+| **Organise**, **Type your own…** field | **Enter**, **Esc** | Regroup the tabs, or close only that field and keep the box open |
 | A name or link you are editing | **Enter**, **Esc** | Save it, or leave it as it was |
 | Floating card | **Esc** | Fold the card away |
 | The pill the card folds into | **Enter** or **Space** | Open the card again |

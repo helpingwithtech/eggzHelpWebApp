@@ -3,7 +3,7 @@ title: "Getting started"
 description: "Install eggz Tab Manager & Bill Capture, make your first workspace, and move your first tab into it, in about five minutes start to finish"
 icon: "rocket"
 keywords: ['getting started', 'first workspace', 'quick start', 'setup', 'install']
-version: 5
+version: 7
 created: 2026-08-01
 updated: 2026-12-20
 covers:
@@ -19,8 +19,10 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx
   - helpingwithtech/eggzChromeExtension:src/lib/dragChip.js
   - helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js
+  - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
+  - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
 ---
-Version 5. First written 1 Aug 2026. This version 20 Dec 2026.
+Version 7. First written 1 Aug 2026. This version 20 Dec 2026.
 
 Your Birdsong Pottery tabs and your Marchmont Cafe tabs are currently the same pile. That is the problem this page fixes.
 
@@ -45,8 +47,8 @@ Three steps, about five minutes. By the end you will have a named set of tabs yo
 The first time you open it, a short welcome walks you through four screens:
 
 1. **Welcome to eggz Tab Manager & Bill Capture** tells you what it is for: saving tabs as tasks, organising tabs into workspaces, and grabbing invoices and receipts. Click **Get started**.
-2. **Connect your eggz account** offers **Sign in to eggz** or **Skip for now**. Signing in is optional. Workspaces, tab tools, memory saving, snapshots and backup all work without an account. Signing in adds eggheadz, document upload and [bill capture](/help/unscrambled-tabs/capture-bills).
-3. **One workspace to start** turns the tabs you have open into your first workspace. Type a name under **Workspace name**, choose an icon and a colour if you like, then click **Create workspace**. Choose **Skip for now** and eggz makes a pinned starter workspace called **My First Workspace** instead, so you are never left with an empty list. If you are already signed in, the second screen shows **Connected as** your name with a **Continue** button.
+2. **Connect your eggz account** offers **Sign in to eggz** or **Skip for now**. Signing in is optional. Workspaces, tab tools, memory saving, snapshots and backup all work without an account. Signing in adds eggheadz, document upload and [bill capture](/help/unscrambled-tabs/capture-bills). If you are already signed in, it shows **Connected as** your name with a **Continue** button. If you signed in and did not finish setup on the web, it says "Almost there. Finish your workspace on the web to unlock eggheadz and bill capture." Click **Finish setup** to go on.
+3. **One workspace to start** turns the tabs you have open into your first workspace. Type a name under **Workspace name**, choose an icon and a colour if you like, then click **Create workspace**. Choose **Skip for now** and eggz makes a pinned starter workspace called **My First Workspace** instead, so you are never left with an empty list.
 4. **You're all set** finishes up. Click **Ask eggheadz** and you are into the app.
 
 ## Step 2: Make your first workspace
@@ -101,7 +103,19 @@ Before you start, you need two workspaces, so do step 2 again with a different n
 
 If **Move tab to workspace…** does not show, you either need a second workspace, or the tab is an incognito tab or a Chrome page.
 
-To copy a tab and keep it open where it is, hover its row, click the **Copy to workspace** icon, then click the workspace.
+### Copy a tab to a workspace
+
+Before you start, you need a second workspace.
+
+1. In the card or side panel, click **Open Tabs**. Your open tabs appear in a list.
+2. Hover the row of the tab and click the **Copy to workspace** icon. A list of your other workspaces opens.
+3. Click a workspace. A message says the tab was copied, such as **Copied 1 tab to Marchmont Cafe.** The tab stays open here.
+
+If the page is already in that workspace, the message starts with **Already in** and the workspace name, and nothing changes.
+
+The message shows an **Undo** button for 10 seconds. Click **Undo** to take the copy back. A message says **Copy undone.**
+
+After 10 seconds, a copy has no **Undo** button. To take it back, open the dashboard and go to the **Tabs** pane of that workspace. Hover the page and click **Remove tab**. If that workspace was showing in another window, the copy also opened a tab there, so close that tab instead.
 
 ### Drag a tab to a workspace on the dashboard
 

@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "78f1a84e770eb4f4b52c82355467e123b1a2e80dd08bb1fe63a1237b491f5703"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0ff6149def80091c7f5c88b62f9e2aaeb18b5e88ea36bf0ba75c39e195e13f0"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
@@ -49,9 +49,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "16e3b01ab63bba851bd37caa77b59e899105674017e1b9c7b9304046d5fb59bc"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6bff369c38e6aba53bf223511c3db09583d90a1f634a48d1bdcf2bdd4cf0e1ec"
     }
   },
   "doc": "475b50637524a569323299fa6f192234fd6013be84a4b45950c975d747964e66",
-  "reason": "Read the selection and tab group sections against eggzChromeExtension PR 847 at 75fa8aaa. The count, Select all and Clear at the top of the list, the three icon buttons above the ask box with their order and names, and their return when the chat closes are as the page says."
+  "reason": "Read the whole page against eggzChromeExtension PR 849 at c8d8e6d2. That PR adds a worker and store action that moves a whole tab group to another workspace, and nothing in the UI calls it yet. The group menu, the Move menu, group drag and Organise stay as the page says."
 }

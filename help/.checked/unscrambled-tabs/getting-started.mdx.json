@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "78f1a84e770eb4f4b52c82355467e123b1a2e80dd08bb1fe63a1237b491f5703"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0ff6149def80091c7f5c88b62f9e2aaeb18b5e88ea36bf0ba75c39e195e13f0"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
@@ -40,9 +40,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "16e3b01ab63bba851bd37caa77b59e899105674017e1b9c7b9304046d5fb59bc"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6bff369c38e6aba53bf223511c3db09583d90a1f634a48d1bdcf2bdd4cf0e1ec"
     }
   },
   "doc": "0e5aee762ec85514c682fe583d0256bc8ad99399edb32151c8af09b604a245f2",
-  "reason": "Read the move, copy and drag steps against eggzChromeExtension PR 847 at 75fa8aaa. That PR changes only what shows while tabs are selected, and this page has no step that selects tabs."
+  "reason": "Read the whole page against eggzChromeExtension PR 849 at c8d8e6d2. That PR adds a worker and store action that moves a whole tab group to another workspace, and nothing in the UI calls it yet. The first workspace, move, copy and drag steps stay as the page says."
 }

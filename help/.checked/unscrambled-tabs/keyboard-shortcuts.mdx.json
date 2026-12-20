@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "18c0016d45e3693bb74b0e097018a29867e6dd85708baba8d09d22fa444db339"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "78f1a84e770eb4f4b52c82355467e123b1a2e80dd08bb1fe63a1237b491f5703"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0ff6149def80091c7f5c88b62f9e2aaeb18b5e88ea36bf0ba75c39e195e13f0"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
@@ -103,9 +103,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "cc0f9cf8f6f073d5129a56658cfd61866cefa40294c62984def5d6aa57bfeb4d"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "16e3b01ab63bba851bd37caa77b59e899105674017e1b9c7b9304046d5fb59bc"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6bff369c38e6aba53bf223511c3db09583d90a1f634a48d1bdcf2bdd4cf0e1ec"
     }
   },
   "doc": "7c5c84958f1a4d7fb9370f897a8e30ad1b20934b8c08342e8f7a04ea52311ff5",
-  "reason": "Read the list shortcuts against eggzChromeExtension PR 847 at 75fa8aaa. The left and right arrows, Home and End move between the three icons above the ask box, and Esc still clears the selection. That PR changes no other shortcut."
+  "reason": "Read the whole page against eggzChromeExtension PR 849 at c8d8e6d2. That PR adds a worker and store action that moves a whole tab group to another workspace, and nothing in the UI calls it yet. No shortcut changes, and the Undo shortcut covers the same actions as before."
 }

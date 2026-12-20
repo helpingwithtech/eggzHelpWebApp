@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e55256eedf3105256e34aad6d18354c692955f491966379cf915d3c33de011a7"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "78f1a84e770eb4f4b52c82355467e123b1a2e80dd08bb1fe63a1237b491f5703"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
@@ -16,13 +16,13 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "21c6a7effa0ebc6c7364795c600ed9842e2c35921378b33c56a79159972c0f00"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "d099c5f74ae562a45d8e52b233556d000cc28a70d4e91473416ad2ef834b296c"
+      "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "8b5772abea2b58f5823baf133e9945dadf754467f18f78acdfac47652ee348f9"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseSheet.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganiseSheet.jsx": "954edf7dac594bb6020401367cec2fa92066c1737bb9030579617558938edf62"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "e3f081d41413df4ea86ed458dd4caf857096e0298748b60a8e8b0b2784c9de3b"
+      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
@@ -43,15 +43,15 @@
       "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": "a19cd421c881476730f4aa35fd8fc944149177bb4939543bbfb090d0f84bc2b0"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "8a25a677cded302a0a8c750da653d096e9b825d6a4056de025d270e46f0b4573"
+      "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "1ffa83b7d713399fc65a8739e75c9d2d70e29c7a3dd717dcf98ec14097b735f2"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "fd4ab066ed1bcf7bd1623831b303660ff4c3bc695e78ee572a2b071e4add6eed"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "16e3b01ab63bba851bd37caa77b59e899105674017e1b9c7b9304046d5fb59bc"
     }
   },
-  "doc": "8c12ecb0129d6281578978e90f4e373c1febcc1be738f0359f25a8bb3fb35d2e",
-  "reason": "Compared each statement with the extension at b6470640 (PR 843). The row copy, the selection bar, window levers, tab groups, Close duplicates and the three Organise modes act as the page says, and each task has its Undo or the way back after it."
+  "doc": "398dd3909ed15cef4af8a2a8a33bae5dec3a26e4cc9142a505caaaeaea77fb2c",
+  "reason": "Read the Organise section against eggzChromeExtension PR 846 at 7db6d21e. Move to window in the Group preview lists every other open window and leaves incognito windows out, as the new sentence says. No other statement on the page depends on the code that PR changes."
 }

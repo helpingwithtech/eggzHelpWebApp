@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "ae19d04b968890312c79448320af3d9d93df003b75a44c87d427c27f371664e6"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "2fc32e95f7abfe82433769b240f9f926b2e56385819b17e324f70055b8eb5c2b"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": "6e719c485e4e4685dd648e7596dc217533685c2e0d2d8b9c2159b6e181818d92"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "2b19e363d53e9ba27641918600cdb57de09b2f9ca1572f1027ccc272b2232553",
-  "reason": "Read the changed command bar rows against src/lib/commands.js of eggzChromeExtension PR 859: Move tab to workspace and Copy tab to workspace are right, and Save this tab to is gone."
+  "reason": "PR 932 changes only where the ask bar keeps a question asked signed out. The guide says a signed-out chat shows a Sign in to eggz card and describes the ask bar, Recent and New chat. Those words and steps are unchanged, and the guide says nothing about a question held while signed out."
 }

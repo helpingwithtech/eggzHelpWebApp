@@ -3,7 +3,7 @@ title: "Moving tabs into workspaces"
 description: "Drag a tab into a workspace to move or copy it, or use its Move menu, with 10 seconds to undo the move or copy"
 icon: "arrow-right-arrow-left"
 keywords: ['drag and drop', 'move tab', 'copy tab', 'undo', 'option key', 'alt key']
-version: 10
+version: 13
 created: 2026-08-01
 updated: 2026-12-20
 covers:
@@ -22,8 +22,9 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js
   - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
   - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
+  - helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx
 ---
-Version 10. First written 1 Aug 2026. This version 20 Dec 2026.
+Version 13. First written 1 Aug 2026. This version 20 Dec 2026.
 
 The supplier price list you opened this morning belongs with Marchmont Cafe, not with the job you are actually doing. Dragging is how it gets there.
 
@@ -93,15 +94,16 @@ This setting is about open browser tabs only. Dragging a saved tab or a saved li
 
 After a tab is moved or copied into a workspace, or a tab or a link is added to the **Resources** pane, a message shows in the corner for ten seconds. It says what happened, such as **"Moved 1 tab to Marchmont Cafe."**, with an **Undo** button and the undo shortcut beside it. Click **Undo**, or press **⌘Z** on a Mac or **Ctrl+Z** on Windows and Linux.
 
-These moves have no **Undo** button:
+These moves and copies have no **Undo** button:
 
 - A tab dropped on another row in the **Open Tabs** list.
 - A tab group dragged to another place or another window.
 - A saved tab dragged to a new place in its own list.
 - A saved link dragged to a new place in its list or to another section.
 - A tab moved by right-clicking a web page and choosing **Move tab to workspace**. No message shows for it.
+- A tab copied by right-clicking a web page and choosing **Copy tab to workspace**. No message shows for it.
 
-To reverse one of the first four, drag the item back to where it was. To reverse a tab moved with **Move tab to workspace**, follow [Take back a move or a copy after the message has gone](#take-back-a-move-or-a-copy-after-the-message-has-gone).
+To reverse one of the first four, drag the item back to where it was. To reverse a tab moved with **Move tab to workspace** or copied with **Copy tab to workspace**, follow [Take back a move or a copy after the message has gone](#take-back-a-move-or-a-copy-after-the-message-has-gone).
 
 <Note>
 The keyboard shortcut only works while the message is on screen, and it never takes ⌘Z away from a text box. If you are typing in a rename field or the search box, ⌘Z undoes your typing, as it should.
@@ -139,12 +141,12 @@ To take back a link added to **Resources**, delete the link in the **Resources**
 
 Dragging is not the only route.
 
-In the Open Tabs list, hover over a row and click **Move**, or right-click the row, to open the Move menu. You can choose **Move tab to workspace…**, **Move to group…**, **Move to window…** or **Ungroup tab**. A move to a tab group, to a window or out of a group has no **Undo** button. Use the same menu to move the tab back. See [Open Tabs view](/help/unscrambled-tabs/open-tabs#what-you-can-do-with-a-tab).
+In the Open Tabs list, hover over a row and click **Move**, or right-click the row, to open the Move menu. You can choose **Move tab to workspace…**, **Copy tab to workspace…**, **Move to group…**, **Move to window…** or **Ungroup tab**. A move to a tab group, to a window or out of a group has no **Undo** button. Use the same menu to move the tab back. See [Open Tabs view](/help/unscrambled-tabs/open-tabs#what-you-can-do-with-a-tab).
 
-Right-click any web page and choose **eggz Tab Manager & Bill Capture → Move tab to workspace**, then pick a workspace. The tab is saved there and closes. No message shows, and there is no **Undo** button. To take it back, see [Undo](#undo). A pinned tab is saved and stays open. A Chrome page, an eggz page or an incognito tab is not moved, and no message says so. The tab just stays open. Your most recently used workspaces are listed first, up to 200 of them, and archived workspaces are left out. If you have more, the last line reads **Showing 200 of N — open the panel for the rest**.
+Right-click any web page and choose **eggz Tab Manager & Bill Capture → Move tab to workspace**, then pick a workspace. The tab is saved there and closes. To keep the tab open, choose **eggz Tab Manager & Bill Capture → Copy tab to workspace**, directly below **Move tab to workspace**, then pick a workspace. The page is saved there and the tab stays open. A page that is already in that workspace is not added again. A tab you gave a different name is added as a second page. If that workspace is open in another window, the copy opens there as a tab in the background. For both, no message shows, and there is no **Undo** button. To take it back, see [Undo](#undo). A pinned tab is saved and stays open. A Chrome page, an eggz page or an incognito tab is not moved or copied, and no message says so. The tab just stays open. In both lists, your most recently used workspaces are listed first, up to 200 of them, and archived workspaces are left out. If you have more, the last line reads **Showing 200 of N — open the panel for the rest**.
 
-On the dashboard, press **⌘K** (**Ctrl+K**), type *move*, and choose **Move tab to workspace…**. See [the command bar](/help/unscrambled-tabs/ai-and-search#the-command-bar).
+On the dashboard, press **⌘K** (**Ctrl+K**), type *move*, and choose **Move tab to workspace…**. Or type *copy* and choose **Copy tab to workspace…**. It saves the page and keeps the tab open. See [the command bar](/help/unscrambled-tabs/ai-and-search#the-command-bar).
 
 To keep the page as a task instead, choose **eggz Tab Manager & Bill Capture → Save as a task**. The tab stays open.
 
-To save without closing, use the **Save tab to a workspace** shortcut (**⌥D** on a Mac, **Alt+D** on Windows and Linux). It opens a small picker and the tab stays open. Or press **⌘K** and type *save*.
+To copy or move the tab you are on, use the **Copy or move tab to workspace** shortcut (**⌥D** on a Mac, **Alt+D** on Windows and Linux). It opens a menu with **Move tab to workspace…** and **Copy tab to workspace…** for that tab. Choose an option and pick a workspace. Copy keeps the tab open. Move closes it here. Both show **Undo** for 10 seconds. Or press **⌘K** and type *save*.

@@ -3,7 +3,40 @@ title: "Ask eggheadz & search"
 description: "One chat that knows your tabs, your workspaces and your eggz books, plus search for your tabs, records and tasks, and a command bar that runs actions by name"
 icon: "sparkles"
 keywords: ['eggheadz', 'AI assistant', 'chat', 'ask bar', 'command bar', 'search', 'organize tabs']
+version: 1
+created: 2026-05-09
+updated: 2026-12-20
+covers:
+  - helpingwithtech/eggzChromeExtension:public/manifest.json
+  - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
+  - helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/eggheadz/ChatSuggestions.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/eggheadz/EggheadzPalette.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/tasks/TasksView.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ui/markdown-content.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx
+  - helpingwithtech/eggzChromeExtension:src/dashboard/DashboardChat.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/aiContext.js
+  - helpingwithtech/eggzChromeExtension:src/lib/ask/askHints.js
+  - helpingwithtech/eggzChromeExtension:src/lib/ask/recentItems.js
+  - helpingwithtech/eggzChromeExtension:src/lib/ask/searchRows.js
+  - helpingwithtech/eggzChromeExtension:src/lib/commands.js
+  - helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestionSelectors.js
+  - helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestions.js
+  - helpingwithtech/eggzChromeExtension:src/lib/pageExtract.js
+  - helpingwithtech/eggzChromeExtension:src/lib/searchWords.js
+  - helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js
+  - helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx
 ---
+Version 1. First written 9 May 2026. This version 20 Dec 2026.
 
 You have forty tabs open and a question that spans two of them: which of these have I not saved anywhere yet? Answering it by hand means reading the whole strip.
 
@@ -111,8 +144,8 @@ Type nothing and you get a list of things you can do. Type a word and it narrows
 | **Create workspace** | Name it and capture this window |
 | **New folder** | Group workspaces in the sidebar |
 | **Switch workspace…** | Closes this set of tabs and opens another |
-| **Save this tab to…** | Keeps the page you were on, leaves it open |
 | **Move tab to workspace…** | Saves the page and closes it here |
+| **Copy tab to workspace…** | Saves the page and keeps it open here |
 | **Archive workspace…** | Keeps everything, leaves the lists |
 | **Free memory** | Frees their memory, and they reload when clicked |
 | **Close duplicate tabs** | Same page open twice, so it keeps one |

@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "4b19aa87972c6a3eb84218531c9650398c588c8e14518a41bcdf281e6cce42a3"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
@@ -10,10 +10,10 @@
       "helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx": "0c7a3992f65691f6dde49b8ce176d68c4816d9a60f6cf5cde8dd973330713047"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "54a6e758a88a6fc7166ef7eaef76129a03b0d01a354185036d2f19d67d4f0c1e"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "0e41c5c97ca01701d13aa31081898502a26b9a270524145f9b707cefba172965"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "0c6ef07db6dba7810edf00afded8688fbd0a264061beafa1d2299790bbca6bb8"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "019febc8aa9082398a5fc8dc1c11f022ebd196492de1b3f2ca52f356f22864cc"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "8b5772abea2b58f5823baf133e9945dadf754467f18f78acdfac47652ee348f9"
@@ -34,10 +34,10 @@
       "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": "6988fe798e7a0e2be4df3f516bd59115a45292ab7015ec3861bc74e2a46993a9"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "59a239de797164cb395b961ae12feaebc574dfb16e889edf48c7a28da5a12d88"
+      "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "73cb6ecde0d8e8b01a1fdd982d3167009ec3df8b3a12350100fa909e41ac451f"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "28478318a8ea5c147c93f0d448744d38be91eaebe6373d6105d6d5af1685e730"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "289e439d5779d95aef3472fd78dadafb6bef8c0293098f9b13ee102043aa8334"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": "a19cd421c881476730f4aa35fd8fc944149177bb4939543bbfb090d0f84bc2b0"
@@ -49,9 +49,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6bff369c38e6aba53bf223511c3db09583d90a1f634a48d1bdcf2bdd4cf0e1ec"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f0a72ccbf49d41f41b1262b86aa8923601d7eae738543bf9f3897b0431288d61"
     }
   },
   "doc": "475b50637524a569323299fa6f192234fd6013be84a4b45950c975d747964e66",
-  "reason": "eggzChromeExtension PR 886: the Organise section was read against the change to organisePlan.js. No screen uses the new marks yet, so no step in the guide changes."
+  "reason": "Read the row actions and the Move menu against the code of eggzChromeExtension PR 859. The Copy icon, the menu items, the workspace lists and Undo work as the page says."
 }

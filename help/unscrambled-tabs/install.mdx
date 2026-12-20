@@ -2,7 +2,24 @@
 title: "Installing eggz Tab Manager & Bill Capture"
 description: "Install the eggz Tab Manager & Bill Capture Chrome extension from the Web Store, pin it to your toolbar, choose how it opens, and see what the permissions are for"
 icon: "download"
+version: 1
+created: 2026-05-09
+updated: 2026-12-20
+covers:
+  - helpingwithtech/eggzChromeExtension:public/manifest.json
+  - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
+  - helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/Settings.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx
+  - helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js
+  - helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/commandShortcuts.js
+  - helpingwithtech/eggzChromeExtension:src/lib/pinnedEggzTab.js
+  - helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx
+  - helpingwithtech/eggzChromeExtension:src/utils/backup.js
 ---
+Version 1. First written 9 May 2026. This version 20 Dec 2026.
 
 Installing takes about a minute. Pinning the button afterwards is easy to skip, and it is what puts the extension one click away, so this page covers both. By the end you will have the button in your toolbar and you will know what Chrome asked you to allow.
 
@@ -39,7 +56,7 @@ Installing also puts the full-page dashboard in a pinned tab at the start of eac
 | Search everything (Chrome lists it as **Open search**) | ⌘K | Ctrl+Shift+K |
 | Ask eggheadz | ⌘J | Ctrl+Shift+J |
 | Jump to a workspace | ⌥A | Alt+A |
-| Save tab to a workspace | ⌥D | Alt+D |
+| Copy or move tab to workspace | ⌥D | Alt+D |
 
 Two more commands, **Next workspace** and **Previous workspace**, ship without keys so they cannot clash with shortcuts you already use. Give them keys at `chrome://extensions/shortcuts`. The full run-down is on [Keyboard shortcuts](/help/unscrambled-tabs/keyboard-shortcuts).
 

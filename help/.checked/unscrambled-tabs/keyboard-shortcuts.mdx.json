@@ -1,16 +1,19 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:public/manifest.json": {
-      "helpingwithtech/eggzChromeExtension:public/manifest.json": "18c0016d45e3693bb74b0e097018a29867e6dd85708baba8d09d22fa444db339"
+      "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "4b19aa87972c6a3eb84218531c9650398c588c8e14518a41bcdf281e6cce42a3"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "73c0dc1513262075a57e0a501af160ce8d1be57f5fd183b05443b124513c3647"
     },
     "helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx": "82ebd646271ecfe569acf3b45730bb2eec200a97db42acdb5f1e7c3d026c59eb"
@@ -22,13 +25,13 @@
       "helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx": "3e66e886d2f505c2103795263ea080f429716ee5e09a321b71b1534ec8a33fe6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "0c6ef07db6dba7810edf00afded8688fbd0a264061beafa1d2299790bbca6bb8"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "019febc8aa9082398a5fc8dc1c11f022ebd196492de1b3f2ca52f356f22864cc"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
     },
     "helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx": "69dff1713724c5dc007a97921bb26fa635c99e1175b73c58158e07c09dab0b59"
+      "helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx": "a3ec86c4eb7e0aec0e88c42870f2c7851cd947b08e5f07b4af512687fe3001cd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx": "433d5fb07d460f3260016593677867c77b84a55f53d7a250ab3d848e775bd187"
@@ -46,7 +49,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/eggheadz/MentionMenu.jsx": "c885d37fafa890d6cce9341d8e168cb5bbcd5485180e48a5f713aff24b9c9d58"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "07c245182ded405b8acfa60f000a90db5684cbd4fb7d1590fa4dbc1bb974e35b"
+      "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "00028e191c06deb919b2b6ba8fa25f17ce77fbff61a5f30e9a0698773d01a13c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/tasks/TasksView.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/tasks/TasksView.jsx": "656e5b25462b5697cb52d86c7baed4d489428aff1ca03e61a4b9e408c3d99e17"
@@ -79,7 +82,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": "0cd642f9728c8d0a46fcc255d8d5b9f740687ace95002e1b389b603681822116"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "28478318a8ea5c147c93f0d448744d38be91eaebe6373d6105d6d5af1685e730"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "289e439d5779d95aef3472fd78dadafb6bef8c0293098f9b13ee102043aa8334"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "3c232552439c3f226028154502f92504850c4970e8b35b0792f5ddbbad63f440"
@@ -100,12 +103,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/useApprovalTasks.js": "b08dd2f3938e68571b3cb3cc035865de2e3886ca4e5b849679a8b824a7e72a97"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "cc0f9cf8f6f073d5129a56658cfd61866cefa40294c62984def5d6aa57bfeb4d"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "5f43d7b553c2e1841cd98f9703c4700eba9202143424bedafd8e0fbeb294e08f"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6bff369c38e6aba53bf223511c3db09583d90a1f634a48d1bdcf2bdd4cf0e1ec"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f0a72ccbf49d41f41b1262b86aa8923601d7eae738543bf9f3897b0431288d61"
     }
   },
-  "doc": "7c5c84958f1a4d7fb9370f897a8e30ad1b20934b8c08342e8f7a04ea52311ff5",
-  "reason": "eggzChromeExtension PR 848: the worker gains two messages for files dropped on the small icon, which no screen sends yet. The guide was read in full and no step in it changes."
+  "doc": "c3231862a953937b28a4b1c7d177aed025801fc421d7a9f1b30ad7e13258c1f0",
+  "reason": "Read the changed Alt+D section against the code of eggzChromeExtension PR 859. The heading and the table have the name that Settings shows, and the menu, messages and Undo work as the page says."
 }

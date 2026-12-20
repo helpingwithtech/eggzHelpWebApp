@@ -1,0 +1,42 @@
+{
+  "covers": {
+    "helpingwithtech/eggzChromeExtension:public/manifest.json": {
+      "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
+    },
+    "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": "e4a884b5b1fcabc85b51b4bb5b05510bafc33a7ec386973d075333affbf9c7b9"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "00028e191c06deb919b2b6ba8fa25f17ce77fbff61a5f30e9a0698773d01a13c"
+    },
+    "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": {
+      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "1eb38bf58882b487023f744d190f4d31edff4599865885b80649a4fb218e0f69"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/commandShortcuts.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/commandShortcuts.js": "0dc2f827811be799658e8902ef283f075c34029b577df8f230863cb54be0a443"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/pinnedEggzTab.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/pinnedEggzTab.js": "ae49a51d76433e408f91a314b052ccc9746f39bdd80b402c72a8a076697d9fcb"
+    },
+    "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "5f43d7b553c2e1841cd98f9703c4700eba9202143424bedafd8e0fbeb294e08f"
+    },
+    "helpingwithtech/eggzChromeExtension:src/utils/backup.js": {
+      "helpingwithtech/eggzChromeExtension:src/utils/backup.js": "25a448d69829141e448ace9f619da674f4e82f2224f12f4bce944d54174a7231"
+    }
+  },
+  "doc": "be6504ebf343cc47bd0f27fcdca875d0133f351bc8bec6430ce5fbe00581eac4",
+  "reason": "Read the changed shortcut row against the manifest and the Settings list of eggzChromeExtension PR 859: Copy or move tab to workspace is Alt+D."
+}

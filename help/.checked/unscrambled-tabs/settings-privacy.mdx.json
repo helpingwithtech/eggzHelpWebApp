@@ -1,0 +1,69 @@
+{
+  "covers": {
+    "helpingwithtech/eggzChromeExtension:public/manifest.json": {
+      "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
+    },
+    "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": "e4a884b5b1fcabc85b51b4bb5b05510bafc33a7ec386973d075333affbf9c7b9"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "00028e191c06deb919b2b6ba8fa25f17ce77fbff61a5f30e9a0698773d01a13c"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/settings/BillingSettings.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/settings/BillingSettings.jsx": "a8ef0279aaffb9515d920b7bb35d8e52655c64dead236a2fecc0b5722531552a"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/settings/DownloadFiling.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/settings/DownloadFiling.jsx": "faafa6c9a8b33d63c8f1b58b03b92ac656be69e0d531dd5b1b97e90efa530058"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
+    },
+    "helpingwithtech/eggzChromeExtension:src/dashboard/SettingsPane.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/dashboard/SettingsPane.jsx": "9734165ac7ff66a1515806330737e0f0443d46d946d5bb54847abde205f1199d"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/aiContext.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/aiContext.js": "ee6ccf22f1284077d16f2681b016f6432bf918edcfc3b19eab1c41a4e0652903"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/commandShortcuts.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/commandShortcuts.js": "0dc2f827811be799658e8902ef283f075c34029b577df8f230863cb54be0a443"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/downloadWatch.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/downloadWatch.js": "c8262270bb096e3aac224757ab1e7aa259bfe24e25a066d8006582ab8f115ca8"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/pinnedEggzTab.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/pinnedEggzTab.js": "ae49a51d76433e408f91a314b052ccc9746f39bdd80b402c72a8a076697d9fcb"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/tabDiscard.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/tabDiscard.js": "743866b7eebad866d132401f41d699d445e6c8a58a0a7578b649941409d48ab2"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/tabScan.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/tabScan.js": "59ed60f6fb0ec96cfa96feaded367a460216e4396877e47ea2bf6cc9ec73e1d9"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/taskReopen.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/taskReopen.js": "dbe72561c4b4d1ab25d7f8cf54efdd75976f28ab036d348e1df39f459776e0c5"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "8b9518762617c95c1c3d1ef4c917e6015e4a1baea4a9d9387b231def21e1ac92"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": "9578de63745c3b721ae8ff6945670a88a72adc33727e9911dccc346b436dafe2"
+    },
+    "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "5f43d7b553c2e1841cd98f9703c4700eba9202143424bedafd8e0fbeb294e08f"
+    },
+    "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f0a72ccbf49d41f41b1262b86aa8923601d7eae738543bf9f3897b0431288d61"
+    }
+  },
+  "doc": "78a115f013d712dc6e2b087a10035f178074aeaffe260089808ebde2be6fa9be",
+  "reason": "Read the changed shortcut list and the changed right-click list against Settings and the worker of eggzChromeExtension PR 859. Both name the items that the code shows."
+}

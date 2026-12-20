@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "9bfdb10ece96e0012f6719e1efcb86323947c95740042709026af1ab950c97b8"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "4b19aa87972c6a3eb84218531c9650398c588c8e14518a41bcdf281e6cce42a3"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
@@ -53,5 +53,5 @@
     }
   },
   "doc": "475b50637524a569323299fa6f192234fd6013be84a4b45950c975d747964e66",
-  "reason": "eggzChromeExtension PR 844 (ticket 832): read in full against the extension at 9c033695. The PR adds icon landing helpers that nothing on screen uses yet, so no step or sentence in this guide changes. No words changed."
+  "reason": "eggzChromeExtension PR 848: the worker gains two messages for files dropped on the small icon, which no screen sends yet. The guide was read in full and no step in it changes."
 }

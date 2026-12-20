@@ -47,5 +47,5 @@
     }
   },
   "doc": "0ee39ecace0f1b085eb9930999a76927dca7797234164d4bd90172c94d36b7bc",
-  "reason": "Read in full against eggzChromeExtension PR 851 at bfdfe70b. The PR changes only the toolbar press; no move, copy or undo changes."
+  "reason": "eggzChromeExtension PR 844 (ticket 832): read in full against the extension at 9c033695. The PR adds icon landing helpers that nothing on screen uses yet, so no step or sentence in this guide changes. No words changed."
 }

@@ -107,5 +107,5 @@
     }
   },
   "doc": "7c5c84958f1a4d7fb9370f897a8e30ad1b20934b8c08342e8f7a04ea52311ff5",
-  "reason": "Read in full against eggzChromeExtension PR 851 at bfdfe70b. The PR changes only the toolbar press; the shortcuts, Esc on the card and Enter or Space on the pill work as before."
+  "reason": "eggzChromeExtension PR 844 (ticket 832): read in full against the extension at 9c033695. The PR adds icon landing helpers that nothing on screen uses yet, so no step or sentence in this guide changes. No words changed."
 }

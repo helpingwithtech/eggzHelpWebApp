@@ -3,7 +3,7 @@ title: "Open Tabs view"
 description: "See every open tab in every Chrome window in one list: jump to a tab, rename it, put it to sleep, save, move or group it, close duplicates and use Organise"
 icon: "table-columns"
 keywords: ['open tabs', 'all tabs', 'save window', 'suspend others', 'close duplicates', 'tab groups', 'organize']
-version: 18
+version: 19
 created: 2026-06-15
 updated: 2026-12-20
 covers:
@@ -25,7 +25,7 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
   - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
 ---
-Version 18. First written 15 Jun 2026. This version 20 Dec 2026.
+Version 19. First written 15 Jun 2026. This version 20 Dec 2026.
 
 You know the tab is open. You just cannot find which of your four windows it is in.
 
@@ -181,7 +181,7 @@ Nothing in your tabs changes until you click the gold button. Right-click a tab 
 |------------|-----|----------|
 | Rename a group | Click its name and type. Press **Enter** to save, or **Esc** to leave it as it was. | **Group**, **Bookmark** |
 | Move a tab to another group | Drag it onto that group, or hover its row, click **Move** and choose **Move to group…**. Choose **New group** in that list to make a new one. In **Reorder**, a tab goes only to a group in the same window. | **Group**, **Reorder**, **Bookmark** |
-| Move a tab to another window | Hover its row, click **Move** and choose **Move to window…**. Only other windows that show the same workspace appear. | **Group** |
+| Move a tab to another window | Hover its row, click **Move** and choose **Move to window…**. Every other open window appears, except incognito windows. | **Group** |
 | Take a tab out of its group | Hover its row, click **Move** and choose **Ungroup tab**. It moves to a **Not grouped** list. You can also drag a tab there. | **Group** |
 | Break up a group | Hover the group and click **Ungroup**. A line with its own **Undo** button then appears in the box. | **Group** |
 

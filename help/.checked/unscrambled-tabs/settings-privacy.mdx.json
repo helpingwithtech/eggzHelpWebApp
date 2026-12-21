@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "a5a3d2d83feb3c1fcb9e43a68a3ecd891d5001ce0fb3cbfde0e2f92c55c9deb1"
     },
     "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
@@ -58,7 +58,7 @@
       "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": "9578de63745c3b721ae8ff6945670a88a72adc33727e9911dccc346b436dafe2"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "5f43d7b553c2e1841cd98f9703c4700eba9202143424bedafd8e0fbeb294e08f"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "1e884f9101d7024e4644dcf092e755d20202f1c1f2535739f50aa6c6f8f7f0d6"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
       "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "3b49eee856ce4d83e71367b912013a2ef83719294bfd5edeaf15a85546404e6d"

@@ -106,9 +106,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "47ac249780bcfda872e11fed2267b38500976f65456c3e26ea59a03c25315b63"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7f3fae48790f8bd39626cda11f43f6237e88faf94ef7542a7e73029ce94b0ca3"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7b80464cd373683176e05a52487a4be4dcc76d7b8ead853407dfca3b24b8313c"
     }
   },
   "doc": "cb467b2961fa6120816bb1cb1efb3989c46619d4205c017521197e831870fa9f",
-  "reason": "Read against eggzChromeExtension PR 952: the sentences it made untrue were replaced with the words Alex approved on 21 Dec 2026; every other sentence still matches the code."
+  "reason": "Read against PR 976 (issue 974), with PR 952 in: search still covers workspaces, open tabs, saved tabs and saved links; no key changes."
 }

@@ -40,9 +40,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "303fad42a9e63b963f15ad7433ca42220cc9459963f7c1200cd4a9c104cbe4cb"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "ccd8033e7b4eaa36ce92e112894fddc0ff38a86b8e88bae125f15086840ef2aa"
     }
   },
   "doc": "04b0af3504255b452cd489034e1afa8a8e9bab3eeedf38e6f73db2e3436416b6",
-  "reason": "Read against PR 990 (issues 825, 854, 855, 857, 975 and 977) on main with PR 995: no first-run step changes."
+  "reason": "Read against eggzChromeExtension PR 990 with commit 56a48cd1 (a card that cannot go stays one group when a tab was left out): no install step changes."
 }

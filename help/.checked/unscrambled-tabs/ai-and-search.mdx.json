@@ -19,13 +19,13 @@
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "4a240ac457cca601fd3c99dff4715b042aab01aff5ec8d214cd8d17e69a524af"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "1d07892775d712dfe6e0299d3e6f37426487dfcc6cf63459e992d7afc9813f46"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": "6e719c485e4e4685dd648e7596dc217533685c2e0d2d8b9c2159b6e181818d92"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": "8163cbda4c96635fe13c2955280c4c0768ae1c42ba1f55d91946234f84502b6f"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": "ec93eaae48b4ee8dae48815a6a66d4606717038e259c9482028b70186d951797"
     },
     "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": "32f46c0294a4cb06427f3c02b94a2354e96a59dacf774cc7cd7a59b34a343e87"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against PR 990 (issues 825, 854, 855, 857, 975 and 977) on main with PR 995: no search, chat or question the guide names changes."
+  "reason": "Read against PR 1008: only which row is picked in Recent and search, and that the list scrolls to it, changes. Every line is still right."
 }

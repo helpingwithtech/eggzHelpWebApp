@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d947bc46042cac2d86dc5d9501759e636c58753eff236237c147420fb3140c0b"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "9d93d9b156de68a46074f6ee0c49d948df0b4ad050f297a77e6efaf4fa24f4bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
@@ -38,5 +38,5 @@
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "Read against PR 850 (issue 835), with PRs 976, 971 and 979 in: two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
+  "reason": "Read against PR 988 (issue 975), with PR 991 in: no permission or install step changes."
 }

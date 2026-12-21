@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d947bc46042cac2d86dc5d9501759e636c58753eff236237c147420fb3140c0b"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "9d93d9b156de68a46074f6ee0c49d948df0b4ad050f297a77e6efaf4fa24f4bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "1daa594df7ba2b4c86f0c9433da595c6dc84769af8c5b03ab37ab0a67b7fa439"
@@ -79,12 +79,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/searchWords.js": "19db8582f3528c4880f9a3511e2660d5fda111f5898d93d413da842f0493b346"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "8b9518762617c95c1c3d1ef4c917e6015e4a1baea4a9d9387b231def21e1ac92"
+      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "eac481b164e07b1f22e6cba198b222da93063d4571ffef17b4fe1af440127585"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against PR 850 (issue 835), with PRs 976, 971 and 979 in: two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
+  "reason": "Read against PR 988 (issue 975), with PR 991 in: Enter or a click on a tab still jumps to it; a row whose tab went to another page now opens its own page."
 }

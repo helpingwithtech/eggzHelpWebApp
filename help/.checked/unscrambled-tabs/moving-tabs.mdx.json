@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d947bc46042cac2d86dc5d9501759e636c58753eff236237c147420fb3140c0b"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "9d93d9b156de68a46074f6ee0c49d948df0b4ad050f297a77e6efaf4fa24f4bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
@@ -50,5 +50,5 @@
     }
   },
   "doc": "50b625402664e1412e97d558e9ba8b44b9c9cf0469e4f62806563e39c85d625a",
-  "reason": "Read against PR 991 (issue 986): no move, copy or undo changes."
+  "reason": "Read against PR 988 (issue 975), with PR 991 in: no move, copy or undo changes."
 }

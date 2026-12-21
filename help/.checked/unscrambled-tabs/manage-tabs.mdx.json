@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "eea476404f5596c2a6025489b711b17231fdc7b70de54a800fb80a5d42ce3d00"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
@@ -16,7 +16,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2e593f3c0a6bb38389ec82e3f79eb3e45277bbedf06e146aac020ac293d58613"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "35a293486f97e9e53e2fc3843abe0670f0d37fc94d126bc371e18708b9a15eb5"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
@@ -37,7 +37,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "57bf0103b6374142b92279150975340e9ccb0c949417ffe006f92da487dcee47"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "49235113f9238f198f93dba52185c0233c68e6c80c061a4fe9e1dd53e90eafa5"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "371b8281d5495fc8079ded455376a0d97bfc0057bcdea1036898d0f22470339f"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "7370418115d8bd9d644b2b2474ab0aa9bf16936fc8816e9933d0474d0a6d3163"
@@ -61,9 +61,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "d1e859e733b7609f23cba4ca22dfd6f1a5356df9ae3e1c647d0c1a1ea75f31d5"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "303fad42a9e63b963f15ad7433ca42220cc9459963f7c1200cd4a9c104cbe4cb"
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against PR 973 (issues 825, 854 and 855), with PRs 991, 988 and 992 in: no step for suspended, duplicate or later tabs changes."
+  "reason": "Read against PR 990 (issues 825, 854, 855, 857, 975 and 977) on main with PR 995: no step for suspended, duplicate or later tabs changes."
 }

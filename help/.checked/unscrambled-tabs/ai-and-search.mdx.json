@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "eea476404f5596c2a6025489b711b17231fdc7b70de54a800fb80a5d42ce3d00"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "1daa594df7ba2b4c86f0c9433da595c6dc84769af8c5b03ab37ab0a67b7fa439"
@@ -13,19 +13,19 @@
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2e593f3c0a6bb38389ec82e3f79eb3e45277bbedf06e146aac020ac293d58613"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "35a293486f97e9e53e2fc3843abe0670f0d37fc94d126bc371e18708b9a15eb5"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "84095eea765f62367bb2d9226b00422bd35d4d8813c77515d980aaabedb5e994"
+      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "948c691b02a17db9c0073d5c5ff13c5bec45efefc58cd3890dfd415d9cb9c24f"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "4a240ac457cca601fd3c99dff4715b042aab01aff5ec8d214cd8d17e69a524af"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": "6e719c485e4e4685dd648e7596dc217533685c2e0d2d8b9c2159b6e181818d92"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": "01fe9d0ae111012aa10828fddebed1601bef3a1fa9e6852b86ab99e4d00f7217"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": "8163cbda4c96635fe13c2955280c4c0768ae1c42ba1f55d91946234f84502b6f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": "32f46c0294a4cb06427f3c02b94a2354e96a59dacf774cc7cd7a59b34a343e87"
@@ -61,7 +61,7 @@
       "helpingwithtech/eggzChromeExtension:src/lib/ask/recentItems.js": "5aa48b5d34b05a070fd7f6b8d606d716a7d0b02fd6e9f7231c9e4ea2a9c14004"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/ask/searchRows.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/ask/searchRows.js": "a78bf65a124e281cde9dd2eb7b94125695880928e48c499841794e0967556f0e"
+      "helpingwithtech/eggzChromeExtension:src/lib/ask/searchRows.js": "0590b19c1b0f3f31c90d633d3c5b5fc91f85d9a995f007a6c573365ca6c51d06"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/commands.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/commands.js": "007a1c61bf461124c8d373da29cf0a13ec34487ee2e910ad88e28d63b06c0a3a"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against PR 973 (issues 825, 854 and 855), with PRs 991, 988 and 992 in: no search, chat or question the guide names changes."
+  "reason": "Read against PR 990 (issues 825, 854, 855, 857, 975 and 977) on main with PR 995: no search, chat or question the guide names changes."
 }

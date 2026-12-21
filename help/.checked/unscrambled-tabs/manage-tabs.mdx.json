@@ -4,25 +4,25 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "a5a3d2d83feb3c1fcb9e43a68a3ecd891d5001ce0fb3cbfde0e2f92c55c9deb1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "109d1ab102e185d3ec0fb1680a7e886b6c1995b17ed738dd6037b49e51fa18d4"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "73c0dc1513262075a57e0a501af160ce8d1be57f5fd183b05443b124513c3647"
+      "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx": "0c7a3992f65691f6dde49b8ce176d68c4816d9a60f6cf5cde8dd973330713047"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "0e41c5c97ca01701d13aa31081898502a26b9a270524145f9b707cefba172965"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "bd87a73204856dd9452f8f3a04aea5821531469f106520df9ffd010c9a7e26df"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2e593f3c0a6bb38389ec82e3f79eb3e45277bbedf06e146aac020ac293d58613"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "73cb6ecde0d8e8b01a1fdd982d3167009ec3df8b3a12350100fa909e41ac451f"
+      "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "00028e191c06deb919b2b6ba8fa25f17ce77fbff61a5f30e9a0698773d01a13c"
@@ -34,16 +34,16 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "9a4fcc467e29bb0dcea183c2fb0decaf05de6df543d5b6f5526ba730ce974496"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "3b52d157159f8c64d032bfdb858434840772a08508734f421f9834894609b146"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "4bdacf53795bc00c07e7b81dbf4f4e5a14e9198b084a28ff5a35818eb71ebf0f"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "49235113f9238f198f93dba52185c0233c68e6c80c061a4fe9e1dd53e90eafa5"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "7370418115d8bd9d644b2b2474ab0aa9bf16936fc8816e9933d0474d0a6d3163"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/commands.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/commands.js": "29bc7cf9979d4e14d52496c06e3805597fceaf884e9668ebbb2c257c29024087"
+      "helpingwithtech/eggzChromeExtension:src/lib/commands.js": "007a1c61bf461124c8d373da29cf0a13ec34487ee2e910ad88e28d63b06c0a3a"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
@@ -58,12 +58,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/tabDiscard.js": "743866b7eebad866d132401f41d699d445e6c8a58a0a7578b649941409d48ab2"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "1e884f9101d7024e4644dcf092e755d20202f1c1f2535739f50aa6c6f8f7f0d6"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "47ac249780bcfda872e11fed2267b38500976f65456c3e26ea59a03c25315b63"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7f3fae48790f8bd39626cda11f43f6237e88faf94ef7542a7e73029ce94b0ca3"
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against PR 969 (issue 834): the guide says nothing of the floating card or its icon."
+  "reason": "Read against PR 952 (issue 821, with the copy Undo of issue 925): the right-click items and the shortcut still do what the guide says; it does not name New workspace at the end of the lists."
 }

@@ -1,10 +1,10 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "a5a3d2d83feb3c1fcb9e43a68a3ecd891d5001ce0fb3cbfde0e2f92c55c9deb1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "109d1ab102e185d3ec0fb1680a7e886b6c1995b17ed738dd6037b49e51fa18d4"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
+      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": "a202d00a9e5f13bb63b5eb9120942b71f890350ea634b698a0dad06c4766c4df"
@@ -16,13 +16,13 @@
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "0e41c5c97ca01701d13aa31081898502a26b9a270524145f9b707cefba172965"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "bd87a73204856dd9452f8f3a04aea5821531469f106520df9ffd010c9a7e26df"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2e593f3c0a6bb38389ec82e3f79eb3e45277bbedf06e146aac020ac293d58613"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "73cb6ecde0d8e8b01a1fdd982d3167009ec3df8b3a12350100fa909e41ac451f"
+      "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
     },
     "helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx": "433d5fb07d460f3260016593677867c77b84a55f53d7a250ab3d848e775bd187"
@@ -40,9 +40,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7b80464cd373683176e05a52487a4be4dcc76d7b8ead853407dfca3b24b8313c"
     }
   },
-  "doc": "d2668e13bf0c34a886ddd1c881e82b688fc835384aece295757a2970ae6ec5a7",
-  "reason": "Read against PR 969 (issue 834): the ways to open eggz do not change, and the guide says nothing of closing the icon."
+  "doc": "04b0af3504255b452cd489034e1afa8a8e9bab3eeedf38e6f73db2e3436416b6",
+  "reason": "Read against PR 976 (issue 974), with PR 952 in: it does not describe search results; no step changes."
 }

@@ -40,7 +40,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx": "541d86d42a83b5d74b2d30003d2780d4b19a4b13faa80221da8a6c1ea1296dbe"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "948c691b02a17db9c0073d5c5ff13c5bec45efefc58cd3890dfd415d9cb9c24f"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "4a240ac457cca601fd3c99dff4715b042aab01aff5ec8d214cd8d17e69a524af"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": "8e8c2aae5dc1c5e5b8ce904c1075a0d4d22bb155186e30223785181183b93f97"
@@ -110,5 +110,5 @@
     }
   },
   "doc": "cb467b2961fa6120816bb1cb1efb3989c46619d4205c017521197e831870fa9f",
-  "reason": "Read against PR 991 (issue 986): no key changes."
+  "reason": "Read against eggzChromeExtension PR 995 (tickets 981 and 983): the arrow keys and Enter in the ask bar search still do what the guide says, so no sentence changes."
 }

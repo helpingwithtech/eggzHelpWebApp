@@ -19,13 +19,13 @@
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "948c691b02a17db9c0073d5c5ff13c5bec45efefc58cd3890dfd415d9cb9c24f"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "4a240ac457cca601fd3c99dff4715b042aab01aff5ec8d214cd8d17e69a524af"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": "6e719c485e4e4685dd648e7596dc217533685c2e0d2d8b9c2159b6e181818d92"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": "01fe9d0ae111012aa10828fddebed1601bef3a1fa9e6852b86ab99e4d00f7217"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": "8163cbda4c96635fe13c2955280c4c0768ae1c42ba1f55d91946234f84502b6f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": "32f46c0294a4cb06427f3c02b94a2354e96a59dacf774cc7cd7a59b34a343e87"
@@ -61,7 +61,7 @@
       "helpingwithtech/eggzChromeExtension:src/lib/ask/recentItems.js": "5aa48b5d34b05a070fd7f6b8d606d716a7d0b02fd6e9f7231c9e4ea2a9c14004"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/ask/searchRows.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/ask/searchRows.js": "a78bf65a124e281cde9dd2eb7b94125695880928e48c499841794e0967556f0e"
+      "helpingwithtech/eggzChromeExtension:src/lib/ask/searchRows.js": "0590b19c1b0f3f31c90d633d3c5b5fc91f85d9a995f007a6c573365ca6c51d06"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/commands.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/commands.js": "007a1c61bf461124c8d373da29cf0a13ec34487ee2e910ad88e28d63b06c0a3a"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against PR 850 (issue 835), with PRs 976, 971 and 979 in: two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
+  "reason": "Read against eggzChromeExtension PR 995 (tickets 981 and 983): the arrow keys and Enter in the ask bar search still do what the guide says, so no sentence changes."
 }

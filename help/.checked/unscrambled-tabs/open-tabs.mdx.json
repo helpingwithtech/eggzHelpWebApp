@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "9d93d9b156de68a46074f6ee0c49d948df0b4ad050f297a77e6efaf4fa24f4bd"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "b28b418f21db4ecfafd4d5e353b1e87ace9961af691a3655af1bab71650ba469"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
@@ -49,9 +49,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "a5f2265542fa0ec06449d1e9297ace948c877320b6383a9767d42d217ca4a87a"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6699dd1bfcef27262decf52c48b347d4907f5904183c0e885edc10fd9e437593"
     }
   },
   "doc": "5f56ad7672c780d22ca30ca87f272422f6cc5f17f4caf0f76ea89bd8e7061624",
-  "reason": "Read against PR 988 (issue 975), with PR 991 in: a click on a row still goes to its tab; no step changes."
+  "reason": "Read against PR 992 (issue 977), with PRs 991 and 988 in: the Move and Copy menus and their Undo work by the same steps."
 }

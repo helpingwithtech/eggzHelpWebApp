@@ -16,7 +16,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "0e41c5c97ca01701d13aa31081898502a26b9a270524145f9b707cefba172965"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "8ac529100b0447914ad90350c00b0c0aa67c6c49ad4604e2058707f3369e8dc6"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "bd87a73204856dd9452f8f3a04aea5821531469f106520df9ffd010c9a7e26df"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
@@ -37,7 +37,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "9a4fcc467e29bb0dcea183c2fb0decaf05de6df543d5b6f5526ba730ce974496"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "20b4286a2c18d7315a856023f7923bc2eb46f701e20643d3f6882ad1dd017d8e"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "4bdacf53795bc00c07e7b81dbf4f4e5a14e9198b084a28ff5a35818eb71ebf0f"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "7370418115d8bd9d644b2b2474ab0aa9bf16936fc8816e9933d0474d0a6d3163"
@@ -64,6 +64,6 @@
       "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
     }
   },
-  "doc": "697a837d2dc2ac606ca8ef004c1d2e16e1ad5267f79ca2e5dbd2bf60afdcb9ca",
-  "reason": "Read for pull request 965: no step or word on the page changes."
+  "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
+  "reason": "Read against pull request 966: a sleeping row in Open Tabs has the moon badge, no fade and no suspended note, and the doc is right"
 }

@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "0e41c5c97ca01701d13aa31081898502a26b9a270524145f9b707cefba172965"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "8ac529100b0447914ad90350c00b0c0aa67c6c49ad4604e2058707f3369e8dc6"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "bd87a73204856dd9452f8f3a04aea5821531469f106520df9ffd010c9a7e26df"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "73cb6ecde0d8e8b01a1fdd982d3167009ec3df8b3a12350100fa909e41ac451f"
@@ -44,5 +44,5 @@
     }
   },
   "doc": "d2668e13bf0c34a886ddd1c881e82b688fc835384aece295757a2970ae6ec5a7",
-  "reason": "Read for pull request 965: no step or word on the page changes."
+  "reason": "Read against pull request 966: a sleeping row in Open Tabs has the moon badge, no fade and no suspended note, and the doc is right"
 }

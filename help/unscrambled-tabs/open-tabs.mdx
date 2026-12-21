@@ -1,11 +1,8 @@
 ---
 title: "Open Tabs view"
-description: "See every open tab in every Chrome window in one list: jump to a tab, rename it, put it to sleep, save, move or group it, close duplicates and use Organise"
-icon: "table-columns"
-keywords: ['open tabs', 'all tabs', 'save window', 'suspend others', 'close duplicates', 'tab groups', 'organize']
-version: 21
+version: 22
 created: 2026-06-15
-updated: 2026-12-20
+updated: 2026-12-21
 covers:
   - helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx
   - helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx
@@ -24,14 +21,17 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx
   - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
   - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
+description: "See every open tab in every Chrome window in one list: jump to a tab, rename it, put it to sleep, save, move or group it, close duplicates and use Organise"
+icon: "table-columns"
+keywords: ['open tabs', 'all tabs', 'save window', 'suspend others', 'close duplicates', 'tab groups', 'organize']
 ---
-Updated 20 Dec 2026.
+Updated 21 Dec 2026.
 
 You know the tab is open. You just cannot find which of your four windows it is in.
 
 The **Open Tabs** view rounds up every open tab across every Chrome window and lays them out in one list. This page shows you where that list lives, how to shape it, and what you can do to a tab from it.
 
-Even tabs that have been put to sleep to save memory show up here, listed by their title and web address with a small *suspended* note.
+Tabs put to sleep to save memory appear in the list too — each shows its title and web address, with a small moon on the site icon.
 
 <Note>
 Open Tabs is a live list. As you open, close, and jump between tabs, the view keeps up on its own.

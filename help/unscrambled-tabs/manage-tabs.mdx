@@ -3,9 +3,9 @@ title: "Rename & tidy tabs"
 description: "Give any tab your own name, save pages for later, close duplicates, and put hungry tabs to sleep"
 icon: "wand-magic-sparkles"
 keywords: ['rename tab', 'save for later', 'duplicate tabs', 'suspend tab', 'right-click menu']
-version: 3
+version: 4
 created: 2026-07-30
-updated: 2026-12-20
+updated: 2026-12-21
 covers:
   - helpingwithtech/eggzChromeExtension:public/manifest.json
   - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
@@ -29,7 +29,7 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx
   - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
 ---
-Updated 20 Dec 2026.
+Updated 21 Dec 2026.
 
 Two of your tabs are the same invoice page, one for Birdsong Pottery and one for Marchmont Cafe. On the tab strip they look identical. Somewhere behind you, three copies of the same article are quietly eating memory.
 
@@ -105,7 +105,7 @@ There are two more guard-rails. Tabs you have renamed apart are not treated as d
 
 A suspended tab stays right where it is on your tab strip, title and icon and all, but its page is unloaded from memory, so your computer gets the RAM back. Click the tab and it reloads, like a normal refresh.
 
-To suspend one tab, hover a tab row in the [Open Tabs view](/help/unscrambled-tabs/open-tabs) and click the small moon icon. Its tooltip reads **Free this tab's memory**. The tab you are currently on cannot be suspended, since you are using it. Suspended tabs show a small *suspended* note on their row.
+To suspend one tab, hover a tab row in the [Open Tabs view](/help/unscrambled-tabs/open-tabs) and click the small moon icon. Its tooltip reads **Free this tab's memory**. The tab you are currently on cannot be suspended, since you are using it. A suspended tab shows a small moon on its site icon in the Open Tabs view.
 
 To do a whole window at once, each window's header in the Open Tabs view has a **Free memory** button, shown as a small moon icon in the side panel. Private windows do not have one. It puts every eligible background tab in that window to sleep, leaving just what you are working on awake.
 

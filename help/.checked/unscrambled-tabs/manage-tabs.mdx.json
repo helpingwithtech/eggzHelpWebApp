@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "a5a3d2d83feb3c1fcb9e43a68a3ecd891d5001ce0fb3cbfde0e2f92c55c9deb1"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "73c0dc1513262075a57e0a501af160ce8d1be57f5fd183b05443b124513c3647"
@@ -28,7 +28,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "00028e191c06deb919b2b6ba8fa25f17ce77fbff61a5f30e9a0698773d01a13c"
     },
     "helpingwithtech/eggzChromeExtension:src/content/content.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/content.js": "0654e96f62a425f9c5dff06a9e23898de00485c12a34a94ad199444f4b7645e8"
+      "helpingwithtech/eggzChromeExtension:src/content/content.js": "04f57256f9449968c92f1a5288670ce1fc68967708e927ae2f90bc94a1b3cc24"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against PR 941 (issue 833): the guide says nothing of the floating card or its icon."
+  "reason": "Read against PR 969 (issue 834): the guide says nothing of the floating card or its icon."
 }

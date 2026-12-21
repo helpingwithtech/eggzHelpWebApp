@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
@@ -25,7 +25,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "73cb6ecde0d8e8b01a1fdd982d3167009ec3df8b3a12350100fa909e41ac451f"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/ResourcesPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/ResourcesPanel.jsx": "2a1f220423e73592bdda550a7d133d98e0ae269dcf7dea0513f8fbe621c63c69"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/ResourcesPanel.jsx": "6b658dcd0eeb6e5c826ecb00777de756b53382d3078fa8bd03314b83ab08ce78"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "3c232552439c3f226028154502f92504850c4970e8b35b0792f5ddbbad63f440"
@@ -34,7 +34,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarRail.jsx": "ec7bb3133886a60da70c886b3b55a16af562698dcdd9b8844518d95c73ec4e7c"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "662b62c67f2563e29b0f91b5a170bd69292329a66899d56ec532c980fc4982a9"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "7370418115d8bd9d644b2b2474ab0aa9bf16936fc8816e9933d0474d0a6d3163"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/commands.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/commands.js": "29bc7cf9979d4e14d52496c06e3805597fceaf884e9668ebbb2c257c29024087"
@@ -46,9 +46,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f0a72ccbf49d41f41b1262b86aa8923601d7eae738543bf9f3897b0431288d61"
     }
   },
   "doc": "1ce1fc6a135193f7c55c0225a89314b2e8b806beacee9de854bc6d15612ce730",
-  "reason": "The Organise sheet sends no left-out tab yet, so nothing a reader sees changes"
+  "reason": "eggzChromeExtension PR 968 only makes hover changes on tab rows show at once; this guide does not describe that fade"
 }

@@ -4,16 +4,16 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "075022ef94e4d4e3e9e287bf1ab7badb1ec7d3a690fb3cfb8674fe141cf90611"
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "1daa594df7ba2b4c86f0c9433da595c6dc84769af8c5b03ab37ab0a67b7fa439"
     },
     "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "56701131b31c4702c2fdc74b461afc3e5da0d0979ec783df8667665be1d228e7"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "8ac529100b0447914ad90350c00b0c0aa67c6c49ad4604e2058707f3369e8dc6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "The Organise sheet sends no left-out tab yet, so nothing a reader sees changes"
+  "reason": "eggzChromeExtension PR 968 only makes hover changes on tab rows show at once; this guide does not describe that fade"
 }

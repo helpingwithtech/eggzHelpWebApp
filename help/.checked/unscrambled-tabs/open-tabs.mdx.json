@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
@@ -13,7 +13,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "0e41c5c97ca01701d13aa31081898502a26b9a270524145f9b707cefba172965"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "56701131b31c4702c2fdc74b461afc3e5da0d0979ec783df8667665be1d228e7"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "8ac529100b0447914ad90350c00b0c0aa67c6c49ad4604e2058707f3369e8dc6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "fee7ba230d7a7e41175f2733762f862603d7c46581e741c51b0f434aaaf1b953"
@@ -31,27 +31,27 @@
       "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": "bfee9d88036667ac49c1949391ce27807ac0cf8b9ff7a91d23d51304f222b5f8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": "6988fe798e7a0e2be4df3f516bd59115a45292ab7015ec3861bc74e2a46993a9"
+      "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": "6e1263aa72b4b911ad37cc4c70c75724dc4406a5de73a25f5905abd4af1abb98"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "73cb6ecde0d8e8b01a1fdd982d3167009ec3df8b3a12350100fa909e41ac451f"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "c98d743dcdc8707dff4ebb5a21a69a975c8abb722e73be834a26ba4a691fff39"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "20b4286a2c18d7315a856023f7923bc2eb46f701e20643d3f6882ad1dd017d8e"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": "a19cd421c881476730f4aa35fd8fc944149177bb4939543bbfb090d0f84bc2b0"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "c3ec078934738ddd44b8940f6bf42ded4c70ce2e250b95a849a7fe8c5669a2aa"
+      "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "c3e5c6c9f5a88d29a6015129b7b9d7ac4e6b90df9808b90cdb42e7a962ec1b0e"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f0a72ccbf49d41f41b1262b86aa8923601d7eae738543bf9f3897b0431288d61"
     }
   },
   "doc": "e5445a4a612aade4ed377e9dfdb1b18065a7ebcf29263c16c9e685599fcc7b42",
-  "reason": "The Organise sheet sends no left-out tab yet, so nothing a reader sees changes"
+  "reason": "eggzChromeExtension PR 968 only makes hover changes on tab rows show at once; this guide does not describe that fade"
 }

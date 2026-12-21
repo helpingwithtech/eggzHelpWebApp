@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d947bc46042cac2d86dc5d9501759e636c58753eff236237c147420fb3140c0b"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
@@ -13,16 +13,16 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2e593f3c0a6bb38389ec82e3f79eb3e45277bbedf06e146aac020ac293d58613"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "35a293486f97e9e53e2fc3843abe0670f0d37fc94d126bc371e18708b9a15eb5"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "fee7ba230d7a7e41175f2733762f862603d7c46581e741c51b0f434aaaf1b953"
+      "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "c109eab19d1eb93679f527c51c484fe118ce25bd28e0be3d50a983dbfa812b87"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseSheet.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OrganiseSheet.jsx": "954edf7dac594bb6020401367cec2fa92066c1737bb9030579617558938edf62"
+      "helpingwithtech/eggzChromeExtension:src/components/OrganiseSheet.jsx": "21d32baf6dffe152669541f5d65201c8d5eeb76cb562aa7b244a6bbf875997fa"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
+      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
@@ -37,21 +37,21 @@
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "49235113f9238f198f93dba52185c0233c68e6c80c061a4fe9e1dd53e90eafa5"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "371b8281d5495fc8079ded455376a0d97bfc0057bcdea1036898d0f22470339f"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": "a19cd421c881476730f4aa35fd8fc944149177bb4939543bbfb090d0f84bc2b0"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "c3ec078934738ddd44b8940f6bf42ded4c70ce2e250b95a849a7fe8c5669a2aa"
+      "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "4582eb9014f322b362b7c98d16b01e83219999159d3d225e84a90f2bb17284e9"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "a5f2265542fa0ec06449d1e9297ace948c877320b6383a9767d42d217ca4a87a"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "ccd8033e7b4eaa36ce92e112894fddc0ff38a86b8e88bae125f15086840ef2aa"
     }
   },
   "doc": "5f56ad7672c780d22ca30ca87f272422f6cc5f17f4caf0f76ea89bd8e7061624",
-  "reason": "Read against PR 991 (issue 986): Organise and Bookmark work by the same steps; a saved page keeps its whole address."
+  "reason": "Read against eggzChromeExtension PR 990 with commit 56a48cd1 (a card that cannot go stays one group when a tab was left out): each Organise step and the Undo part are as before; the guide does not name a card set to another workspace."
 }

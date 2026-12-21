@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d947bc46042cac2d86dc5d9501759e636c58753eff236237c147420fb3140c0b"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
     },
     "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
@@ -52,7 +52,7 @@
       "helpingwithtech/eggzChromeExtension:src/lib/taskReopen.js": "dbe72561c4b4d1ab25d7f8cf54efdd75976f28ab036d348e1df39f459776e0c5"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "8b9518762617c95c1c3d1ef4c917e6015e4a1baea4a9d9387b231def21e1ac92"
+      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "eac481b164e07b1f22e6cba198b222da93063d4571ffef17b4fe1af440127585"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": "9578de63745c3b721ae8ff6945670a88a72adc33727e9911dccc346b436dafe2"
@@ -61,9 +61,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "a5f2265542fa0ec06449d1e9297ace948c877320b6383a9767d42d217ca4a87a"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "ccd8033e7b4eaa36ce92e112894fddc0ff38a86b8e88bae125f15086840ef2aa"
     }
   },
   "doc": "ba6f25d45e433a05eadda1655bbc8b96c11f9dcf41ab54fbfac5c545f30457d3",
-  "reason": "Read against PR 991 (issue 986): what is sent and where data is kept do not change."
+  "reason": "Read against eggzChromeExtension PR 990 with commit 56a48cd1 (a card that cannot go stays one group when a tab was left out): no setting and no privacy statement changes."
 }

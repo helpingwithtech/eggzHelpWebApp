@@ -34,7 +34,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "3b52d157159f8c64d032bfdb858434840772a08508734f421f9834894609b146"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "57bf0103b6374142b92279150975340e9ccb0c949417ffe006f92da487dcee47"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "49235113f9238f198f93dba52185c0233c68e6c80c061a4fe9e1dd53e90eafa5"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against PR 976 (issue 974), with PR 952 in: search still finds a renamed tab by the name you gave it, and a saved link from resources."
+  "reason": "Read against PR 971 (issue 842), with PR 976 in: a suspended tab still shows a small moon in the Open Tabs view; it now shows in search too."
 }

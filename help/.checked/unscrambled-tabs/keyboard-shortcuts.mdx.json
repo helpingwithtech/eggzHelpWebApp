@@ -40,7 +40,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx": "541d86d42a83b5d74b2d30003d2780d4b19a4b13faa80221da8a6c1ea1296dbe"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "25f17645a023d61a9e1c49ab852f1fb7aec676802cfbcd9c015ff58d1ebe15b9"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "e314b6791b69bff6bf7bdef3d5d9f97548e78a107e14bafb92de3cce9048c174"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": "8e8c2aae5dc1c5e5b8ce904c1075a0d4d22bb155186e30223785181183b93f97"
@@ -76,7 +76,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "3b52d157159f8c64d032bfdb858434840772a08508734f421f9834894609b146"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "57bf0103b6374142b92279150975340e9ccb0c949417ffe006f92da487dcee47"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": "0cd642f9728c8d0a46fcc255d8d5b9f740687ace95002e1b389b603681822116"
@@ -110,5 +110,5 @@
     }
   },
   "doc": "cb467b2961fa6120816bb1cb1efb3989c46619d4205c017521197e831870fa9f",
-  "reason": "Read against PR 976 (issue 974), with PR 952 in: search still covers workspaces, open tabs, saved tabs and saved links; no key changes."
+  "reason": "Read against PR 971 (issue 842), with PR 976 in: no key changes in the ask bar or the command bar."
 }

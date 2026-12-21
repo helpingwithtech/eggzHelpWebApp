@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
@@ -46,9 +46,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f0a72ccbf49d41f41b1262b86aa8923601d7eae738543bf9f3897b0431288d61"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
     }
   },
-  "doc": "b7e0729c71c7b47af0dc3041bd182ad6218575c31c616f28fb2d747eda265b80",
-  "reason": "Read the changed copy, move and Undo sentences against the code of eggzChromeExtension PR 859. The page now says that a tab with a different name is added as a second page, as the worker does."
+  "doc": "1ce1fc6a135193f7c55c0225a89314b2e8b806beacee9de854bc6d15612ce730",
+  "reason": "The Organise sheet sends no left-out tab yet, so nothing a reader sees changes"
 }

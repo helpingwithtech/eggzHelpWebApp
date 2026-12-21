@@ -61,9 +61,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "47ac249780bcfda872e11fed2267b38500976f65456c3e26ea59a03c25315b63"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7f3fae48790f8bd39626cda11f43f6237e88faf94ef7542a7e73029ce94b0ca3"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7b80464cd373683176e05a52487a4be4dcc76d7b8ead853407dfca3b24b8313c"
     }
   },
   "doc": "ba6f25d45e433a05eadda1655bbc8b96c11f9dcf41ab54fbfac5c545f30457d3",
-  "reason": "Read against PR 952 (issue 821, with the copy Undo of issue 925): the right-click items, the shortcuts list and what is shared do not change."
+  "reason": "Read against PR 976 (issue 974), with PR 952 in: matching tabs and workspaces in search still happens on the computer."
 }

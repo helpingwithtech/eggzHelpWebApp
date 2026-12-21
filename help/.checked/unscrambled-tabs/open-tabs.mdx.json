@@ -49,9 +49,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7f3fae48790f8bd39626cda11f43f6237e88faf94ef7542a7e73029ce94b0ca3"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7b80464cd373683176e05a52487a4be4dcc76d7b8ead853407dfca3b24b8313c"
     }
   },
   "doc": "5f56ad7672c780d22ca30ca87f272422f6cc5f17f4caf0f76ea89bd8e7061624",
-  "reason": "Read against eggzChromeExtension PR 952: the sentences it made untrue were replaced with the words Alex approved on 21 Dec 2026; every other sentence still matches the code."
+  "reason": "Read against PR 976 (issue 974), with PR 952 in: the open tabs list and Organise do not change."
 }

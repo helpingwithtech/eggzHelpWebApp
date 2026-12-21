@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
@@ -106,9 +106,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "5f43d7b553c2e1841cd98f9703c4700eba9202143424bedafd8e0fbeb294e08f"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f0a72ccbf49d41f41b1262b86aa8923601d7eae738543bf9f3897b0431288d61"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
     }
   },
-  "doc": "c3231862a953937b28a4b1c7d177aed025801fc421d7a9f1b30ad7e13258c1f0",
-  "reason": "Command-click, Shift-click for a range, Esc and the arrow keys on the icons still do what the table says."
+  "doc": "572c79f7b83307968daecde2379824999a645376d5ae427dc79f1cb2e085bafe",
+  "reason": "The Organise sheet sends no left-out tab yet, so nothing a reader sees changes"
 }

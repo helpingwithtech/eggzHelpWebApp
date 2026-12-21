@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
@@ -37,6 +37,6 @@
       "helpingwithtech/eggzChromeExtension:src/utils/backup.js": "25a448d69829141e448ace9f619da674f4e82f2224f12f4bce944d54174a7231"
     }
   },
-  "doc": "be6504ebf343cc47bd0f27fcdca875d0133f351bc8bec6430ce5fbe00581eac4",
-  "reason": "Read the changed shortcut row against the manifest and the Settings list of eggzChromeExtension PR 859: Copy or move tab to workspace is Alt+D."
+  "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
+  "reason": "The Organise sheet sends no left-out tab yet, so nothing a reader sees changes"
 }

@@ -70,7 +70,7 @@
       "helpingwithtech/eggzChromeExtension:src/content/content.js": "04f57256f9449968c92f1a5288670ce1fc68967708e927ae2f90bc94a1b3cc24"
     },
     "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "654d1b7645d86b4564207eba704544fa53b69770f9124b7c3b8392389d5aac16"
+      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "33b518755fe56fe465c58bcee90017acfc4bc2d16d17e56cbfd30dac15631e7d"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
@@ -110,5 +110,5 @@
     }
   },
   "doc": "cb467b2961fa6120816bb1cb1efb3989c46619d4205c017521197e831870fa9f",
-  "reason": "Read against PR 1008: only which row is picked in Recent and search, and that the list scrolls to it, changes. Every line is still right."
+  "reason": "Read against PR 994 (issues 836 and 838): Esc still folds the card, Enter or Space on the pill still opens it, and Esc closes the icon's open menu as the open menu row says. No shortcut changes."
 }

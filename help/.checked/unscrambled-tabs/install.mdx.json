@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "a5a3d2d83feb3c1fcb9e43a68a3ecd891d5001ce0fb3cbfde0e2f92c55c9deb1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "5eba5e966adcd15bcf3570fda20619ad668d60e9f136fc2f974fb9c4ea9d52be"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
@@ -31,12 +31,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/pinnedEggzTab.js": "ae49a51d76433e408f91a314b052ccc9746f39bdd80b402c72a8a076697d9fcb"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "1e884f9101d7024e4644dcf092e755d20202f1c1f2535739f50aa6c6f8f7f0d6"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "cef5416ce2ee4862bf2e58bab14d36e10489adacdfb5b46ff90f6f96b1b401e2"
     },
     "helpingwithtech/eggzChromeExtension:src/utils/backup.js": {
       "helpingwithtech/eggzChromeExtension:src/utils/backup.js": "25a448d69829141e448ace9f619da674f4e82f2224f12f4bce944d54174a7231"
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "Read against PR 969 (issue 834): installing, pinning and the permissions do not change."
+  "reason": "Read against PR 850 (issue 835): two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
 }

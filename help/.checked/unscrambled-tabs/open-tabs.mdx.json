@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "a5a3d2d83feb3c1fcb9e43a68a3ecd891d5001ce0fb3cbfde0e2f92c55c9deb1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "5eba5e966adcd15bcf3570fda20619ad668d60e9f136fc2f974fb9c4ea9d52be"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
@@ -53,5 +53,5 @@
     }
   },
   "doc": "15febfd53c334a2bfd96a22937ca121697d415a3d6ba85cd3aa3cddcd7449650",
-  "reason": "Read against PR 969 (issue 834): the guide says nothing of the floating card's icon."
+  "reason": "Read against PR 850 (issue 835): two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
 }

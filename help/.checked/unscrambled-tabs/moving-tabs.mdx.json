@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "a5a3d2d83feb3c1fcb9e43a68a3ecd891d5001ce0fb3cbfde0e2f92c55c9deb1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "5eba5e966adcd15bcf3570fda20619ad668d60e9f136fc2f974fb9c4ea9d52be"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
@@ -50,5 +50,5 @@
     }
   },
   "doc": "1ce1fc6a135193f7c55c0225a89314b2e8b806beacee9de854bc6d15612ce730",
-  "reason": "Read against PR 969 (issue 834): dragging tabs from the floating card does not change."
+  "reason": "Read against PR 850 (issue 835): two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
 }

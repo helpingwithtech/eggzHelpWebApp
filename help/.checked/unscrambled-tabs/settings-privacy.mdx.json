@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "109d1ab102e185d3ec0fb1680a7e886b6c1995b17ed738dd6037b49e51fa18d4"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d947bc46042cac2d86dc5d9501759e636c58753eff236237c147420fb3140c0b"
     },
     "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
@@ -58,12 +58,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": "9578de63745c3b721ae8ff6945670a88a72adc33727e9911dccc346b436dafe2"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "47ac249780bcfda872e11fed2267b38500976f65456c3e26ea59a03c25315b63"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
       "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7b80464cd373683176e05a52487a4be4dcc76d7b8ead853407dfca3b24b8313c"
     }
   },
   "doc": "ba6f25d45e433a05eadda1655bbc8b96c11f9dcf41ab54fbfac5c545f30457d3",
-  "reason": "Read against PR 976 (issue 974), with PR 952 in: matching tabs and workspaces in search still happens on the computer."
+  "reason": "Read against PR 850 (issue 835), with PRs 976, 971 and 979 in: two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
 }

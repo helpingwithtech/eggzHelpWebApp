@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "109d1ab102e185d3ec0fb1680a7e886b6c1995b17ed738dd6037b49e51fa18d4"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d947bc46042cac2d86dc5d9501759e636c58753eff236237c147420fb3140c0b"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
@@ -53,5 +53,5 @@
     }
   },
   "doc": "5f56ad7672c780d22ca30ca87f272422f6cc5f17f4caf0f76ea89bd8e7061624",
-  "reason": "Read against PR 976 (issue 974), with PR 952 in: the open tabs list and Organise do not change."
+  "reason": "Read against PR 850 (issue 835), with PRs 976, 971 and 979 in: two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
 }

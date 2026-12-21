@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "00028e191c06deb919b2b6ba8fa25f17ce77fbff61a5f30e9a0698773d01a13c"
     },
     "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "1eb38bf58882b487023f744d190f4d31edff4599865885b80649a4fb218e0f69"
+      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "ef3e8ff7c7363968f6dc8c095515f687ebee669dc19579f1860c3b6202994573"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
@@ -31,12 +31,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/pinnedEggzTab.js": "ae49a51d76433e408f91a314b052ccc9746f39bdd80b402c72a8a076697d9fcb"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "5f43d7b553c2e1841cd98f9703c4700eba9202143424bedafd8e0fbeb294e08f"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "1e884f9101d7024e4644dcf092e755d20202f1c1f2535739f50aa6c6f8f7f0d6"
     },
     "helpingwithtech/eggzChromeExtension:src/utils/backup.js": {
       "helpingwithtech/eggzChromeExtension:src/utils/backup.js": "25a448d69829141e448ace9f619da674f4e82f2224f12f4bce944d54174a7231"
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "The Organise sheet sends no left-out tab yet, so nothing a reader sees changes"
+  "reason": "Read against PR 941 (issue 833): installing, pinning and the permissions do not change."
 }

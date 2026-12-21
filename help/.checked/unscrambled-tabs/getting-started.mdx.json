@@ -1,13 +1,13 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "2950ad44d9db5d0ccba4b329a1619861c7403d884c2a82f252b692ba504ff21f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": "a202d00a9e5f13bb63b5eb9120942b71f890350ea634b698a0dad06c4766c4df"
+      "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": "5f72b74b384e72e935dd753b3073980bd99d351748c43a104b4a6a5fb4f8d20f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
@@ -34,15 +34,15 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceList.jsx": "b7af743a9216c158239f42fc2da1ba22b9ff659aa69704bc08efe2846dea73c2"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": "260ab641112a66662d8dc8fa4249b725bd6fdbacd824544a77e0eaa49b9eeeea"
+      "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": "f47fe54651a9f1d9ac629b9b4d89132bcaf512e63e80c818a1c678de0eca11e5"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "ccd8033e7b4eaa36ce92e112894fddc0ff38a86b8e88bae125f15086840ef2aa"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "bbc14e05e127371bc2d7f82418d1deb888522034bcb783e56202c2d66df507e2"
     }
   },
   "doc": "04b0af3504255b452cd489034e1afa8a8e9bab3eeedf38e6f73db2e3436416b6",
-  "reason": "Read against eggzChromeExtension PR 990 with commit 56a48cd1 (a card that cannot go stays one group when a tab was left out): no install step changes."
+  "reason": "Read against eggzChromeExtension pull request 1007: a customer cannot choose tabs for eggheadz until ticket 868, so the parts on the changed code are still right."
 }

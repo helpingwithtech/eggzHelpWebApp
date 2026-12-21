@@ -4,16 +4,16 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "a5a3d2d83feb3c1fcb9e43a68a3ecd891d5001ce0fb3cbfde0e2f92c55c9deb1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "109d1ab102e185d3ec0fb1680a7e886b6c1995b17ed738dd6037b49e51fa18d4"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
+      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "73c0dc1513262075a57e0a501af160ce8d1be57f5fd183b05443b124513c3647"
+      "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx": "82ebd646271ecfe569acf3b45730bb2eec200a97db42acdb5f1e7c3d026c59eb"
@@ -25,7 +25,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx": "3e66e886d2f505c2103795263ea080f429716ee5e09a321b71b1534ec8a33fe6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "bd87a73204856dd9452f8f3a04aea5821531469f106520df9ffd010c9a7e26df"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2e593f3c0a6bb38389ec82e3f79eb3e45277bbedf06e146aac020ac293d58613"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
@@ -76,13 +76,13 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "9a4fcc467e29bb0dcea183c2fb0decaf05de6df543d5b6f5526ba730ce974496"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "3b52d157159f8c64d032bfdb858434840772a08508734f421f9834894609b146"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": "0cd642f9728c8d0a46fcc255d8d5b9f740687ace95002e1b389b603681822116"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "4bdacf53795bc00c07e7b81dbf4f4e5a14e9198b084a28ff5a35818eb71ebf0f"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "49235113f9238f198f93dba52185c0233c68e6c80c061a4fe9e1dd53e90eafa5"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "3c232552439c3f226028154502f92504850c4970e8b35b0792f5ddbbad63f440"
@@ -103,12 +103,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/useApprovalTasks.js": "b08dd2f3938e68571b3cb3cc035865de2e3886ca4e5b849679a8b824a7e72a97"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "1e884f9101d7024e4644dcf092e755d20202f1c1f2535739f50aa6c6f8f7f0d6"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "47ac249780bcfda872e11fed2267b38500976f65456c3e26ea59a03c25315b63"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "3b49eee856ce4d83e71367b912013a2ef83719294bfd5edeaf15a85546404e6d"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7f3fae48790f8bd39626cda11f43f6237e88faf94ef7542a7e73029ce94b0ca3"
     }
   },
-  "doc": "572c79f7b83307968daecde2379824999a645376d5ae427dc79f1cb2e085bafe",
-  "reason": "Read against PR 976 (issue 974): search still covers workspaces, open tabs, saved tabs and saved links; no key changes."
+  "doc": "cb467b2961fa6120816bb1cb1efb3989c46619d4205c017521197e831870fa9f",
+  "reason": "Read against eggzChromeExtension PR 952: the sentences it made untrue were replaced with the words Alex approved on 21 Dec 2026; every other sentence still matches the code."
 }

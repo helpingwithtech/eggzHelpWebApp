@@ -13,7 +13,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "8ac529100b0447914ad90350c00b0c0aa67c6c49ad4604e2058707f3369e8dc6"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "bd87a73204856dd9452f8f3a04aea5821531469f106520df9ffd010c9a7e26df"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read for pull request 965: no step or word on the page changes."
+  "reason": "Read against pull request 966: a sleeping row in Open Tabs has the moon badge, no fade and no suspended note, and the doc is right"
 }

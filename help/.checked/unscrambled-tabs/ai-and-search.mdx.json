@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "2fc32e95f7abfe82433769b240f9f926b2e56385819b17e324f70055b8eb5c2b"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "25f17645a023d61a9e1c49ab852f1fb7aec676802cfbcd9c015ff58d1ebe15b9"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": "6e719c485e4e4685dd648e7596dc217533685c2e0d2d8b9c2159b6e181818d92"
@@ -82,9 +82,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "8b9518762617c95c1c3d1ef4c917e6015e4a1baea4a9d9387b231def21e1ac92"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "5f43d7b553c2e1841cd98f9703c4700eba9202143424bedafd8e0fbeb294e08f"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "1e884f9101d7024e4644dcf092e755d20202f1c1f2535739f50aa6c6f8f7f0d6"
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against pull request 966: a sleeping row in Open Tabs has the moon badge, no fade and no suspended note, and the doc is right"
+  "reason": "Read against PR 941 (issue 833): the guide says nothing of the small icon; the chat still opens from the bar as it says."
 }

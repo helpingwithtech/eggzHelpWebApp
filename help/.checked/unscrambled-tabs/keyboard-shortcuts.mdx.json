@@ -40,7 +40,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx": "541d86d42a83b5d74b2d30003d2780d4b19a4b13faa80221da8a6c1ea1296dbe"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "2fc32e95f7abfe82433769b240f9f926b2e56385819b17e324f70055b8eb5c2b"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "25f17645a023d61a9e1c49ab852f1fb7aec676802cfbcd9c015ff58d1ebe15b9"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": "8e8c2aae5dc1c5e5b8ce904c1075a0d4d22bb155186e30223785181183b93f97"
@@ -70,7 +70,7 @@
       "helpingwithtech/eggzChromeExtension:src/content/content.js": "0654e96f62a425f9c5dff06a9e23898de00485c12a34a94ad199444f4b7645e8"
     },
     "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "1eb38bf58882b487023f744d190f4d31edff4599865885b80649a4fb218e0f69"
+      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "ef3e8ff7c7363968f6dc8c095515f687ebee669dc19579f1860c3b6202994573"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
@@ -103,12 +103,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/useApprovalTasks.js": "b08dd2f3938e68571b3cb3cc035865de2e3886ca4e5b849679a8b824a7e72a97"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "5f43d7b553c2e1841cd98f9703c4700eba9202143424bedafd8e0fbeb294e08f"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "1e884f9101d7024e4644dcf092e755d20202f1c1f2535739f50aa6c6f8f7f0d6"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
       "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
     }
   },
   "doc": "572c79f7b83307968daecde2379824999a645376d5ae427dc79f1cb2e085bafe",
-  "reason": "Read against pull request 966: a sleeping row in Open Tabs has the moon badge, no fade and no suspended note, and the doc is right"
+  "reason": "Read against PR 941 (issue 833): Escape still folds the card, and Enter or Space on the pill still opens it."
 }

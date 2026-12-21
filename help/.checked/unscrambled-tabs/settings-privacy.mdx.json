@@ -58,12 +58,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": "9578de63745c3b721ae8ff6945670a88a72adc33727e9911dccc346b436dafe2"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "5f43d7b553c2e1841cd98f9703c4700eba9202143424bedafd8e0fbeb294e08f"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "1e884f9101d7024e4644dcf092e755d20202f1c1f2535739f50aa6c6f8f7f0d6"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
       "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
     }
   },
   "doc": "ba6f25d45e433a05eadda1655bbc8b96c11f9dcf41ab54fbfac5c545f30457d3",
-  "reason": "The Organise sheet sends no left-out tab yet, so nothing a reader sees changes"
+  "reason": "Read against PR 941 (issue 833): the Open as setting and what is shared do not change."
 }

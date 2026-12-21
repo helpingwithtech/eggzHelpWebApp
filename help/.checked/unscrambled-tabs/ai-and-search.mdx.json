@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "1daa594df7ba2b4c86f0c9433da595c6dc84769af8c5b03ab37ab0a67b7fa439"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "eggzChromeExtension PR 968 only makes hover changes on tab rows show at once; this guide does not describe that fade"
+  "reason": "Read for pull request 965: no step or word on the page changes."
 }

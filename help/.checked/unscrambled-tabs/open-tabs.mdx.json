@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "97ec1ea1cc9ff4d9c396065bbff4ac0d3183abf0ea0b4a58fb336f88cb3aa2d2"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
@@ -43,15 +43,15 @@
       "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": "a19cd421c881476730f4aa35fd8fc944149177bb4939543bbfb090d0f84bc2b0"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "c3e5c6c9f5a88d29a6015129b7b9d7ac4e6b90df9808b90cdb42e7a962ec1b0e"
+      "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "c3ec078934738ddd44b8940f6bf42ded4c70ce2e250b95a849a7fe8c5669a2aa"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f0a72ccbf49d41f41b1262b86aa8923601d7eae738543bf9f3897b0431288d61"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
     }
   },
   "doc": "e5445a4a612aade4ed377e9dfdb1b18065a7ebcf29263c16c9e685599fcc7b42",
-  "reason": "eggzChromeExtension PR 968 only makes hover changes on tab rows show at once; this guide does not describe that fade"
+  "reason": "Read for pull request 965: no step or word on the page changes."
 }

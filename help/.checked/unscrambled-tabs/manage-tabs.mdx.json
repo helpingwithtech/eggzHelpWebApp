@@ -34,7 +34,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "9a4fcc467e29bb0dcea183c2fb0decaf05de6df543d5b6f5526ba730ce974496"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "afd65022a006a11d69419c0924e41380c52ef3ae80a2340e71862ef70aeea57a"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "4bdacf53795bc00c07e7b81dbf4f4e5a14e9198b084a28ff5a35818eb71ebf0f"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against PR 969 (issue 834): the guide says nothing of the floating card or its icon."
+  "reason": "Read against PR 971 (issue 842): a suspended tab still shows a small moon in the Open Tabs view; it now shows in search too."
 }

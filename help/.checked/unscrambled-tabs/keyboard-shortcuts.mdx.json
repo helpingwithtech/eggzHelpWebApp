@@ -40,7 +40,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx": "541d86d42a83b5d74b2d30003d2780d4b19a4b13faa80221da8a6c1ea1296dbe"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "25f17645a023d61a9e1c49ab852f1fb7aec676802cfbcd9c015ff58d1ebe15b9"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "e314b6791b69bff6bf7bdef3d5d9f97548e78a107e14bafb92de3cce9048c174"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": "8e8c2aae5dc1c5e5b8ce904c1075a0d4d22bb155186e30223785181183b93f97"
@@ -76,7 +76,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "9a4fcc467e29bb0dcea183c2fb0decaf05de6df543d5b6f5526ba730ce974496"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "afd65022a006a11d69419c0924e41380c52ef3ae80a2340e71862ef70aeea57a"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": "0cd642f9728c8d0a46fcc255d8d5b9f740687ace95002e1b389b603681822116"
@@ -110,5 +110,5 @@
     }
   },
   "doc": "572c79f7b83307968daecde2379824999a645376d5ae427dc79f1cb2e085bafe",
-  "reason": "Read against PR 969 (issue 834): Escape still folds the card, Enter or Space on the pill still opens it, and the x has no key."
+  "reason": "Read against PR 971 (issue 842): no key changes in the ask bar or the command bar."
 }

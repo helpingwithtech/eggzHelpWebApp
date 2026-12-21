@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "a5a3d2d83feb3c1fcb9e43a68a3ecd891d5001ce0fb3cbfde0e2f92c55c9deb1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
@@ -46,9 +46,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "3b49eee856ce4d83e71367b912013a2ef83719294bfd5edeaf15a85546404e6d"
     }
   },
   "doc": "1ce1fc6a135193f7c55c0225a89314b2e8b806beacee9de854bc6d15612ce730",
-  "reason": "Read against PR 969 (issue 834): dragging tabs from the floating card does not change."
+  "reason": "Read against PR 976 (issue 974): no move, copy or undo changes."
 }

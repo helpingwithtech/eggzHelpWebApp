@@ -53,7 +53,7 @@ To move a tab from the card or side panel:
 3. Click **Move tab to workspace…** to see your other workspaces.
 4. Click a workspace. The tab is saved there and closed here. A pinned tab stays open.
 
-To copy a tab instead and keep it open where it is, hover over the row, click the **Copy to workspace** icon, then click a workspace. Both choices appear only when you have another workspace besides the one the tab's window shows, and they do not appear for an incognito tab or a Chrome page.
+To copy a tab instead and keep it open where it is, hover over the row, click the **Copy to workspace** icon, then click a workspace. The move and copy options don't appear on a row in **Open Tabs** for incognito tabs or Chrome pages.
 
 | Drop it on | What happens |
 |---|---|
@@ -103,6 +103,8 @@ These moves and copies have no **Undo** button:
 - A tab moved by right-clicking a web page and choosing **Move tab to workspace**. No message shows for it.
 - A tab copied by right-clicking a web page and choosing **Copy tab to workspace**. No message shows for it.
 
+A move or copy to a new workspace from a web page's right-click menu does show a message with an **Undo** button.
+
 To reverse one of the first four, drag the item back to where it was. To reverse a tab moved with **Move tab to workspace** or copied with **Copy tab to workspace**, follow [Take back a move or a copy after the message has gone](#take-back-a-move-or-a-copy-after-the-message-has-gone).
 
 <Note>
@@ -115,7 +117,7 @@ The message always reports what really changed. Drop a page into a workspace tha
 
 Undoing a move puts the tab back where it was. Where Chrome still has the tab in its recently-closed list, it comes back whole: your back button still works, and the page is where you left it rather than freshly loaded. If Chrome has already forgotten it, the page is reopened from its address instead, so undo always puts something back.
 
-Undoing a copy removes the copy and closes any tab the copy opened.
+After a copy, **Undo** removes the copy and closes the tab opened for it. A copied tab stays open and saved if it now shows another page or was moved to another window.
 
 After **Undo**, a short message says what was undone. After a move, it reads **"Move undone."** After a copy, it reads **"Copy undone."** When a tab is opened again, the message also gives the number of tabs reopened, such as **"Move undone. 1 tab reopened."**
 

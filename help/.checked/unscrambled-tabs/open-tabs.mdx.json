@@ -1,19 +1,19 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "5eba5e966adcd15bcf3570fda20619ad668d60e9f136fc2f974fb9c4ea9d52be"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "109d1ab102e185d3ec0fb1680a7e886b6c1995b17ed738dd6037b49e51fa18d4"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "9bc591a197f203cb5866373111dfeef9bf6b8b9b3fb693e49678df4cbc0f88d2"
+      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx": "0c7a3992f65691f6dde49b8ce176d68c4816d9a60f6cf5cde8dd973330713047"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "0e41c5c97ca01701d13aa31081898502a26b9a270524145f9b707cefba172965"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "bd87a73204856dd9452f8f3a04aea5821531469f106520df9ffd010c9a7e26df"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2e593f3c0a6bb38389ec82e3f79eb3e45277bbedf06e146aac020ac293d58613"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "fee7ba230d7a7e41175f2733762f862603d7c46581e741c51b0f434aaaf1b953"
@@ -31,13 +31,13 @@
       "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": "bfee9d88036667ac49c1949391ce27807ac0cf8b9ff7a91d23d51304f222b5f8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": "6e1263aa72b4b911ad37cc4c70c75724dc4406a5de73a25f5905abd4af1abb98"
+      "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": "a464ff7245bd31d0b239b451a144393a485e399228f097b3f96fa7262d2d95c6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "73cb6ecde0d8e8b01a1fdd982d3167009ec3df8b3a12350100fa909e41ac451f"
+      "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "4bdacf53795bc00c07e7b81dbf4f4e5a14e9198b084a28ff5a35818eb71ebf0f"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "49235113f9238f198f93dba52185c0233c68e6c80c061a4fe9e1dd53e90eafa5"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": "a19cd421c881476730f4aa35fd8fc944149177bb4939543bbfb090d0f84bc2b0"
@@ -49,9 +49,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f3046fae84ec926963711047768bb58e8d8a763add82ded953407bb6ec506b73"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7b80464cd373683176e05a52487a4be4dcc76d7b8ead853407dfca3b24b8313c"
     }
   },
-  "doc": "15febfd53c334a2bfd96a22937ca121697d415a3d6ba85cd3aa3cddcd7449650",
-  "reason": "Read against PR 850 (issue 835): two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
+  "doc": "5f56ad7672c780d22ca30ca87f272422f6cc5f17f4caf0f76ea89bd8e7061624",
+  "reason": "Read against PR 976 (issue 974), with PR 952 in: the open tabs list and Organise do not change."
 }

@@ -49,9 +49,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7b80464cd373683176e05a52487a4be4dcc76d7b8ead853407dfca3b24b8313c"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "a5f2265542fa0ec06449d1e9297ace948c877320b6383a9767d42d217ca4a87a"
     }
   },
   "doc": "5f56ad7672c780d22ca30ca87f272422f6cc5f17f4caf0f76ea89bd8e7061624",
-  "reason": "Read against PR 850 (issue 835), with PRs 976, 971 and 979 in: two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
+  "reason": "Read against PR 991 (issue 986): Organise and Bookmark work by the same steps; a saved page keeps its whole address."
 }

@@ -46,9 +46,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7b80464cd373683176e05a52487a4be4dcc76d7b8ead853407dfca3b24b8313c"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "a5f2265542fa0ec06449d1e9297ace948c877320b6383a9767d42d217ca4a87a"
     }
   },
   "doc": "50b625402664e1412e97d558e9ba8b44b9c9cf0469e4f62806563e39c85d625a",
-  "reason": "Read against PR 850 (issue 835), with PRs 976, 971 and 979 in: two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
+  "reason": "Read against PR 991 (issue 986): no move, copy or undo changes."
 }

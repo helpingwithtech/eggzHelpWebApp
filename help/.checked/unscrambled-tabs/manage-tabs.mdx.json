@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "109d1ab102e185d3ec0fb1680a7e886b6c1995b17ed738dd6037b49e51fa18d4"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d947bc46042cac2d86dc5d9501759e636c58753eff236237c147420fb3140c0b"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
@@ -58,12 +58,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/tabDiscard.js": "743866b7eebad866d132401f41d699d445e6c8a58a0a7578b649941409d48ab2"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "47ac249780bcfda872e11fed2267b38500976f65456c3e26ea59a03c25315b63"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
       "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7b80464cd373683176e05a52487a4be4dcc76d7b8ead853407dfca3b24b8313c"
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against PR 971 (issue 842), with PR 976 in: a suspended tab still shows a small moon in the Open Tabs view; it now shows in search too."
+  "reason": "Read against PR 850 (issue 835), with PRs 976, 971 and 979 in: two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
 }

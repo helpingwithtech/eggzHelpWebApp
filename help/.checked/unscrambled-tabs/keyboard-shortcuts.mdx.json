@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "109d1ab102e185d3ec0fb1680a7e886b6c1995b17ed738dd6037b49e51fa18d4"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d947bc46042cac2d86dc5d9501759e636c58753eff236237c147420fb3140c0b"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
@@ -16,7 +16,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx": "82ebd646271ecfe569acf3b45730bb2eec200a97db42acdb5f1e7c3d026c59eb"
+      "helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx": "0d0de1721a07f639035413ec0065811ddb2fd1f1565726a19d717cafaee814f3"
     },
     "helpingwithtech/eggzChromeExtension:src/components/FolderField.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/FolderField.jsx": "c89cc2d51e54218685f5b0cb7593becc4548b5beec6895dfa7ae6f573536f418"
@@ -103,12 +103,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/useApprovalTasks.js": "b08dd2f3938e68571b3cb3cc035865de2e3886ca4e5b849679a8b824a7e72a97"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "47ac249780bcfda872e11fed2267b38500976f65456c3e26ea59a03c25315b63"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
       "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "7b80464cd373683176e05a52487a4be4dcc76d7b8ead853407dfca3b24b8313c"
     }
   },
   "doc": "cb467b2961fa6120816bb1cb1efb3989c46619d4205c017521197e831870fa9f",
-  "reason": "Read against PR 979 (issue 978), with PRs 976 and 971 in: no key changes in the ask bar."
+  "reason": "Read against PR 850 (issue 835), with PRs 976, 971 and 979 in: two new messages that no content script sends yet; nothing a user sees or does in this guide changes."
 }

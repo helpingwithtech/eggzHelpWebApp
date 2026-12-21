@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "8ec04c6ff87b207ffa331685f288de8dbe2be8a4d5036c60b8cede43e02ddc81"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "a5a3d2d83feb3c1fcb9e43a68a3ecd891d5001ce0fb3cbfde0e2f92c55c9deb1"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
@@ -67,10 +67,10 @@
       "helpingwithtech/eggzChromeExtension:src/components/ui/InlineRenameInput.jsx": "73bcac22c68c289821b39a518f616613c27a725cf980f35df4bdafeeaebde499"
     },
     "helpingwithtech/eggzChromeExtension:src/content/content.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/content.js": "0654e96f62a425f9c5dff06a9e23898de00485c12a34a94ad199444f4b7645e8"
+      "helpingwithtech/eggzChromeExtension:src/content/content.js": "04f57256f9449968c92f1a5288670ce1fc68967708e927ae2f90bc94a1b3cc24"
     },
     "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "ef3e8ff7c7363968f6dc8c095515f687ebee669dc19579f1860c3b6202994573"
+      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "654d1b7645d86b4564207eba704544fa53b69770f9124b7c3b8392389d5aac16"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
@@ -110,5 +110,5 @@
     }
   },
   "doc": "572c79f7b83307968daecde2379824999a645376d5ae427dc79f1cb2e085bafe",
-  "reason": "Read against PR 941 (issue 833): Escape still folds the card, and Enter or Space on the pill still opens it."
+  "reason": "Read against PR 969 (issue 834): Escape still folds the card, Enter or Space on the pill still opens it, and the x has no key."
 }

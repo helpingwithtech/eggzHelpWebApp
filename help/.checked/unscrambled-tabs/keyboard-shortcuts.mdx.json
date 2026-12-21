@@ -4,10 +4,10 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "b28b418f21db4ecfafd4d5e353b1e87ace9961af691a3655af1bab71650ba469"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "eea476404f5596c2a6025489b711b17231fdc7b70de54a800fb80a5d42ce3d00"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
+      "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "313f2e1d639212a4dbd94cfaf7df7e9632862efd91ae2ed370a2ef73b441234c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
@@ -28,7 +28,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2e593f3c0a6bb38389ec82e3f79eb3e45277bbedf06e146aac020ac293d58613"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
+      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "84095eea765f62367bb2d9226b00422bd35d4d8813c77515d980aaabedb5e994"
     },
     "helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx": "a3ec86c4eb7e0aec0e88c42870f2c7851cd947b08e5f07b4af512687fe3001cd"
@@ -106,9 +106,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6699dd1bfcef27262decf52c48b347d4907f5904183c0e885edc10fd9e437593"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "d1e859e733b7609f23cba4ca22dfd6f1a5356df9ae3e1c647d0c1a1ea75f31d5"
     }
   },
   "doc": "cb467b2961fa6120816bb1cb1efb3989c46619d4205c017521197e831870fa9f",
-  "reason": "Read against PR 992 (issue 977), with PRs 991 and 988 in: the undo keys and what they cover do not change."
+  "reason": "Read against PR 973 (issues 825, 854 and 855), with PRs 991, 988 and 992 in: the newest undo message still takes back an Organise change with the same keys."
 }

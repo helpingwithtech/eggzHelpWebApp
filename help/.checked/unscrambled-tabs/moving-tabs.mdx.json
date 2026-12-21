@@ -1,10 +1,10 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "b28b418f21db4ecfafd4d5e353b1e87ace9961af691a3655af1bab71650ba469"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "eea476404f5596c2a6025489b711b17231fdc7b70de54a800fb80a5d42ce3d00"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "4cd8e419791e0ee5ab24307f0081d3f43a3cd6f16ae8592e3b0b268d06efe879"
+      "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "313f2e1d639212a4dbd94cfaf7df7e9632862efd91ae2ed370a2ef73b441234c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
@@ -46,9 +46,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6699dd1bfcef27262decf52c48b347d4907f5904183c0e885edc10fd9e437593"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "d1e859e733b7609f23cba4ca22dfd6f1a5356df9ae3e1c647d0c1a1ea75f31d5"
     }
   },
   "doc": "50b625402664e1412e97d558e9ba8b44b9c9cf0469e4f62806563e39c85d625a",
-  "reason": "Read against PR 992 (issue 977), with PRs 991 and 988 in: Undo still takes back the move or copy and leaves what you did since; a new workspace with a page you saved in it now stays."
+  "reason": "Read against PR 973 (issues 825, 854 and 855), with PRs 991, 988 and 992 in: moving a tab or a group by hand is as before."
 }

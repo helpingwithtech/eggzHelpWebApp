@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "b28b418f21db4ecfafd4d5e353b1e87ace9961af691a3655af1bab71650ba469"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "eea476404f5596c2a6025489b711b17231fdc7b70de54a800fb80a5d42ce3d00"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "1daa594df7ba2b4c86f0c9433da595c6dc84769af8c5b03ab37ab0a67b7fa439"
@@ -16,7 +16,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2e593f3c0a6bb38389ec82e3f79eb3e45277bbedf06e146aac020ac293d58613"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
+      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "84095eea765f62367bb2d9226b00422bd35d4d8813c77515d980aaabedb5e994"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "948c691b02a17db9c0073d5c5ff13c5bec45efefc58cd3890dfd415d9cb9c24f"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against PR 992 (issue 977), with PRs 991 and 988 in: no search, chat or AI step changes."
+  "reason": "Read against PR 973 (issues 825, 854 and 855), with PRs 991, 988 and 992 in: no search, chat or question the guide names changes."
 }

@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "b28b418f21db4ecfafd4d5e353b1e87ace9961af691a3655af1bab71650ba469"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "eea476404f5596c2a6025489b711b17231fdc7b70de54a800fb80a5d42ce3d00"
     },
     "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
@@ -61,9 +61,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6699dd1bfcef27262decf52c48b347d4907f5904183c0e885edc10fd9e437593"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "d1e859e733b7609f23cba4ca22dfd6f1a5356df9ae3e1c647d0c1a1ea75f31d5"
     }
   },
   "doc": "ba6f25d45e433a05eadda1655bbc8b96c11f9dcf41ab54fbfac5c545f30457d3",
-  "reason": "Read against PR 992 (issue 977), with PRs 991 and 988 in: what is sent and where data is kept do not change."
+  "reason": "Read against PR 973 (issues 825, 854 and 855), with PRs 991, 988 and 992 in: no setting and no privacy statement changes."
 }

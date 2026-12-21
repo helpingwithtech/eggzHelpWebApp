@@ -40,7 +40,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx": "541d86d42a83b5d74b2d30003d2780d4b19a4b13faa80221da8a6c1ea1296dbe"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "4a240ac457cca601fd3c99dff4715b042aab01aff5ec8d214cd8d17e69a524af"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "1d07892775d712dfe6e0299d3e6f37426487dfcc6cf63459e992d7afc9813f46"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": "8e8c2aae5dc1c5e5b8ce904c1075a0d4d22bb155186e30223785181183b93f97"
@@ -110,5 +110,5 @@
     }
   },
   "doc": "cb467b2961fa6120816bb1cb1efb3989c46619d4205c017521197e831870fa9f",
-  "reason": "Read against eggzChromeExtension PR 990 with commit 56a48cd1 (a card that cannot go stays one group when a tab was left out): the undo keys work as written; a move that fails with nothing else changed still shows no Undo."
+  "reason": "Read against PR 1008: only which row is picked in Recent and search, and that the list scrolls to it, changes. Every line is still right."
 }

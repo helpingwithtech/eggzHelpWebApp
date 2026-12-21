@@ -19,13 +19,13 @@
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "275691ef81d10362d154d193073e2469872eb1c8fd86ca9a582d0e5ceea795d7"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "e314b6791b69bff6bf7bdef3d5d9f97548e78a107e14bafb92de3cce9048c174"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "948c691b02a17db9c0073d5c5ff13c5bec45efefc58cd3890dfd415d9cb9c24f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": "6e719c485e4e4685dd648e7596dc217533685c2e0d2d8b9c2159b6e181818d92"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": "f17ef5867573bcfc90312efda7dab46cacaa060585527137864cdb459b3f558e"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": "01fe9d0ae111012aa10828fddebed1601bef3a1fa9e6852b86ab99e4d00f7217"
     },
     "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": "32f46c0294a4cb06427f3c02b94a2354e96a59dacf774cc7cd7a59b34a343e87"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against PR 971 (issue 842), with PR 976 in: search, Recent and the command bar find and open the same things; the moon on a sleeping tab makes no sentence untrue."
+  "reason": "Read against PR 979 (issue 978), with PRs 976 and 971 in: matches still appear under the kind tabs as you type; the guide never spoke of a blank card or of Loading more."
 }

@@ -1,268 +1,344 @@
 ---
 title: "Customers and Contacts"
-version: 3
+version: 4
 created: 2026-03-13
 updated: 2026-12-23
 covers:
+  - helpingwithtech/eggzWebApp:app/(organization)/accounts/page.tsx
+  - helpingwithtech/eggzWebApp:app/(organization)/account/[id]/page.tsx
+  - helpingwithtech/eggzWebApp:app/(organization)/contacts/page.tsx
+  - helpingwithtech/eggzWebApp:app/(organization)/contact/[id]/page.tsx
   - helpingwithtech/eggzWebApp:components/data-grid/tables/AccountTable.tsx
   - helpingwithtech/eggzWebApp:components/data-grid/tables/ContactTable.tsx
   - helpingwithtech/eggzWebApp:components/data-grid/columns/account-columns.tsx
   - helpingwithtech/eggzWebApp:components/data-grid/columns/contact-columns.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/ResourceHeadlessTable.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/TableToolbar.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/FilterPopover.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/GroupByPopover.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/ColumnPickerPopover.tsx
   - helpingwithtech/eggzWebApp:components/forms/CreateAccountForm.tsx
+  - helpingwithtech/eggzWebApp:components/providers/CreateDialogProvider.tsx
+  - helpingwithtech/eggzWebApp:components/navigation/nav-data.ts
+  - helpingwithtech/eggzWebApp:components/navigation/AppBottomDock.tsx
   - helpingwithtech/eggzWebApp:components/detail/RelatedDocuments.tsx
+  - helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx
+  - helpingwithtech/eggzWebApp:components/detail/AccountRelatedCard.tsx
   - helpingwithtech/eggzWebApp:components/detail/EditableText.tsx
   - helpingwithtech/eggzWebApp:components/detail/accountHeaderAmount.ts
   - helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx
+  - helpingwithtech/eggzWebApp:components/detail/ActivityFeed.tsx
+  - helpingwithtech/eggzWebApp:components/eggheadz/EggheadzLedge.tsx
+  - helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx
+  - helpingwithtech/eggzWebApp:convex/accounts.ts
   - helpingwithtech/eggzWebApp:convex/lib/customerEdits.ts
+  - helpingwithtech/eggzWebApp:convex/lib/partiesSync.ts
+  - helpingwithtech/eggzWebApp:convex/lib/roles.ts
+  - helpingwithtech/eggzWebApp:convex/xero/contacts.ts
   - helpingwithtech/eggzWebApp:convex/xero/customerEditActions.ts
-  - helpingwithtech/eggzWebApp:app/(organization)/accounts/page.tsx
-  - helpingwithtech/eggzWebApp:app/(organization)/account/[id]/page.tsx
-  - helpingwithtech/eggzWebApp:app/(organization)/accounts/new/page.tsx
-  - helpingwithtech/eggzWebApp:app/(organization)/contacts/page.tsx
-  - helpingwithtech/eggzWebApp:app/(organization)/contact/[id]/page.tsx
+  - helpingwithtech/eggzWebApp:lib/copy.ts
 description: "Find, add, change, export, and delete customers and contacts in eggz, read their details and related documents, and check money owed."
 icon: "users"
 ---
 Updated 23 Dec 2026.
 
-This guide is for anyone who looks after customers and suppliers in eggz, to find, add, change, export, and delete them, check money owed, and ask eggheadz about them.
+This guide is for a person who looks after customers and suppliers in eggz, to find, add, change, export, and delete them, check money owed, and ask eggheadz about them.
 
-If your workspace is connected to Xero, your customers and contacts sync from Xero by themselves. Without Xero, you add each customer yourself.
+In eggz, the word customer also covers suppliers. One record can be a customer, a supplier, or both.
 
-Admins and accountants see all customers in the workspace. Members and expenses users see only the customers they added. Opening another customer's page shows a screen labelled **Access restricted**.
+With Xero connected, customers and contacts come from Xero by themselves. You can also add a customer by hand, with Xero or without it. A customer is linked to Xero when it came from Xero, or when one of its invoices was published from eggz to Xero.
 
-In eggz, the word customer also covers suppliers, and one record can be both. Clicking the **Supplier** card on a bill or a receipt opens the same kind of page.
+Admins and accountants see every customer in the workspace. Members and people with the Expenses role see the customers they added, and the suppliers that eggz added from bills they captured. The totals and documents on a customer's page follow the same rule.
 
-## Find and organise customers
+## Find a customer
 
-Before you start: sign in to your eggz workspace.
+Before you start: sign in to your eggz workspace. To open the **Customers** list on a computer, click **Customers** in the menu. On a phone, open the menu, tap **Customers**, then tap **View Customers**.
 
-1. Click **Customers** in the menu. The **Customers** list opens.
-
-The list shows ten columns: **Customer Name**, **Email**, **Phone**, **Region**, **Segment**, **Owner**, **Status**, **Annual Value**, **Industry**, and **Renewal Date**. Above the list are **Search**, **Filter**, **Group by**, and **Columns**.
-
-If there are no customers yet, the list shows **No customers found. Try syncing your Xero account to get started!** If your search or filters find nothing, it shows **No customers match your search or filters.**
+Customers that are deleted or changed to **Closed** do not show in the list. See [Bring a deleted or closed customer back](#bring-a-deleted-or-closed-customer-back) to find them.
 
 ### Search the list
 
 1. Click the **Search** box above the list.
-2. Type a name or email address. The list shows matching rows, with the matching words highlighted in **Customer Name** and **Email**.
+2. Type the words you want to find. Search checks every column and shows rows that hold all typed words in one cell, in any order.
 
-To undo: clear the **Search** box. All rows return.
+To undo: click the X button named **Clear search** in the box. All rows return.
 
 ### Filter the list
 
-1. Click **Filter** above the list. The filter controls open.
-2. Click **Add filter**. A filter row appears.
-3. Choose a column and enter a value. The list shows only rows that match.
+1. Click **Filter** above the list.
+2. Click **Add filter**.
+3. Choose a column.
+4. Type the text to match in **Value...**. For **Renewal Date**, click **From** or **To** to pick a date, and leave either one empty if you only need one date.
 
-To undo: remove or clear the filter. The full list returns.
+Several filters can be on at once.
+
+To undo: click **Filter**, then click the X beside a filter to take it off, or click **Clear all** to take every filter off.
 
 ### Group the list
 
 1. Click **Group by** above the list.
-2. Choose **Region**, **Segment**, **Owner**, **Status**, or **Industry**. Rows group under those values.
+2. Choose **Region**, **Segment**, **Owner**, **Status**, or **Industry**. The list shows one closed heading for each value, with the number of customers in brackets.
+3. Click the arrow at the start of a heading to open or close that group.
 
-To undo: clear the grouping in **Group by**. The list returns to ungrouped rows.
+To undo: click **Group by**, then click the bin button named **Stop grouping**.
 
-### Show, hide, or reorder columns
-
-1. Click **Columns** above the list. The column picker opens.
-2. Turn columns on or off, or drag them into a new order. **Customer Name** always stays visible. The table updates straight away.
-
-To undo: click **Columns** again and turn the columns back on or move them back.
-
-## Export customers
+## Set up the Customers list
 
 Before you start: open the **Customers** list.
 
-To export all customers:
+The list has ten columns: **Customer Name**, **Email**, **Phone**, **Region**, **Segment**, **Owner**, **Status**, **Annual Value**, **Industry**, and **Renewal Date**.
 
-1. Click **Export all** above the list. Your browser saves the list as a CSV file.
+### Show, hide, or reorder columns
 
-To export only chosen customers:
+1. Click **Columns** above the list.
+2. Tick a column to show it, or take the tick off to hide it. **Customer Name** always stays shown and in its place.
+3. Click the up or down arrow beside a column to move it in the order. Columns cannot be dragged.
+
+To undo: click **Columns**, then click **Reset**.
+
+### Sort rows
+
+1. Click a column heading to sort by it.
+2. Click the same heading again for the opposite order.
+
+To undo: click that heading a third time.
+
+### Resize a column
+
+1. Drag the right edge of a column heading to change its width.
+
+To undo: double-click that right edge.
+
+### Change rows per page
+
+1. Click the page size control below the list.
+2. Choose **20**, **50**, **100**, or **200**. The list starts at **20**.
+
+To undo: choose **20** again.
+
+## Export customers
+
+Before you start: open the **Customers** list. Tick boxes do not show on a phone.
+
+### Export all customers
+
+1. Click **Export all** above the list. Your browser saves a CSV file.
+
+A search or a filter does not change what **Export all** saves, except that while the **Status** filter has text in it, the file also holds deleted and closed customers.
+
+### Export chosen customers
 
 1. Tick the box beside each customer you want to export.
-2. Click the export button above the list. Your browser saves a CSV file containing only the ticked rows.
+2. Click the **Export** button showing the number of ticked rows. Your browser saves a CSV file of those rows.
 3. Click **Clear selection** to take the ticks off.
 
-To undo: exporting does not change eggz. Delete the saved file from your computer if you do not need it, and click **Clear selection** to untick the rows.
+### Export search or filter results
 
-## Add a customer
+1. Search or filter the list first.
+2. Tick the box in the heading row. This ticks every matching row across every page of the list.
+3. Click the **Export** button showing the number of ticked rows.
+4. Click **Clear selection** to take the ticks off.
 
-Before you start: sign in to eggz. Check **Currency**, **Website**, and **Notes** carefully before you save. You can type those three fields only in this window, and neither the list nor the customer's page can change them afterwards.
+To undo: delete the saved CSV file from your computer if you do not need it.
 
-This window has no box for an email address or a phone number. Add them in the **Customers** list after you create the customer.
+## Add a customer or supplier
 
-1. Open the **Customers** menu.
-2. Click **New Customer**. The **New Customer** window opens.
-3. Type the name in **Name**. **Name** and **Status** have a star and are required.
+Before you start: sign in to eggz. Check **Currency**, **Website**, and **Notes** carefully before you save, because you can type them only in this window and cannot change them afterwards. This window has no **Email** or **Phone** box. Add them in the **Customers** list after saving.
+
+Adding a customer in eggz does not add it in Xero.
+
+1. On a computer, click the small arrow beside **Customers** in the menu. On a phone, open the menu and tap **Customers**.
+2. Click **New Customer** (on a phone, tap **New Customer**). The **New Customer** window opens.
+3. Type the name in **Name**. **Name** and **Status** are required.
 4. Keep **Status** as **Active**, or choose **At Risk**, **Pending**, or **Closed**.
-5. Optionally enter **Industry**, **Owner**, and **Website**. **Website** takes a full address that starts with `https://`.
-6. Optionally click **More Details** to show **Region** and **Segment**.
-7. Optionally enter **Region**, **Segment**, **Annual Value**, **Currency**, **Renewal Date**, and **Notes**.
+5. Optionally enter **Industry**, **Owner**, and **Website**. **Website** takes a full address starting with `https://` or `http://`.
+6. Optionally click **More Details** to enter **Region** and **Segment**. Keep **More Details** open until you save, because closing it drops what you typed there.
+7. Optionally enter **Annual Value**, **Currency**, **Renewal Date**, and **Notes**.
 8. Click **Create Customer**. You see **Customer created successfully.** with the link **View Customer**.
 
-When you add a supplier from a bill, the same window opens with the title **New Supplier** and the button **Create Supplier**.
+You can also add a customer or supplier while making a document. In **New Bill**, open **Vendor / Supplier** and click **+ Add New Supplier** at the end of the list. That window opens as **New Supplier** with the button **Create Supplier**. In **New Invoice** and **New Quote**, open the customer list and click **+ Add New Customer**. After saving, the new record is picked on the document.
 
-To undo: before saving, click **Cancel** to close the window without saving. After saving, delete the customer from the **Customers** list or from its page.
+eggz adds a supplier by itself when it saves a captured bill from a supplier it does not know.
+
+To undo: before saving, click **Cancel** to close the window. After saving, delete the customer from the **Customers** list or from its page.
 
 ## Change a customer
 
-Before you start: open the **Customers** list. A customer's page has no editable fields, so all changes happen in the list.
+Before you start: open the **Customers** list. All changes happen in the list, because a customer's page has no editable fields.
 
-For a customer linked to Xero, only a person who may publish invoices to Xero and sees all customers can change **Customer Name**, **Email**, **Phone**, or **Status**. Others see plain text for those fields.
+Anyone who sees a customer can change **Region**, **Segment**, **Owner**, **Annual Value**, **Industry**, and **Renewal Date**. For a customer not linked to Xero, the same person can change all ten columns. For a customer linked to Xero, changing **Customer Name**, **Email**, or **Phone** needs an admin or an accountant who also has the publish permission, which a workspace admin manages. Changing **Status** needs the same person, unless the customer is also a supplier.
 
-1. Click the value you want to change in the customer's row. An edit field opens in that cell.
-2. Type the new value, or pick a value for **Status** or **Renewal Date**.
-3. Press **Enter** or click somewhere else. The field closes and eggz saves the change.
+### Change a text, number, or date field
 
-All ten columns in the list can be changed this way. An empty **Customer Name** or a non-numeric **Annual Value** is not saved, and the old value stays. An invalid **Email** is not saved, the field stays open, and your browser shows why.
+1. Click the value in the customer's row.
+2. Type the new value, or choose a date for **Renewal Date**.
+3. Press **Enter** or click somewhere else.
 
-For a customer linked to Xero, a change to **Customer Name**, **Email**, or **Phone** goes to Xero first, and eggz saves it only when Xero accepts it. **Region**, **Segment**, **Owner**, **Annual Value**, **Industry**, and **Renewal Date** stay in eggz only. A later sync from Xero does not overwrite them, and it keeps a status of **At Risk** or **Pending**.
+If **Customer Name** is empty, or **Annual Value** is empty or not a number, the old value stays. If an **Email** address is not valid, the field stays open and your browser shows why.
 
-To undo: press **Escape** while you are still typing to put the old value back. After saving, click the value again, enter the old value, and press **Enter** or click somewhere else.
+### Change Status
+
+1. Click the value in the **Status** column.
+2. Choose a status from the list. It saves at once.
+
+Choosing **Closed** takes the customer off the list, the same as a delete.
+
+For a customer linked to Xero, a change to **Customer Name**, **Email**, or **Phone** goes to Xero first, and eggz saves it when Xero accepts it. Each sync from Xero puts Xero's name, email, and phone over the ones in eggz. **Region**, **Segment**, **Owner**, **Annual Value**, **Industry**, and **Renewal Date** stay in eggz only, and a sync from Xero leaves them as they are. **At Risk** and **Pending** are not sent to Xero, and a sync keeps them while the contact is active in Xero. When someone archives the contact in Xero, the next sync changes the customer to **Closed** and it leaves the list. When someone restores the contact in Xero, the next sync brings it back as **Active**.
+
+To undo: press **Escape** while the field is open to put the old value back. After saving, click the value again and enter the old value, or choose the old status in **Status**.
 
 ## Delete a customer
 
-Before you start: open the **Customers** list or the customer's page. For a customer linked to Xero, only a person who may publish invoices to Xero and sees all customers can delete it. Others see no **Delete** button for that customer.
+Before you start: open the **Customers** list or the customer's page. Anyone who sees a customer can delete it when it is not linked to Xero, or when it is also a supplier. Deleting any other customer linked to Xero needs an admin or an accountant who also has the publish permission.
 
-A deleted customer is not gone. Its documents stay linked, its status becomes **Closed**, and it leaves the list. If it is linked to Xero, its contact is archived in Xero too, unless the contact is also a supplier.
+Deleting sets the status to **Closed**, keeps the customer's documents linked, and removes the customer from the list. For a customer linked to Xero, its contact is archived in Xero too, unless it is also a supplier.
 
 ### Delete one customer from the list
 
-1. Click **Delete** at the end of the customer's row. A confirmation window opens.
-2. Click **Delete customer**. The customer leaves the list.
+1. Click the bin button named **Delete** at the end of the customer's row. The **Delete customer** window opens.
+2. Click **Delete customer** to confirm, or **Cancel** to keep it.
 
 ### Delete one customer from its page
 
-1. Open the customer's page.
-2. Click the three dots named **More actions**. A menu opens.
-3. Click **Delete customer**. A confirmation window opens.
-4. Click **Delete customer**. The customer leaves the list.
+1. Click the three dots named **More actions**.
+2. Click **Delete customer**. Your browser opens a confirmation box.
+3. Click **OK** to confirm, or **Cancel** to keep it. The **Customers** list opens.
 
 ### Delete several customers
 
 1. Tick the box beside each customer you want to delete.
-2. Click **Delete selected**. A confirmation window opens with a button that names the number of customers.
-3. Click that confirmation button. The ticked customers leave the list.
+2. Check the number beside **Delete selected** above the list. A ticked row stays ticked when a search or a filter hides it.
+3. Click **Delete selected**. The **Delete customers** window opens, or **Delete customer** when one row is ticked.
+4. Click the confirmation button, such as **Delete 3 customers**.
 
-If Xero refuses one customer during a bulk delete, that customer and any customers after it stay in the list. The ones before it are deleted. Run the delete again for the customers that are left.
+eggz deletes them one after the other. If Xero refuses one or cannot be reached, the ones before it are deleted, and that customer and the ones after it stay in the list. Delete the ones that are left again.
 
-To undo: before confirming, close the confirmation window without clicking **Delete customer**. After deleting, follow [Bring a deleted or closed customer back](#bring-a-deleted-or-closed-customer-back).
+To undo: before confirming, click **Cancel**. After deleting, follow [Bring a deleted or closed customer back](#bring-a-deleted-or-closed-customer-back).
 
 ## Bring a deleted or closed customer back
 
-Before you start: open the **Customers** list. For a customer linked to Xero, you need permission to publish invoices to Xero and see all customers.
+Before you start: open the **Customers** list. This works for a customer deleted in eggz or set to **Closed**. If its contact is archived in Xero, this needs an admin or an accountant who also has the publish permission.
 
-1. Click **Filter** above the list. The filter controls open.
-2. Click **Add filter**. A filter row appears.
+1. Click **Filter** above the list.
+2. Click **Add filter**.
 3. Choose **Status**.
-4. Type **Closed** in the **Value...** box. Deleted and closed customers appear in the list.
-5. Click **Closed** in the **Status** column for the customer you want to restore. A status menu opens.
-6. Choose **Active**. The status changes to **Active**. If the customer is linked to Xero, its contact is restored in Xero too.
-7. Clear the filter. You see the full **Customers** list with the customer back in it.
+4. Type **Closed** in **Value...**. Deleted and closed customers show in the list.
+5. Click **Closed** in the customer's **Status** column.
+6. Choose **Active**. If the contact is archived in Xero, it is restored in Xero first. The row leaves the filtered list.
+7. Click **Filter**.
+8. Click **Clear all**. The full list returns with the customer back in it.
 
-To undo: set the customer's **Status** back to **Closed**, or delete the customer again.
+To undo: click **Active** in the customer's **Status** column and choose **Closed**.
 
 ## Read a customer's page
 
-Before you start: open the **Customers** list. You must have access to the customer.
+Before you start: open the **Customers** list, or open a bill, an invoice, or a receipt linked to the customer.
 
-1. Click **View details** at the end of the customer's row. The customer's page opens.
+1. In the **Customers** list, click an empty part of the customer's row, or click the eye button named **View details** at the end of the row. You can also open the page by clicking the **Supplier** card on a bill, the **Customer** card on an invoice, or the supplier's name on a receipt.
 
-The page shows these sections:
+The page shows:
 
-- The top of the page shows the customer's name, status, and money owed (see [Money owed each way](#money-owed-each-way)).
-- Below the top are **Status**, **Annual Value**, **Industry**, **Owner**, and **Renewal Date**.
-- **Account Details** shows **Region**, **Segment**, **Currency**, **Website**, **Tax Number**, and **Notes**.
-- **Contact Information** shows **Email**, **Phone**, and **Name**.
-- **External Integration** appears for customers synced from Xero and shows **Source**, **Last Synced**, and **Type**.
-- **Activity** shows what happened to the customer and appears only when there is something to show. Click **Show all** to open the full list, and click **Show less** to close it.
-- **Related Documents** shows five totals: **Revenue**, **Expenses**, **Pipeline**, **Owed to you**, and **You owe**. Below them are four groups: **Invoices**, **Quotes**, **Bills**, and **Receipts**. Unpaid documents come first in each group, with the most overdue at the top. Click any document to open it. An empty group says no documents are linked to the account.
+- The top shows the name, industry, status, and money owed (see [Money owed each way](#money-owed-each-way)). Below it are **Status**, **Annual Value**, **Industry**, **Owner**, and **Renewal Date**.
+- **Account Details** holds **Region**, **Segment**, **Currency**, **Website**, **Tax Number**, and **Notes**.
+- **Contact Information** holds **Email**, **Phone**, and **Name**.
+- **External Integration** shows for a customer that came from Xero, with **Source**, **Last Synced**, and **Type**. Any field with no value shows two hyphens.
+- **Activity** shows only when eggheadz asked to read the customer's details and a person said yes or no.
+- **Related Documents** shows five totals: **Revenue** (approved invoices), **Expenses** (approved bills and receipts), **Pipeline** (open quotes), **Owed to you**, and **You owe**. Below them are **Invoices**, **Quotes**, **Bills**, and **Receipts**. In **Invoices** and **Bills**, unpaid approved documents come first with the most overdue at the top. In **Quotes** and **Receipts**, the newest comes first. Click any document to open it.
 
-To undo: viewing a page makes no changes. Click **Customers** in the menu to return to the list.
+To undo: click **Back to Customers** at the top of the page to return to the list.
 
 ## Money owed each way
 
 Before you start: open a customer's page.
 
-1. Look at the top of the page for **Owed to you** and **You owe**.
+1. Check the top of the page for **Owed to you** and **You owe**.
 2. Scroll to **Related Documents** to see both totals even when one or both are zero.
 
-The two figures show what is still due, not everything ever invoiced or billed:
+**Owed to you** is what is still to be paid to your workspace on approved invoices. **You owe** is what your workspace still has to pay on approved bills. Receipts do not count. The two figures are never added together.
 
-- **Owed to you**: what the customer still owes you on its approved invoices.
-- **You owe**: what your workspace still owes the customer on its approved bills.
+At the top of the page, a figure of zero does not show. When part of a figure is overdue, the figure turns red and the overdue amount sits beside its name followed by the word **overdue**, for example **You owe · $340.00 overdue**. In **Related Documents**, both figures always show.
 
-An account that is both a customer and a supplier can show both figures, and the two are never added together.
-
-If part of a figure is overdue, that figure turns red and its label names the overdue amount, for example **You owe · $340.00 overdue**.
-
-At the top of the page, a figure of zero does not show. When nothing is owed either way, the top of the page shows no money figure. In **Related Documents**, both totals always show, at zero when nothing is owed that way.
+To undo: this section has nothing to undo.
 
 ## Find and change a contact
 
-Before you start: connect Xero and sync so your contacts are imported into eggz. To change a contact's details, you must have permission to publish invoices to Xero.
+Before you start: connect Xero and sync your workspace. Viewing contacts needs an admin or an accountant. Changing a contact also needs the publish permission.
 
-Contacts are the people and businesses that came from Xero. The menu has no entry for them.
+Contacts are the people and businesses that came from Xero. A customer added by hand is not in the contacts list. A contact and its customer are the same record, so a change to one shows on the other.
 
 ### Open a contact
 
-1. Open `app.eggz.ai/contacts` in your browser. The contacts list opens with **Name**, **Email**, **Status**, **Type** (**Customer**, **Supplier**, or both), and **Source**. If no contacts exist, the list shows **No contacts found. Connect Xero and sync to import your contacts.**
-2. Optionally search the list, or group contacts by **Status**, **Type**, or **Source**.
-3. Click a contact's name. The contact's page opens.
+The menu has no entry for contacts.
 
-The contact's page shows **Name**, **Email**, **First Name**, and **Last Name**. It also shows **Classification** with **Is Customer**, **Is Supplier**, and **Source**, and **Sync Information** with **Last Synced**.
+1. Open `app.eggz.ai/contacts` in your browser. The list shows **Name**, **Email**, **Status**, **Type** (**Customer**, **Supplier**, both, or **Contact** when Xero has neither), and **Source**.
+2. Use **Search**, **Filter**, **Group by** (**Status**, **Type**, or **Source**), **Columns**, or **Export** the same way as in the **Customers** list.
+3. Click a contact's name to open its page.
 
-A contact cannot be deleted on its own page. To remove it, delete the matching customer in the **Customers** list.
+### Change a contact
 
-### Change a contact's name or email
-
-1. On the contact's page, click the value for **Name**, **Email**, **First Name**, or **Last Name**. An edit field opens.
-2. Type the new value.
+1. On the contact's page, click the value for **Name**, **Email**, **First Name**, or **Last Name**.
+2. Type the new value. If **Name** is empty, the old value stays.
 3. Press **Enter** or click somewhere else. The change goes to Xero first, and eggz saves it when Xero accepts it.
 
-To undo: press **Escape** while you are still typing to put the old value back. After saving, click the value again, type the old value, and press **Enter** or click somewhere else.
+eggz has no button to delete a contact. When you delete the matching customer in the **Customers** list, the contact stays in the contacts list with the status **ARCHIVED**, or **ACTIVE** when it is also a supplier.
+
+To undo: press **Escape** while the field is open to put the old value back. After saving, click the value again and enter the old value.
 
 ## Ask about a customer or contact
 
 Before you start: open a customer's page or a contact's page.
 
-Customer and contact pages do not have a separate chat. There is one chat, and it opens from anywhere.
+There is one chat with eggheadz across eggz, with no Ask button in the header. eggheadz cannot change a customer. Make changes in the **Customers** list.
 
-1. Click **Ask** in the header, or click **Ask eggheadz about this customer** (or **Ask eggheadz about this contact**) under the page title. The chat opens with that record above the message box as a chip, such as **Customer**: Bright Lane Trading.
-2. Type your question, for example "what do they still owe us?", and send it. Eggheadz answers about that record without you naming it.
+1. On a customer's page, click **Ask eggheadz about this customer** under the title, or click the round button with the eggheadz face in the bottom-right corner. On a contact's page, click that round button in the bottom-right corner. On a phone, tap **Ask** in the menu at the bottom. The chat opens with a chip above the message box showing the kind of record and its name, with no colon between them.
+2. Type your question and send it. eggheadz answers about that record.
 
-To undo or ask about something else:
-
-1. Click **×** on the chip above the message box. The record is taken off your question, and the chat stays open.
+To undo: click **×** on the chip above the message box to take the record off your question while the chat stays open. On a customer's page, click **Ask eggheadz about this customer** again to put the customer back on the question.
 
 ## Get past an error
 
 **Please provide a customer name.**
-**Name** is empty. Type a name in **Name** and click **Create Customer** again.
+**Name** holds only spaces. Type a name in **Name** and click **Create Customer** again. When adding a supplier from a bill, the message reads **Please provide a supplier name.**
 
-**That one didn't go through.**
-eggz did not save the customer. Click **Create Customer** again. If it fails again, contact support.
+**That one didn't go through. The eggheadz know about it and are on the fix. Try again, or contact support if it's urgent.**
+eggz could not create the customer in the **New Customer** window. Click **Create Customer** again, or contact support if it is urgent.
 
 **Xero didn't accept that**
-This message shows the reason Xero gave, and nothing was saved. Fix what the reason names and make the change again.
+This message is followed by a colon and the reason Xero gave when it refused a change or a delete. The old value or the customer stays in eggz. Fix what the reason names and try again.
 
 **Xero couldn't be reached, so that didn't go through. Try again shortly.**
-eggz could not reach Xero, so nothing was saved. Wait a few minutes and make the change again.
+eggz got no answer from Xero. The old value or the customer stays in eggz. Wait a few minutes and try again.
+
+**Oops... something went wrong. Our eggheadz have been notified and are working on a fix now. Contact support if this is urgent.**
+A change in the **Customers** list or on a contact's page failed for another reason. The old value stays. Try again later, or contact support if it is urgent.
 
 **Failed to delete the customer. Please try again.**
-The customer was not deleted and is still in the list. Click **Delete customer** again.
+Deleting failed on the customer's page, and the customer is still there. Click **OK**, then click **More actions**, **Delete customer**, and **OK** again.
 
 **Customer Not Found**
-The customer does not exist or the link is old. Click **Back to Customers**.
+The link is wrong or old. Click **Back to Customers**.
 
 **Contact Not Found**
-The contact does not exist or the link is old. Click **Back to Contacts**.
+The link is wrong or old. Click **Back to Contacts**.
 
 **Access restricted**
-Another person added this customer, and your role lets you view only customers you added. Ask an admin for access.
+Your role does not let you see that customer or contact. Ask an admin of your workspace for access.
+
+**Delete selected does not show**
+One of the ticked customers is linked to Xero and your role may not delete it. Take the tick off that customer, or ask an admin or an accountant with the publish permission.
+
+**A value does not open for a change**
+The customer is linked to Xero, and changing that field needs an admin or an accountant with the publish permission. Ask an admin or an accountant with that permission to make the change.
 
 **A customer is missing from the list**
-The customer is either deleted or closed, or another person added it. First click **Filter**, click **Add filter**, choose **Status**, and type **Closed** in **Value...** to check for deleted or closed customers. If it is still missing, ask an admin.
+The customer is deleted or closed in eggz, archived or merged in Xero, or held under another person's name. First click **Filter**, click **Add filter**, choose **Status**, and type **Closed** in **Value...** to check for deleted, closed, and archived customers. A customer merged into another in Xero does not show there, and its documents sit on the customer Xero kept. If it is still missing, ask an admin.
+
+**No customers found. Try syncing your Xero account to get started!**
+There are no customers in the list yet. Sync your Xero account, or add a customer in **New Customer**.
+
+**No customers match your search or filters.**
+No row matches the current search or filters. Clear **Search** and click **Clear all** in **Filter**.
+
+**No contacts found. Connect Xero and sync to import your contacts.**
+There are no Xero contacts available to you. Connect Xero and sync, or ask an admin for access if Xero is already synced.

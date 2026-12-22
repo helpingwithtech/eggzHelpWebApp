@@ -8,9 +8,16 @@ updated: 2026-12-22
 covers:
   - helpingwithtech/eggzWebApp:app/onboarding/name/page.tsx
   - helpingwithtech/eggzWebApp:app/onboarding/organization/page.tsx
+  - helpingwithtech/eggzWebApp:app/onboarding/welcome/page.tsx
+  - helpingwithtech/eggzWebApp:app/onboarding/founding/page.tsx
   - helpingwithtech/eggzWebApp:app/onboarding/wizard/page.tsx
+  - helpingwithtech/eggzWebApp:actions/createOrganization.ts
+  - helpingwithtech/eggzWebApp:components/onboarding/FoundingWelcome.tsx
   - helpingwithtech/eggzWebApp:components/onboarding/NamePromptForm.tsx
   - helpingwithtech/eggzWebApp:components/onboarding/OrganizationOnboardingForm.tsx
+  - helpingwithtech/eggzWebApp:components/onboarding/steps/AccountingMethodStep.tsx
+  - helpingwithtech/eggzWebApp:lib/auth/namePrompt.ts
+  - helpingwithtech/eggzWebApp:lib/orgOnboarding.ts
 ---
 Updated 22 Dec 2026.
 
@@ -36,20 +43,18 @@ Sign-up is open. Go to [app.eggz.ai](https://app.eggz.ai) and choose to sign up 
   </Step>
 
   <Step title="Create your workspace">
-    If your sign-in did not give eggz a first name, eggz first asks what to call you. Enter your **First name**. You can leave **Last name** empty. Click **Save and continue**.
+    If your sign-in gave eggz no first name, the **What should we call you?** screen appears first. Type your **First name**. You can leave **Last name (optional)** empty. Click **Save and continue**.
 
-    Next, you will see **Set up your workspace**. Both fields are filled in already, and you can change them.
+    Next, eggz shows **Set up your workspace** with both boxes filled in already. You can change either one:
 
-    - **Workspace name**: Your company or team name. It needs at least 3 characters and does not have to be your legal name.
-    - **Company domain**: Taken from your email address (e.g. `acme.com`). Teammates with a verified email at that domain can join automatically. For a public email service, eggz fills in a placeholder domain that you can change later in settings.
+    - **Workspace name**: Needs at least 3 characters. It does not have to be your legal business name. You can change it later in **Settings > General**.
+    - **Company domain**: Taken from your email address. If you use a well-known public email service, eggz fills in a made-up domain that you can keep or replace with your business domain. You can only change it on this screen, before you click **Create workspace**. No page in **Settings** can change it later. To add teammates later, an admin invites them in **Settings > Users**.
 
-    Click **Create workspace**. eggz opens the next step automatically. If you came from a link to sign up, eggz takes you to that page.
-
-    <Tip>Each workspace is a separate organisation. If you work with multiple businesses, you can create a workspace for each one.</Tip>
+    Click **Create workspace**. eggz opens the next step automatically. If you signed up from the eggz Chrome extension, you go back to the extension page.
   </Step>
 </Steps>
 
-If you were invited, your account and workspace are already set up. Sign in with the **same email address your invite was sent to**, using any of the sign-in options on the screen.
+If you were invited to someone else's workspace, open the link in the invitation email and use the same email address that the invitation went to.
 
 ## Your first ten minutes: the welcome
 
@@ -135,6 +140,26 @@ Once you reach the dashboard, eggz begins working immediately:
 ## Troubleshooting
 
 <AccordionGroup>
+  <Accordion title="My name didn't save">
+    "Oops... something went wrong. Our eggheadz have been notified and are working on a fix now. Contact support if this is urgent." on the **What should we call you?** screen means eggz could not save your name. Click **Save and continue** again. If it fails again, contact support.
+  </Accordion>
+
+  <Accordion title="My workspace name isn't accepted">
+    - "Use letters, numbers, spaces and these marks: & , . - / ' ( ) # : ! +" means your **Workspace name** has a character that is not allowed. Remove every other mark and click **Create workspace** again.
+    - "Workspace name must be at least 3 characters" or "Organisation name must be between 3 and 80 characters." means your **Workspace name** is shorter than 3 characters or longer than 80. Change its length and click **Create workspace** again.
+  </Accordion>
+
+  <Accordion title="My company domain isn't accepted">
+    - "Company domain is required" means the **Company domain** box is empty. Type a domain and click **Create workspace** again.
+    - "Please enter a business email domain (personal domains are not allowed)." shows for a public email service, a full web address, an email address, or text with no dot. Type only your business domain, with nothing before or after it, and click **Create workspace** again.
+    - "We were not able to verify that domain. Double-check it and try again." means eggz could not verify the domain you typed. Check the spelling and click **Create workspace** again.
+    - "An organisation with that domain already exists. Please join the existing team or use a different domain." means another workspace already uses that domain. Ask a teammate for an invitation, or type a different domain and click **Create workspace** again.
+  </Accordion>
+
+  <Accordion title="My workspace didn't save">
+    "Your workspace didn't save. The eggheadz have been notified and are onto it. Try again, or contact support if you're stuck." or "Unable to create your organisation right now. Try again shortly." means eggz could not save your workspace. Wait a short time and click **Create workspace** again. If it fails again, contact support.
+  </Accordion>
+
   <Accordion title="I can't connect to Xero">
     Make sure you are signed in to the correct Xero account. If you have multiple Xero organisations, you will be asked to choose which one to connect. If the connection fails, try disconnecting and reconnecting from **Settings > Integrations**.
   </Accordion>

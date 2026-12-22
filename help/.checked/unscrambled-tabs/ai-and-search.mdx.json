@@ -7,7 +7,7 @@
       "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "1daa594df7ba2b4c86f0c9433da595c6dc84769af8c5b03ab37ab0a67b7fa439"
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "61b8e329de72e7084d62e26588715f4e0d7eb0cc596a28233892d7d17b97087d"
     },
     "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against PR 1008: only which row is picked in Recent and search, and that the list scrolls to it, changes. Every line is still right."
+  "reason": "Read against PR 1011: the chat gets a row, or the server's sentence, for a plan for chosen tabs. The extension does not send chosen tabs yet, so no customer sees either. What the chat knows about open tabs, the request to put tabs into one group, the permission card and AI Organize do not change. Every line is still right."
 }

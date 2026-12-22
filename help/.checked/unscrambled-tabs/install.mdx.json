@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d674a4b327ff6598dabc34a73b2b700b8092848fc233e02bb824d9d3c8aa59bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
@@ -38,5 +38,5 @@
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "Read against PR 994 (issues 836 and 838): the toolbar press still opens the card over the page, and the icon's menu and file drop ask for no new permission, so the permission lines are still right."
+  "reason": "Read against eggzChromeExtension PR 1012 at adc926c7: the line that says the Sessions permission lets Undo reopen tabs that a move closed is still right, and the PR asks for no new permission."
 }

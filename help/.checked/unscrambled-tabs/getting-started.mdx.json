@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d674a4b327ff6598dabc34a73b2b700b8092848fc233e02bb824d9d3c8aa59bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
@@ -40,9 +40,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "ccd8033e7b4eaa36ce92e112894fddc0ff38a86b8e88bae125f15086840ef2aa"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f81401c7e667162f0186d3951e67c280342356133b00e367d844b3ec72e0478d"
     }
   },
   "doc": "04b0af3504255b452cd489034e1afa8a8e9bab3eeedf38e6f73db2e3436416b6",
-  "reason": "Read against eggzChromeExtension PR 990 with commit 56a48cd1 (a card that cannot go stays one group when a tab was left out): no install step changes."
+  "reason": "Read against eggzChromeExtension PR 1012 at adc926c7: the first steps on this page do not use the move of a whole tab group or the tab plan, and the parts of the worker and the store they rest on work as before."
 }

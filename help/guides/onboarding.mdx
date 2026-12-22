@@ -2,7 +2,17 @@
 title: "Getting Started with eggz"
 description: "Sign up, create your workspace, and take your first receipt through the welcome: pick your accounting method, connect Xero, and publish."
 icon: "rocket"
+version: 1
+created: 2026-03-13
+updated: 2026-12-22
+covers:
+  - helpingwithtech/eggzWebApp:app/onboarding/name/page.tsx
+  - helpingwithtech/eggzWebApp:app/onboarding/organization/page.tsx
+  - helpingwithtech/eggzWebApp:app/onboarding/wizard/page.tsx
+  - helpingwithtech/eggzWebApp:components/onboarding/NamePromptForm.tsx
+  - helpingwithtech/eggzWebApp:components/onboarding/OrganizationOnboardingForm.tsx
 ---
+Updated 22 Dec 2026.
 
 ## Welcome to eggz
 
@@ -26,12 +36,14 @@ Sign-up is open. Go to [app.eggz.ai](https://app.eggz.ai) and choose to sign up 
   </Step>
 
   <Step title="Create your workspace">
-    After signing in for the first time, you will be asked to **Set up your workspace**. eggz pre-fills your workspace name and company domain from your email address.
+    If your sign-in did not give eggz a first name, eggz first asks what to call you. Enter your **First name**. You can leave **Last name** empty. Click **Save and continue**.
 
-    - **Workspace name**: Your company or team name
-    - **Company domain**: Extracted from your email (e.g. `acme.com`)
+    Next, you will see **Set up your workspace**. Both fields are filled in already, and you can change them.
 
-    Click **Create workspace** to continue.
+    - **Workspace name**: Your company or team name. It needs at least 3 characters and does not have to be your legal name.
+    - **Company domain**: Taken from your email address (e.g. `acme.com`). Teammates with a verified email at that domain can join automatically. For a public email service, eggz fills in a placeholder domain that you can change later in settings.
+
+    Click **Create workspace**. eggz opens the next step automatically. If you came from a link to sign up, eggz takes you to that page.
 
     <Tip>Each workspace is a separate organisation. If you work with multiple businesses, you can create a workspace for each one.</Tip>
   </Step>

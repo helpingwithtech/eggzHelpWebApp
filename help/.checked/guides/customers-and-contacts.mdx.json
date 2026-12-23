@@ -31,7 +31,7 @@
       "helpingwithtech/eggzWebApp:components/data-grid/GroupByPopover.tsx": "cd3a736adefdff50114b412781ccdd022347022cbd497ed1beefed9586e50cdd"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/ResourceHeadlessTable.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/ResourceHeadlessTable.tsx": "d36e1a0bc0483ab0558c3c5a4de86a6c297e7746ae0b7c99f63c8c9b869f9ee9"
+      "helpingwithtech/eggzWebApp:components/data-grid/ResourceHeadlessTable.tsx": "8120d99944486d119afa030a14d817c422ed4036e02239625da099c68c5e3448"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/TableToolbar.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/TableToolbar.tsx": "679769925fa45d0e844ca6a79231c25c7c779ad365eb4aa499b13c719062cc18"
@@ -47,6 +47,9 @@
     },
     "helpingwithtech/eggzWebApp:components/data-grid/tables/ContactTable.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/tables/ContactTable.tsx": "ffa415fbe7d09e1ad9b2f7ab242e911e2c810a9a2272d86683dbf0ba3d51ab5d"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/useRowOpens.ts": {
+      "helpingwithtech/eggzWebApp:components/data-grid/useRowOpens.ts": "bc41eb9997e13fa5e5557f8f6e6b43deb53d40068f755fe2a99e4c264e0e19dd"
     },
     "helpingwithtech/eggzWebApp:components/detail/AccountRelatedCard.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/AccountRelatedCard.tsx": "bb72c3313f2a7e46e4526a7de99d159d3030290b080e23a44c970bdc328745aa"
@@ -145,6 +148,6 @@
       "helpingwithtech/eggzWebApp:convex/xero/customerEditActions.ts": "8c109b129b32c6e157462583701f0477010552f9180888e79ced7ca52596ff92"
     }
   },
-  "doc": "b439e0fea80d91f8b2a019939528bd5e2dcb1bded634553c883f296cbe566ef5",
-  "reason": "Read against the web code of eggzWebApp pull request 2806 at 2be7885c6: the New Bill, New Invoice and New Quote windows now ask before typed text is lost. The New Customer and New Supplier window is not changed: its Cancel still closes it at once. + Add New Supplier and + Add New Customer still open it over the document, which keeps what was typed and picks the new record after a save, as the guide says."
+  "doc": "f0f0005049452f65bee70653aa431178c51d425273a169ad35443a0cc99d03a8",
+  "reason": "Read against eggzWebApp pull request 2821, which holds pull request 2823, merged with main at 8394ce847. The code that opens a record from its row moved from ResourceHeadlessTable.tsx to useRowOpens.ts with no change in what a click does, and useRowOpens.ts is now on the covers list. The words did not change and are still right."
 }

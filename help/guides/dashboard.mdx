@@ -2,7 +2,52 @@
 title: "Dashboard and Navigation"
 description: "Navigate the eggz dashboard, read analytics widgets for revenue and expenses, and find key features across desktop and mobile layouts."
 icon: "chart-line"
+version: 5
+created: 2026-03-13
+updated: 2026-12-23
+covers:
+  - helpingwithtech/eggzWebApp:app/(organization)/page.tsx
+  - helpingwithtech/eggzWebApp:app/(organization)/analytics/transactions/page.tsx
+  - helpingwithtech/eggzWebApp:app/(organization)/analytics/categories/page.tsx
+  - helpingwithtech/eggzWebApp:app/(organization)/profile/page.tsx
+  - helpingwithtech/eggzWebApp:components/dashboard/DashboardHome.tsx
+  - helpingwithtech/eggzWebApp:components/dashboard/widgetRegistry.tsx
+  - helpingwithtech/eggzWebApp:components/dashboard/RevenueWidget.tsx
+  - helpingwithtech/eggzWebApp:components/dashboard/SpendWidget.tsx
+  - helpingwithtech/eggzWebApp:components/dashboard/CategoryWidget.tsx
+  - helpingwithtech/eggzWebApp:components/dashboard/PipelineWidget.tsx
+  - helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx
+  - helpingwithtech/eggzWebApp:components/dashboard/CategoryDrilldownTable.tsx
+  - helpingwithtech/eggzWebApp:components/dashboard/LedgerDrilldownTable.tsx
+  - helpingwithtech/eggzWebApp:components/dashboard/PaymentsDrilldownTable.tsx
+  - helpingwithtech/eggzWebApp:components/dashboard/MoneyColumns.tsx
+  - helpingwithtech/eggzWebApp:components/PDFDropzone.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx
+  - helpingwithtech/eggzWebApp:components/settings/EmailInSettingsCard.tsx
+  - helpingwithtech/eggzWebApp:components/settings/SettingsTabs.tsx
+  - helpingwithtech/eggzWebApp:components/receipts/PairReviewList.tsx
+  - helpingwithtech/eggzWebApp:components/profile/ProfileForm.tsx
+  - helpingwithtech/eggzWebApp:components/navigation/AppHeaderDesktop.tsx
+  - helpingwithtech/eggzWebApp:components/navigation/DesktopMenu.tsx
+  - helpingwithtech/eggzWebApp:components/navigation/MobMenu.tsx
+  - helpingwithtech/eggzWebApp:components/navigation/AppBottomDock.tsx
+  - helpingwithtech/eggzWebApp:components/navigation/AppDockMobile.tsx
+  - helpingwithtech/eggzWebApp:components/navigation/NotificationInbox.tsx
+  - helpingwithtech/eggzWebApp:components/navigation/nav-data.ts
+  - helpingwithtech/eggzWebApp:convex/analyticsQueries.ts
+  - helpingwithtech/eggzWebApp:convex/lib/outstanding.ts
+  - helpingwithtech/eggzWebApp:convex/lib/pipelineQuotes.ts
+  - helpingwithtech/eggzWebApp:components/dashboard/ShowAllDetailsLink.tsx
+  - helpingwithtech/eggzWebApp:lib/reporting/showAllDetails.ts
+  - helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts
+  - helpingwithtech/eggzWebApp:convex/quotes.ts
+  - helpingwithtech/eggzWebApp:convex/lib/quoteUpdate.ts
+  - helpingwithtech/eggzWebApp:components/data-grid/DataTable.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/useRowOpens.ts
+  - helpingwithtech/eggzWebApp:convex/lib/analytics.ts
+  - helpingwithtech/eggzWebApp:convex/lib/spendByCategory.ts
 ---
+Updated 23 Dec 2026.
 
 ## Dashboard overview
 
@@ -14,10 +59,10 @@ The top of the dashboard shows four summary widgets. Revenue and Monthly Spend s
 
 | Widget | What it shows | Data source |
 |--------|---------------|-------------|
-| **Revenue** | Total inbound income | Invoices from Xero |
-| **Monthly Spend** | Total outbound expenses, leaving out [drawings, loans and assets](/help/guides/reporting-views#what-spending-leaves-out) | Receipts + Bills from Xero |
+| **Revenue** | Total inbound income | Invoices from Xero and approved invoices you create in eggz |
+| **Monthly Spend** | Total outbound expenses, leaving out [drawings, loans and assets](/help/guides/reporting-views#what-spending-leaves-out) | Receipts + Bills from Xero and approved bills you create in eggz |
 | **Expense Breakdown** | Spending by category, leaving out drawings, loans and assets | Categorised receipt and bill line items. Bills without line detail (common for Xero-synced bills) are included as whole documents |
-| **Quote Pipeline** | Total value of every quote this month, whatever its status, with the change vs last month | Quotes from Xero and quotes you create in eggz |
+| **Quote Pipeline** | Total value of every open quote (draft, sent or accepted, with no invoice yet), whatever its Expected Close date. The percentage compares this month's open quotes with last month's — using the Expected Close date (or the date it was created if it has none) for quotes not in Xero, and the quote date in Xero for quotes in Xero (including quotes published to Xero from eggz) | Quotes from Xero and quotes you create in eggz |
 
 On the **Outstanding** view, three cards take new names: Revenue becomes **Owed to you**, Monthly Spend becomes **Bills you need to pay**, and Expense Breakdown becomes **Outstanding by category**. They show how overdue things are instead of months. See [Understanding your three reporting views](/help/guides/reporting-views).
 
@@ -25,7 +70,7 @@ On the **Outstanding** view, three cards take new names: Revenue becomes **Owed 
 
 ### Drill into the numbers
 
-The cards aren't just for looking at. **Click a card, or a specific month, bar, or category on it, to jump straight to the transactions behind that number**, already filtered for you. Not sure what a card is measuring? Each one has a small **?** that explains it in plain English. Once a card has data, it also shows a **Show All Details** link. In Accrual and Cash, the link on Revenue, Monthly Spend and the Expense Breakdown lists exactly what that card includes for its month, with **Subtotal**, **GST** and **Total** on every row. If your business isn't registered for GST, the list shows one column of full amounts. In Outstanding, the list has a single **Owed** column.
+The cards aren't just for looking at. **Click a specific month, bar, or category on a card — or Show All Details — to jump straight to the transactions behind that number**, already filtered for you. Not sure what a card is measuring? Each one has a small **?** that explains it in plain English. Once a card has data, it also shows a **Show All Details** link. In Accrual and Cash, the link on Revenue, Monthly Spend and the Expense Breakdown lists exactly what that card includes for its month, with **Subtotal**, **GST** and **Total** on every row. If your business isn't registered for GST, the list shows one column of full amounts. In Outstanding, the lists behind **Outstanding by category** have a single **Owed** column. In the lists behind **Owed to you** and **Bills you need to pay**, what is still owed appears under **Open amount**, and each line shows its invoice or bill number (when it has one) under **Reference**, so you can tell two lines for the same customer apart. Click a line to open that invoice or bill.
 
 Categories read like English, too — you'll see **"Software & Subscriptions"**, not `software_subscriptions`.
 

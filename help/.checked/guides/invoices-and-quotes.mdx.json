@@ -16,7 +16,7 @@
       "helpingwithtech/eggzWebApp:app/(organization)/quote/[id]/page.tsx": "8db168a38720bcc34c7be0802b1ffc4f2986024d671c7f4ad90c1735566c8a8a"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/PipelineWidget.tsx": {
-      "helpingwithtech/eggzWebApp:components/dashboard/PipelineWidget.tsx": "b87bbde56b442b08cec70e2fac8f489bea3a7d3b9e2ba80ed8fc38fdf41d64f3"
+      "helpingwithtech/eggzWebApp:components/dashboard/PipelineWidget.tsx": "4feb1a05aeadaa8cbb5f1af320393f3420857c28ea16904b560bd212114e4de9"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/invoice-columns.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/columns/invoice-columns.tsx": "c13f42066d4fe2d459e673fceafbc04d42e9d5a1f880d43c8b12d7846fc9f1cb"
@@ -64,7 +64,7 @@
       "helpingwithtech/eggzWebApp:components/quotes/ConvertQuoteDialog.tsx": "0d3e1292a676d174e6b70ba6227106ef7c67de49eb819d5812508a44e9736e6a"
     },
     "helpingwithtech/eggzWebApp:convex/analyticsQueries.ts": {
-      "helpingwithtech/eggzWebApp:convex/analyticsQueries.ts": "657d901c995f4db85b10ba0e9b173698126f87806a68245b63efe28ac173f656"
+      "helpingwithtech/eggzWebApp:convex/analyticsQueries.ts": "7746fcebc83362b8ca5ba7a63f22f47a236f3098a1be7849ffdb99b7f3b5e4a3"
     },
     "helpingwithtech/eggzWebApp:convex/lib/invoiceLifecycle.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/invoiceLifecycle.ts": "1f50798799a5716df3df5932d2569153a305bf4a0933b80fee70acc8bbbc93da"
@@ -73,7 +73,7 @@
       "helpingwithtech/eggzWebApp:convex/lib/invoiceXeroDraftDelete.ts": "bc13f2eb933827e8a277f509c055f111b498da348c129c3e5a9aa6a4d872a95d"
     },
     "helpingwithtech/eggzWebApp:convex/lib/pipelineQuotes.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/pipelineQuotes.ts": "5dff570b345c58f679e9ae2dae5d6f8183df7344f442909ffb043cb708f6cd4b"
+      "helpingwithtech/eggzWebApp:convex/lib/pipelineQuotes.ts": "00981a49b37c5553d10fcbf83fb49b3b49f4ca9b9812091c51f7dc6d19cea437"
     },
     "helpingwithtech/eggzWebApp:convex/lib/quoteConversion.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/quoteConversion.ts": "ab1a5dffd171af3ac85ba5ed9a3655558de764399338f39428bf983279f469ea"
@@ -97,6 +97,6 @@
       "helpingwithtech/eggzWebApp:lib/reporting/owedInvoicesView.ts": "b4b282d90a91fb613481b8173c1ed25a304fad6d573b289c7266b7dbc9d2cfbc"
     }
   },
-  "doc": "98c4fb0f7acfbb7c1f881971d88de63c471ecc4aa56dfe84379ff1fe26bfbdea",
-  "reason": "Read against the web code of eggzWebApp pull request 2835 at 5fbfbb1bb: on a narrow page, Edit invoice now puts a line's Disc box below Quantity and Unit Price, so each box shows its whole figure. The boxes, their names, the steps and the saves on New Invoice, New Quote, Edit invoice and Edit quote are not changed, and the guide says nothing of where the boxes sit, so its parts on line items are still true."
+  "doc": "2d29351c183ec3ffec11e324191040bf9fbbff54170dcad3e6b60388c12ab4b8",
+  "reason": "Read against eggzWebApp pull request 2821, which holds pull request 2823, merged with main at 8394ce847. The Quote Pipeline total is every open quote the person can see, whatever its month (getPipelineSummary, openQuoteRows), and the chart holds this month and the five months before it by the month on the quote's row (getDirectionTrend, enumerateDirectionRows), so the total and the last month of the chart can be different figures."
 }

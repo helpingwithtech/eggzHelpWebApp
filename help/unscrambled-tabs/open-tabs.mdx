@@ -1,8 +1,8 @@
 ---
 title: "Open Tabs view"
-version: 23
+version: 29
 created: 2026-06-15
-updated: 2026-12-21
+updated: 2026-12-23
 covers:
   - helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx
   - helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx
@@ -21,11 +21,22 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx
   - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
   - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
+  - helpingwithtech/eggzChromeExtension:src/components/eggheadz/TabPlanCard.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/eggheadz/AskSubjectChip.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/eggheadz/askSubject.js
+  - helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/ask/AskDropHint.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/WorkspacePickMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/tabPlan.js
+  - helpingwithtech/eggzChromeExtension:src/components/ask/useAskAbout.js
+  - helpingwithtech/eggzChromeExtension:src/components/ask/useAskDropZone.js
+  - helpingwithtech/eggzChromeExtension:src/lib/ai/useChosenPageReads.js
 description: "See every open tab in every Chrome window in one list: jump to a tab, rename it, put it to sleep, save, move or group it, close duplicates and use Organise"
 icon: "table-columns"
 keywords: ['open tabs', 'all tabs', 'save window', 'suspend others', 'close duplicates', 'tab groups', 'organize']
 ---
-Updated 21 Dec 2026.
+Updated 23 Dec 2026.
 
 You know the tab is open. You just cannot find which of your four windows it is in.
 
@@ -75,17 +86,20 @@ On the dashboard you can drag any row onto a workspace in the sidebar to file th
 
 To take several at once, hover a row and a small square appears where its icon was. Click it to start selecting, then **⌘-click** (**Ctrl-click**) for one more row or **Shift-click** for a run of them. Drag any selected row and the whole selection goes together.
 
-While tabs are selected, the number selected shows at the top of the list, with **Select all** and **Clear** beside it. Three icon buttons appear above the ask box at the bottom, in this order: **Group tabs**, **Free memory** and **Close**. Point at an icon to see its name.
+While tabs are selected, the number selected shows at the top of the list, with **Select all** and **Clear** beside it. Four icon buttons appear above the ask bar at the bottom, in this order: **Ask**, **Group tabs**, **Free memory** and **Close**. **Ask** is first and is gold. Point at an icon to see its name.
 
-The three icon buttons hide while the chat is open, and come back with the same tabs selected when you close the chat.
+The four icon buttons hide while the chat is open, and come back with the same tabs selected when you close the chat.
 
 | Button | What it does |
 |--------|--------------|
 | **Select all** | Selects every tab in the list |
+| **Ask** | Opens the chat with the selected tabs ready to ask about, up to 20 of them. Changes no tab. See [eggheadz knows about these tabs too](#eggheadz-knows-about-these-tabs-too) |
 | **Group tabs** | Makes one Chrome tab group in each window that has selected tabs, and no tab changes window. See [Chrome tab groups](#chrome-tab-groups) |
 | **Free memory** | Puts the selected tabs to sleep, skipping the tab in use in each window and tabs already asleep. A sleeping tab wakes when you click it |
 | **Close** | Closes the selected tabs, with no **Undo** button in eggz |
 | **Clear** | Ends the selection. **Esc** does the same |
+
+**Ask** does not show when every selected tab is an incognito tab or a Chrome page, and it does not show in the card on a web page.
 
 Chrome can reopen a closed tab with its own shortcut, **⌘Shift+T** on a Mac or **Ctrl+Shift+T** on Windows and Linux. Each press reopens the last thing that closed.
 
@@ -129,7 +143,11 @@ There is no Undo button, so to take it back, delete the new workspace.
 
 Tabs you have grouped in Chrome show up as a heading with the group's name and colour, and its tabs sit underneath. Click the heading's arrow to fold the group away.
 
-The heading's **⋯** menu, or a right-click on it, has a row of colours, **Rename**, **Ungroup** and **Close group** (with the group's tab count). **Ungroup** breaks up the group and leaves its tabs open. **Close group** closes every tab in it, and has no Undo button in eggz. Chrome can reopen a closed tab with its own shortcut, ⌘Shift+T on a Mac or Ctrl+Shift+T on Windows and Linux. Each press reopens the last thing that closed.
+The heading's **⋯** menu, or a right-click on it, has a row of colours, **Rename**, **Ungroup**, **Move to workspace**, **Ask about this group** and **Close group** (with the group's tab count). **Ungroup** breaks up the group and leaves its tabs open. **Move to workspace** moves the whole group to a workspace you pick, or to a new one. A message with an **Undo** button shows for 10 seconds.
+
+**Ask about this group** opens the chat with the group ready to ask about and changes no tab. It does not show for a group that holds only incognito tabs or Chrome pages, and it does not show in the card on a web page. See [eggheadz knows about these tabs too](#eggheadz-knows-about-these-tabs-too).
+
+**Close group** closes every tab in it, and has no **Undo** button in eggz. Chrome can reopen a closed tab with its own shortcut, ⌘Shift+T on a Mac or Ctrl+Shift+T on Windows and Linux. Each press reopens the last thing that closed.
 
 You can also drag a group. Drag its heading up or down to reorder it, or onto another window's divider to move the whole group to that window. Drag a tab above or below another tab, or onto a group's heading, to move it in your tab strip and into that group.
 
@@ -137,7 +155,7 @@ To make a group from tabs you already have open:
 
 1. Hover a row and click the small square to select the tab.
 2. Select the other tabs the same way.
-3. Click the **Group tabs** icon above the ask box. A heading appears over the selected tabs.
+3. Click the **Group tabs** icon above the ask bar. A heading appears over the selected tabs.
 
 Chrome unpins a tab when it joins a group. If your selection includes pinned tabs, a box reads **Group a pinned tab** (or **Group pinned tabs**) and asks you to confirm with **Group and unpin it** (or **Group and unpin them**).
 
@@ -219,6 +237,43 @@ One click closes the extras across every window. A message says how many it clos
 ## eggheadz knows about these tabs too
 
 The same open tabs feed into [eggheadz, the AI assistant](/help/unscrambled-tabs/ai-and-search), so you can ask the chat something like *"which of my open tabs haven't I saved yet?"* and it knows the answer, because it can see the same list you can.
+
+### Ask eggheadz about chosen tabs
+
+Open **Open Tabs** in the side panel or on the dashboard. The card on a web page has none of the three ways below.
+
+1. Select one or more tabs in **Open Tabs**. The icon buttons appear above the ask bar.
+2. Click **Ask**, the gold icon above the ask bar. The chat opens and a small label above the typing box shows how many tabs are chosen.
+3. Type a question or an instruction and send it. eggheadz answers about those tabs.
+
+You can also choose tabs in two other ways:
+
+- Open a tab group's **⋯** menu and click **Ask about this group**.
+- Drag one tab, the selected tabs or a whole group by its heading onto the ask bar at the bottom of **Open Tabs**. While you hold them there, the bar reads **Drop your tabs here to ask about them**. A drag from the side panel to the dashboard, or back, does nothing.
+
+For a tab group, the label shows the name of the group and its number of tabs.
+
+Choosing tabs never moves, closes or changes a tab. eggz uses the titles and web addresses of the chosen tabs to suggest what to ask. eggheadz reads the chosen pages only after you send a question. To answer, eggheadz can read the chosen pages without asking again. For any other page, [it still asks first](/help/unscrambled-tabs/ai-and-search#it-asks-before-it-reads-a-page).
+
+To take the tabs back, click the cross on the label. The label stays for your next questions until you click the cross, open another chat, close the side panel, close or reload the dashboard, or until the last chosen tab is closed. After you close the side panel, or close or reload the dashboard, the same chat can come back with no label, and your next question is then not about those tabs. To ask about them again, choose the tabs again.
+
+The limit is 20 tabs. Incognito tabs and Chrome pages are never sent and do not count. If 23 tabs are chosen, the chat does not open and a message reads **Remove 3 tabs to continue**. Clear the extra tabs and try again.
+
+### Let eggheadz move, close or link your tabs
+
+Choose tabs as above, then ask eggheadz for a change, such as moving the tabs to a workspace and closing the email. eggheadz answers with a card titled **Plan for these tabs**. Under the title it reads **Nothing happens until you click apply**. The card has up to three headings: **Move to a workspace**, **Close tabs** and **Add links in eggz**.
+
+1. Untick each line you do not want.
+2. Under **Move to a workspace**, click the workspace name to pick another workspace or **New workspace**.
+3. Click the gold button, which reads **Apply 4 changes** when four lines are ticked. eggheadz carries out the ticked lines.
+
+Click **Cancel** to drop the plan.
+
+- **Move to a workspace**: the tabs leave this window and go to the workspace as a tab group. A group keeps its name and colour.
+- **Close tabs**: closes the tab and saves nothing. To keep the page, tick a line for it under **Add links in eggz** too.
+- **Add links in eggz**: adds a link to the page of the customer or supplier in eggz, and the tab stays open.
+
+To undo, click **Undo** beside one line, or click the card's **Undo** button for the whole plan. The tabs and groups go back, closed tabs open again, and added links go away. **Undo** on the card does not run out after ten seconds. It goes away when Chrome restarts, when the extension is updated or reloaded, and when eggheadz gives a newer plan in the same chat.
 
 ## A quick note on memory
 

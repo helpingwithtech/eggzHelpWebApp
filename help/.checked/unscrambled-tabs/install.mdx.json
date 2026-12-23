@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0d4e0ec241d7a59fb3de133cfa462c900099b44738184f7a8f7b69d6b071972"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
@@ -38,5 +38,5 @@
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "Read against PR 994 (issues 836 and 838): the toolbar press still opens the card over the page, and the icon's menu and file drop ask for no new permission, so the permission lines are still right."
+  "reason": "Not changed, still right: the manifest and the permissions are the same, and choosing tabs and sending a question is a use that sends content to eggz on purpose, as the guide says."
 }

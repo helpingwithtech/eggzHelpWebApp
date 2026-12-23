@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0d4e0ec241d7a59fb3de133cfa462c900099b44738184f7a8f7b69d6b071972"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "313f2e1d639212a4dbd94cfaf7df7e9632862efd91ae2ed370a2ef73b441234c"
@@ -25,13 +25,16 @@
       "helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx": "3e66e886d2f505c2103795263ea080f429716ee5e09a321b71b1534ec8a33fe6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "35a293486f97e9e53e2fc3843abe0670f0d37fc94d126bc371e18708b9a15eb5"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "528f911629aaad89e874d3e3ae553dc0b866ef377f2c792290810fa8178bc42f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/SaveToWorkspaceModal.jsx": "a3ec86c4eb7e0aec0e88c42870f2c7851cd947b08e5f07b4af512687fe3001cd"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx": "1c0e07964708ae3581481615b266730b8927bb9316d451c86f304200cebc2e4d"
     },
     "helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceForm.jsx": "433d5fb07d460f3260016593677867c77b84a55f53d7a250ab3d848e775bd187"
@@ -40,7 +43,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx": "541d86d42a83b5d74b2d30003d2780d4b19a4b13faa80221da8a6c1ea1296dbe"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "1d07892775d712dfe6e0299d3e6f37426487dfcc6cf63459e992d7afc9813f46"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "3b5c1e906913bd78ffa66e2556bdbff4eb52fd03a9cd0783be119430c38fa13d"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": "8e8c2aae5dc1c5e5b8ce904c1075a0d4d22bb155186e30223785181183b93f97"
@@ -82,7 +85,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": "0cd642f9728c8d0a46fcc255d8d5b9f740687ace95002e1b389b603681822116"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "371b8281d5495fc8079ded455376a0d97bfc0057bcdea1036898d0f22470339f"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "40380948b4728599bc00208389ef39f11bdd61bab541995d6eff77d5c04d3081"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "3c232552439c3f226028154502f92504850c4970e8b35b0792f5ddbbad63f440"
@@ -106,9 +109,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "ccd8033e7b4eaa36ce92e112894fddc0ff38a86b8e88bae125f15086840ef2aa"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "8d54323a94d5599678214452f0a76a532ba002f1def35c69967575a7d9bf2417"
     }
   },
-  "doc": "cb467b2961fa6120816bb1cb1efb3989c46619d4205c017521197e831870fa9f",
-  "reason": "Read against PR 994 (issues 836 and 838): Esc still folds the card, Enter or Space on the pill still opens it, and Esc closes the icon's open menu as the open menu row says. No shortcut changes."
+  "doc": "b94344cad6ba9e72f435a20adf06545686230e80cf37a8609de72bc0b01f2265",
+  "reason": "Changed in this pull request and right against the code: the row of icons above the ask bar is Ask, Group tabs, Free memory and Close, and the arrow keys, Home and End move between them. No shortcut changed."
 }

@@ -4,22 +4,22 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0d4e0ec241d7a59fb3de133cfa462c900099b44738184f7a8f7b69d6b071972"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "1daa594df7ba2b4c86f0c9433da595c6dc84769af8c5b03ab37ab0a67b7fa439"
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "78c4a8b8f1985f579ba5d9edc873b32ec75e760aad2bc5e9a1b51412a627ceb1"
     },
     "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "35a293486f97e9e53e2fc3843abe0670f0d37fc94d126bc371e18708b9a15eb5"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "528f911629aaad89e874d3e3ae553dc0b866ef377f2c792290810fa8178bc42f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "1d07892775d712dfe6e0299d3e6f37426487dfcc6cf63459e992d7afc9813f46"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "3b5c1e906913bd78ffa66e2556bdbff4eb52fd03a9cd0783be119430c38fa13d"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": "6e719c485e4e4685dd648e7596dc217533685c2e0d2d8b9c2159b6e181818d92"
@@ -51,11 +51,14 @@
     "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardChat.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardChat.jsx": "8f181685521c1175a5ae141cb347b902e4bbf953677303eacc7a653d706629a5"
     },
+    "helpingwithtech/eggzChromeExtension:src/lib/ai/useChosenPageReads.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/ai/useChosenPageReads.js": "9bd39d9d0c7e4bd5590b9d3afbd90f4dd7519b9fdaa359fa0c603e673dab4847"
+    },
     "helpingwithtech/eggzChromeExtension:src/lib/aiContext.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/aiContext.js": "ee6ccf22f1284077d16f2681b016f6432bf918edcfc3b19eab1c41a4e0652903"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/ask/askHints.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/ask/askHints.js": "11e501dd92e62d99e35c6e37c3dbf30d56da89a8f9e63eb01ed674e3ceb64473"
+      "helpingwithtech/eggzChromeExtension:src/lib/ask/askHints.js": "253df71a4b26398b7f1564fe2fd741a820dda82c1a7dc2cfc7859ce56ae37418"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/ask/recentItems.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/ask/recentItems.js": "5aa48b5d34b05a070fd7f6b8d606d716a7d0b02fd6e9f7231c9e4ea2a9c14004"
@@ -66,11 +69,14 @@
     "helpingwithtech/eggzChromeExtension:src/lib/commands.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/commands.js": "007a1c61bf461124c8d373da29cf0a13ec34487ee2e910ad88e28d63b06c0a3a"
     },
+    "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/askSubject.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/askSubject.js": "12d3a563cab194d6a4ac4c4c01d076c68a21851d720ebb71b1cf46b2b25e534f"
+    },
     "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestionSelectors.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestionSelectors.js": "ddcacacd74bf192cfbad06410a64d7f92dd78ee53497ef3667bbb8b49b5ba82b"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestions.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestions.js": "61274aeccfa0d7fb9541560300458fa030daa735ff4076f5374b25ce7d787359"
+      "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestions.js": "7345e84b0851ecd88f1daa49468a9cbf4ce78754f22a47334a8a0fc5b8aca03e"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/pageExtract.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/pageExtract.js": "477e7da31919e252a4d7ca816e9acc3c9ce09aa5e3d06f2f71583067250ad9fb"
@@ -79,12 +85,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/searchWords.js": "19db8582f3528c4880f9a3511e2660d5fda111f5898d93d413da842f0493b346"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "eac481b164e07b1f22e6cba198b222da93063d4571ffef17b4fe1af440127585"
+      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "28ee776c7660891f9d55199f2d2f88e35660902b6599d29a9565e0bc3d311be5"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     }
   },
-  "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against PR 1008: only which row is picked in Recent and search, and that the list scrolls to it, changes. Every line is still right."
+  "doc": "5a771e8299f1c46ae214e108db5a5dc97b80421ca7604a66b694070adce88f34",
+  "reason": "Right for eggzChromeExtension PR 1087. Choosing tabs sends only names and web addresses, so a sleeping tab stays asleep. A read of a chosen page after the question, or of a page whose permission card was approved, loads a sleeping tab again (extractTabContent). Chosen pages, up to 20, are read with no card, and every other page still asks."
 }

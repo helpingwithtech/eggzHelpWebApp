@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0d4e0ec241d7a59fb3de133cfa462c900099b44738184f7a8f7b69d6b071972"
     },
     "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
@@ -46,13 +46,13 @@
       "helpingwithtech/eggzChromeExtension:src/lib/tabDiscard.js": "743866b7eebad866d132401f41d699d445e6c8a58a0a7578b649941409d48ab2"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/tabScan.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/tabScan.js": "59ed60f6fb0ec96cfa96feaded367a460216e4396877e47ea2bf6cc9ec73e1d9"
+      "helpingwithtech/eggzChromeExtension:src/lib/tabScan.js": "847bb09100c4f376c9d3b4f26914579921ee472a1952768c8dec5a5c7b4eba09"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/taskReopen.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/taskReopen.js": "dbe72561c4b4d1ab25d7f8cf54efdd75976f28ab036d348e1df39f459776e0c5"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "eac481b164e07b1f22e6cba198b222da93063d4571ffef17b4fe1af440127585"
+      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "28ee776c7660891f9d55199f2d2f88e35660902b6599d29a9565e0bc3d311be5"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": "9578de63745c3b721ae8ff6945670a88a72adc33727e9911dccc346b436dafe2"
@@ -61,9 +61,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "ccd8033e7b4eaa36ce92e112894fddc0ff38a86b8e88bae125f15086840ef2aa"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "8d54323a94d5599678214452f0a76a532ba002f1def35c69967575a7d9bf2417"
     }
   },
-  "doc": "ba6f25d45e433a05eadda1655bbc8b96c11f9dcf41ab54fbfac5c545f30457d3",
-  "reason": "Read against eggzChromeExtension PR 990 with commit 56a48cd1 (a card that cannot go stays one group when a tab was left out): no setting and no privacy statement changes."
+  "doc": "f5fb2bc32b3362aea15718074df85468db28a02e005847b8edea27ce3490d250",
+  "reason": "Changed in this pull request and right against the code: a page you chose and asked about is read without a card, any other page needs your approval first, and incognito tabs and Chrome pages are never sent. The rest of the settings are untouched by the code."
 }

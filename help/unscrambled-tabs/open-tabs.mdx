@@ -1,6 +1,6 @@
 ---
 title: "Open Tabs view"
-version: 27
+version: 29
 created: 2026-06-15
 updated: 2026-12-23
 covers:
@@ -28,6 +28,10 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx
   - helpingwithtech/eggzChromeExtension:src/components/ask/AskDropHint.jsx
   - helpingwithtech/eggzChromeExtension:src/components/WorkspacePickMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/tabPlan.js
+  - helpingwithtech/eggzChromeExtension:src/components/ask/useAskAbout.js
+  - helpingwithtech/eggzChromeExtension:src/components/ask/useAskDropZone.js
+  - helpingwithtech/eggzChromeExtension:src/lib/ai/useChosenPageReads.js
 description: "See every open tab in every Chrome window in one list: jump to a tab, rename it, put it to sleep, save, move or group it, close duplicates and use Organise"
 icon: "table-columns"
 keywords: ['open tabs', 'all tabs', 'save window', 'suspend others', 'close duplicates', 'tab groups', 'organize']
@@ -251,7 +255,7 @@ For a tab group, the label shows the name of the group and its number of tabs.
 
 Choosing tabs never moves, closes or changes a tab. eggz uses the titles and web addresses of the chosen tabs to suggest what to ask. eggheadz reads the chosen pages only after you send a question. To answer, eggheadz can read the chosen pages without asking again. For any other page, [it still asks first](/help/unscrambled-tabs/ai-and-search#it-asks-before-it-reads-a-page).
 
-To take the tabs back, click the cross on the label. The label stays for your next questions until you click the cross, open another chat, or the last chosen tab is closed.
+To take the tabs back, click the cross on the label. The label stays for your next questions until you click the cross, open another chat, close the side panel, close or reload the dashboard, or until the last chosen tab is closed. After you close the side panel, or close or reload the dashboard, the same chat can come back with no label, and your next question is then not about those tabs. To ask about them again, choose the tabs again.
 
 The limit is 20 tabs. Incognito tabs and Chrome pages are never sent and do not count. If 23 tabs are chosen, the chat does not open and a message reads **Remove 3 tabs to continue**. Clear the extra tabs and try again.
 

@@ -1,6 +1,6 @@
 ---
 title: "Ask eggheadz & search"
-version: 2
+version: 4
 created: 2026-05-09
 updated: 2026-12-23
 covers:
@@ -32,6 +32,8 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/lib/searchWords.js
   - helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js
   - helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/ai/useChosenPageReads.js
+  - helpingwithtech/eggzChromeExtension:src/lib/eggheadz/askSubject.js
 description: "One chat that knows your tabs, your workspaces and your eggz books, plus search for your tabs, records and tasks, and a command bar that runs actions by name"
 icon: "sparkles"
 keywords: ['eggheadz', 'AI assistant', 'chat', 'ask bar', 'command bar', 'search', 'organize tabs']
@@ -83,7 +85,7 @@ It also knows the names of things in your saved library: your workspaces, folder
 - *"Round up all my shopping tabs and tuck them into one group."*
 
 <Tip>
-Sleeping tabs stay asleep. The chat sees the name and address of a sleeping tab, but it will not wake it up to look, because that would spend the memory you were trying to save.
+A sleeping tab stays asleep while the chat needs only its name and web address. Choosing a sleeping tab does not wake it. When eggheadz reads the page of a sleeping tab to answer a question, that tab loads again and uses memory again. This happens for a page you chose, after you send the question, and for a page whose permission card you approved.
 </Tip>
 
 ## eggheadz asks before it reads a page you did not choose {#it-asks-before-it-reads-a-page}

@@ -1,6 +1,6 @@
 ---
 title: "Try eggz without an account"
-version: 2
+version: 3
 created: 2026-10-09
 updated: 2026-12-23
 covers:
@@ -26,17 +26,20 @@ This guide is for anyone who wants to see eggz read a receipt before making an a
 **Before you start:**
 
 - You do not need an eggz account or a credit card.
-- Have one receipt ready as a PDF, JPEG, PNG, or WebP file, up to 4 MB. One browser holds one read at a time.
-- Make sure you are signed out of eggz. If you are already signed in and drop a receipt on [eggz.ai](https://eggz.ai), eggz opens the app and adds the receipt to your account.
+- Have one receipt ready as a PDF, JPEG, PNG, or WebP file, up to 4 MB. One browser holds one read for 24 hours.
+- Make sure you are signed out of eggz. If you are already signed in and drop a receipt on [eggz.ai](https://eggz.ai), eggz opens the app instead. The receipt goes into your account only when eggz was able to read it, your account has documents left, and the same browser has not sent another receipt there in the last 24 hours that eggz was able to read. If it has, eggz takes the earlier receipt and does not read the new file. Inside your account, you can upload every file in the normal way.
 
-1. Go to [eggz.ai/try](https://eggz.ai/try), or use the upload control on the front page of [eggz.ai](https://eggz.ai). On the try page, you see **Try it out for free today** and **Upload a receipt**.
-2. Select **Upload a receipt** and pick your file, or drag and drop the file onto the page. While you drag a file over the page, you see **Let go to upload your receipt**. While the file sends, the button changes to **Sending it…**, and then the reading screen replaces it with your receipt beside **Your eggheadz are working**.
+1. Go to [eggz.ai/try](https://eggz.ai/try), or go to the front page of [eggz.ai](https://eggz.ai). On the try page, you see **Try it out for free today** and **Upload a receipt**. On the front page, the upload control says **Upload a receipt of your own to get started**.
+2. Pick your file or drag and drop it:
+   - On the try page, select **Upload a receipt** and pick your file, or drag and drop the file onto the page. While you drag a file over the page, you see **Let go to upload your receipt**. While the file sends, the button changes to **Sending it…**.
+   - On the front page of [eggz.ai](https://eggz.ai), select **Upload a receipt of your own to get started** and pick your file, or drag and drop the file onto it. While you drag a file over it, it says **Let go, we’ll read it**. While the file sends, it says **Reading your receipt…**, and then the try page opens.
+   Once the file is sent, the reading screen shows your receipt beside **Your eggheadz are working**.
 3. Wait while eggz works through three steps: **Found the supplier**, **Categorising line items**, and **Getting ready to publish**. The first two steps get a tick as they finish, and then **Ready for Xero** replaces the list.
 4. Check the result under **Ready for Xero**. You see the merchant name, **Total**, a tax row, and up to the first five line items with their categories. **Date** appears when eggz read one, and a final row shows how many more line items there are if there are more than five.
 
-The tax row says **GST** in Australia, New Zealand, or Canada; **VAT** in the United Kingdom; **Sales Tax** in the United States; and **Tax** in every other country. When the receipt states no tax, the row shows zero.
+The tax row says **GST** in Australia, New Zealand, or Canada; **VAT** in the United Kingdom; **Sales Tax** in the United States; and **Tax** in every other country. When the receipt states no tax, the row shows zero or **Not recorded**.
 
-**To undo this:** You do not need to do anything. If you leave without signing up or signing in, eggz deletes the file by itself one day after upload.
+**To undo this:** You do not need to do anything. If you leave without signing up or signing in, eggz deletes the file by itself within 24 hours.
 
 ## Take the receipt into a new account
 
@@ -67,9 +70,9 @@ The tax row says **GST** in Australia, New Zealand, or Canada; **VAT** in the Un
 1. Select **Sign in** at the top right of the page. The sign-in page opens.
 2. Sign in to your eggz account. eggz opens your account and moves the receipt into it, where eggz reads it again (you can see eggz reading it there).
 
-If you are already signed in and drop a receipt on [eggz.ai](https://eggz.ai), eggz opens the app and adds the receipt straight to your account.
+If you are already signed in and drop a receipt on [eggz.ai](https://eggz.ai), eggz opens the app. The receipt goes into your account only when three things are true: eggz was able to read it, your account has documents left, and the same browser has not sent another receipt there in the last 24 hours that eggz was able to read. If the same browser did send an earlier readable receipt in the last 24 hours, eggz takes the earlier one and does not read the new file. Inside your account, you can upload every file in the normal way.
 
-**To undo this:** Open the receipt in your eggz account, choose **More actions** (the three dots), and then choose **Delete receipt**.
+**To undo this:** Open the receipt in your eggz account, choose **More actions** (the three dots), choose **Delete receipt**, and confirm when the browser asks.
 
 ## Try again when eggz could not read the receipt
 
@@ -85,35 +88,38 @@ If you are already signed in and drop a receipt on [eggz.ai](https://eggz.ai), e
 
 ## When it goes wrong
 
-- **That file type didn't work. A PDF or a photo does.**
+- **That file type didn't work. A PDF or a photo does.** (try page) or **eggz reads PDFs and photos. That one is neither.** (front page of [eggz.ai](https://eggz.ai))
   The file is not a supported format. Upload a PDF, JPEG, PNG, or WebP file instead.
 
-- **That file is over 10MB. A photo of the receipt works.**
-  The file is too large—only files up to 4 MB get through. Upload a smaller file (4 MB or less) or take a photo of the receipt and try again.
+- **That file is over 10MB. A photo of the receipt works.** (try page) or **That one is over 10MB. Send a photo of it, or a smaller scan.** (front page of [eggz.ai](https://eggz.ai))
+  The file is too large. Files up to about 4.5 MB get through, and a file of 4 MB or less is always small enough. Upload a smaller file (4 MB or less) or take a photo of the receipt and try again.
 
-- **Your connection dropped out. Try again?**
+- **Your connection dropped out. Try again?** (try page)
   Either your internet connection broke during the upload, or the file is between about 4.5 MB and 10 MB (files in that range show this message even when your connection is fine). If the file is over 4 MB, upload a smaller file or photo. Otherwise, check your connection and try again.
 
-- **We couldn't take that one. Try again.** or **We couldn't take that one. Try again in a moment.**
+- **We couldn't take that one. Try again.** or **We couldn't take that one. Try again in a moment.** (try page)
   eggz could not save the file. Wait a moment and upload it again, making sure it is a PDF, JPEG, PNG, or WebP file of 4 MB or less.
 
-- **You already have a read going. This is that one, not the file you just picked. It clears itself within 24 hours.**
-  One browser holds one read at a time, so eggz showed your earlier receipt instead of the file you just picked. Take the earlier receipt into an account, or wait up to 24 hours for it to clear before trying another file.
+- **We couldn’t take that one.** (front page of [eggz.ai](https://eggz.ai))
+  Shows for every other error on the front page, including a file between about 4.5 MB and 10 MB when your connection is fine. Make sure the file is a PDF, JPEG, PNG, or WebP file of 4 MB or less, check your connection, select **Try again**, and upload it again.
 
-- **We couldn't show your receipt here.**
+- **You already have a read going. This is that one, not the file you just picked. It clears itself within 24 hours.** (try page)
+  One browser holds one read for 24 hours after its upload, so the try page and [eggz.ai](https://eggz.ai) show your earlier receipt instead of the file you just picked. Taking the earlier receipt into an account does not end this. Wait 24 hours from the first upload to try another file without an account, or sign in to your eggz account and upload every file there in the normal way.
+
+- **We couldn't show your receipt here.** (try page)
   The page could not display the picture of your receipt. Select **Open your receipt** to view the file in a new tab.
 
-- **We couldn't read this one cleanly**
-  eggz could not get a complete read—for example, when the file is not a receipt or an invoice, or when eggz read the merchant and total but not the line items. The page says why and shows what it did get. Failed reads do not go into an account. Select **Upload another receipt** and try a clearer copy or a different receipt.
+- **We couldn't read this one cleanly** (try page)
+  eggz could not get a complete read. The page gives a reason in two cases only: when the file is not a receipt or an invoice, or when eggz read the merchant and total but not the line items. In every other case, the page gives no reason—it shows what eggz did get, or says **Nothing usable came off it.** Failed reads do not go into an account. Select **Upload another receipt** and try a clearer copy or a different receipt.
 
-- **That demo has expired**
-  eggz deletes demo files by itself one day after upload. Go to [eggz.ai](https://eggz.ai) or [eggz.ai/try](https://eggz.ai/try) and drop the receipt again.
+- **That demo has expired** (try page)
+  eggz deletes demo files by itself 24 hours after upload. Go to [eggz.ai](https://eggz.ai) or [eggz.ai/try](https://eggz.ai/try) and drop the receipt again.
 
-- **The page stays on Waiting for your sign-in…**
+- **The page stays on Waiting for your sign-in…** (try page)
   The small sign-up window may be behind your browser window. Bring it to the front to finish signing up, or close it to let the page go back to **Continue, it's free** by itself. You can also select **Cancel and go back** without losing your receipt, then try again.
 
-- **The receipt is not in your account after signing up or signing in**
-  A receipt does not go into an account when the read on the try page failed, or when the account has no documents left. If the read failed, try again with a clearer receipt. If your account has no documents left, the receipt cannot be added until documents are available in your account.
+- **The receipt is not in your account after signing up, signing in, or dropping a receipt on eggz.ai while signed in**
+  eggz shows no message when a receipt does not arrive in your account. This happens in three cases: the read failed, your account has no documents left, or the same browser sent an earlier receipt in the last 24 hours that eggz was able to read, so eggz took the earlier one. Inside your account, you can upload the file in the normal way (using a clearer copy if the read failed). If your account has no documents left, the receipt cannot be added until documents are available.
 
 - **You went straight to the eggz app after dropping a receipt on eggz.ai**
-  You are already signed in to eggz, so the receipt went straight into your account. Open your eggz account to see it.
+  You are already signed in to eggz, so [eggz.ai](https://eggz.ai) sends you straight to the app. The receipt appears in your account if eggz was able to read it, your account has documents left, and the same browser has not sent another readable receipt there in the last 24 hours. If it does not appear, upload the file inside your account in the normal way.

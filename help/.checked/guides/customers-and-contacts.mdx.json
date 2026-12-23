@@ -118,7 +118,7 @@
       "helpingwithtech/eggzWebApp:convex/accountLinks.ts": "3a44a8d1debd80cf815c228dd6b42c8c11c217b094096f2bc072680c86d27faa"
     },
     "helpingwithtech/eggzWebApp:convex/accounts.ts": {
-      "helpingwithtech/eggzWebApp:convex/accounts.ts": "4f1d7bbb9eb6bd3a43bc5fe1322cc3f049c120c46a0bcc4e3b0a078bf944d282"
+      "helpingwithtech/eggzWebApp:convex/accounts.ts": "0586026b578f1ca7bd301c86b23b270129b37505317866a9d12e780ff37c5107"
     },
     "helpingwithtech/eggzWebApp:convex/lib/analytics.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/analytics.ts": "896ae9a3253fde6ba19f359c647df8e80e4a032979e0711c91f850e346c53950"
@@ -149,5 +149,5 @@
     }
   },
   "doc": "33967e118bb61f3bdb88f768bec8b47df0622ff0343f3192aff916a74f3e7075",
-  "reason": "Fourth review, against eggzWebApp PR 2584 at c86e73b62: who may change a customer's Status is true of convex/lib/customerEdits.ts and convex/lib/partiesSync.ts, no other part of the page says something else, and covers names components/copilot/ThreadHistoryMenu.tsx and convex/accountLinks.ts, which the page describes."
+  "reason": "eggzWebApp PR 2764 changed only the query byWebsiteHosts in convex/accounts.ts. Only the suggestions route calls it, for the rows about chosen tabs, and this page does not describe those rows. No other code in the file changed, so every sentence that rests on it is still true."
 }

@@ -7,7 +7,7 @@
       "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d674a4b327ff6598dabc34a73b2b700b8092848fc233e02bb824d9d3c8aa59bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "61b8e329de72e7084d62e26588715f4e0d7eb0cc596a28233892d7d17b97087d"
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "936878d1455481ffc8121891ae35dca0465608958bb7e15c8ba1ccbcb3ac6a50"
     },
     "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against eggzChromeExtension PR 1012 at adc926c7: the page speaks of the assistant, search and organising tabs. The PR adds a tab plan that no screen can start yet, so nothing a customer reads here has changed."
+  "reason": "Read against eggzChromeExtension PR 1016 at b72ea96e: the chat can now draw a plan card for tabs a person chose, but the extension sends no chosen tabs yet, and without them eggz makes no plan, so no customer can get the card. The PR makes no line on the chat, its permission card or its questions false."
 }

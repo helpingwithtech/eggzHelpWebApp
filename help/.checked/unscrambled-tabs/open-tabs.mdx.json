@@ -31,7 +31,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": "bfee9d88036667ac49c1949391ce27807ac0cf8b9ff7a91d23d51304f222b5f8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": "a464ff7245bd31d0b239b451a144393a485e399228f097b3f96fa7262d2d95c6"
+      "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": "65dc2a72c451dad483edf06ceb11c43143ec0e41d124d2936454832bac22f6c8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
@@ -53,5 +53,5 @@
     }
   },
   "doc": "5f56ad7672c780d22ca30ca87f272422f6cc5f17f4caf0f76ea89bd8e7061624",
-  "reason": "Read against eggzChromeExtension PR 1012 at adc926c7: the lines on tab moves, the ten-second Undo and the Undo of Organise are still right. The page does not say how a whole group moves to a workspace, which is what the PR changes."
+  "reason": "Read against eggzChromeExtension PR 1016 at b72ea96e: the tab group heading's file now only shares its arrow-key rule with the chat's plan card. The heading, its menu and the workspace lists work as before, so the PR makes no line on tab groups or on moving tabs false."
 }

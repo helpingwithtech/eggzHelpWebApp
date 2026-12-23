@@ -28,7 +28,7 @@
       "helpingwithtech/eggzWebApp:components/detail/FieldSection.tsx": "d4e848383a358594a821474afd1b91ccb9e163d310c2a0ab6ca69a69aa7554fc"
     },
     "helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx": "f44da5864efa083fbcc30345eba0ff4100842e6b6a852ee5d41e21dae629a5ac"
+      "helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx": "8010a10a5413cb943c3fa547ee28c24251ba84be744e359be0ec7c1577cd64ef"
     },
     "helpingwithtech/eggzWebApp:components/detail/RateOverrideControl.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/RateOverrideControl.tsx": "586dcea68c1a765869305dacecbbd07e3e5004a37ae3081e122f329a73b98fa6"
@@ -52,12 +52,12 @@
       "helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts": "c934d34331d5708512825bd221448504fc3ba9f53d761428abb84663855c6620"
     },
     "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": {
-      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "62551b2ee2ab0e71bc77f6f5ba85d471ab6ca479e4ddd41ea0514a4db0d9d042"
+      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "e83e8d0e0d7d0def34485a8b0d5b6405bc60fef9c73d0ccd8b33c350134005b8"
     },
     "helpingwithtech/eggzWebApp:lib/money/rateOverride.ts": {
       "helpingwithtech/eggzWebApp:lib/money/rateOverride.ts": "b4ae33bd50d81ad881ae8e29d58fb3f2a703b0e7a820105bdc9474f169c8236e"
     }
   },
   "doc": "fb7b9621ad3ff63f3eacbfa7d3710ea51ac19eb3192b679538c25573a51ffa8d",
-  "reason": "Read against the web code of eggzWebApp pull request 2686 at a55c146da: the Xero sync removes the lines of a receipt's bill once it is voided or deleted in Xero, and Open in Xero and Evidence receipt stay, as the guide now says."
+  "reason": "eggzWebApp PR 2785 changes one of the covered files, convex/xero/syncMutations.ts. The only change there is that getPublishContext, which reads an invoice or a quote before it is published to Xero, no longer returns one field about discount lines. This guide is about bills only. The sync of bills from Xero, the lines of a bill and its payments did not change, so every statement is still true."
 }

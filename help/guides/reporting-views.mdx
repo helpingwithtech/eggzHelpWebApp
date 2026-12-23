@@ -2,7 +2,7 @@
 title: "Understanding your three reporting views"
 description: "Switch your dashboard between Accrual, Cash, and Outstanding to see what you earned, what reached the bank, and what is still owed. Your data never changes."
 icon: "eye"
-version: 1
+version: 2
 created: 2026-07-08
 updated: 2026-12-23
 covers:
@@ -41,7 +41,7 @@ At the top of your dashboard, a button shows the view you're on. Click it to pic
 - **Cash:** based on payment date
 - **Outstanding:** invoiced and unpaid
 
-Switching changes every dashboard card at once, so the whole page tells one consistent story. On a phone, the list opens from the bottom of the screen.
+Switching changes Revenue, Monthly Spend and Expense Breakdown at once, so they tell one consistent story. Quote Pipeline doesn't change with the view. On a phone, the list opens from the bottom of the screen.
 
 <Note>This only changes how you see the dashboard. Your documents, your data and your business's accounting method aren't affected.</Note>
 
@@ -55,8 +55,6 @@ Your dashboard opens on your business's **Accounting method**, set in **Settings
 | **Accrual** | **Accrual** |
 
 A business that hasn't picked a method opens on **Cash**. If you've [pinned a view](#worth-knowing), yours opens on that instead.
-
-If you only see the documents you captured yourself, a Cash business opens on **Accrual** for you. Cash is worked out from the whole business's payments, which you don't see.
 
 ### A quick example
 
@@ -89,9 +87,8 @@ What's still owed **right now**. An invoice or bill shows up here once it's appr
 | **31–60 days** | One to two months past due |
 | **61–90 days** | Two to three months past due |
 | **90+ days** | More than three months past due |
-| **Undated** | Receipts with no transaction date — eggz can't age them, so they get their own column instead of a guess |
 
-**Receipts with no transaction date are still included here.** When you have any, the aging chart shows them as their own neutral **Undated** column (click it to see the documents behind it), and the Outstanding list tags each one **Undated** instead of a days-overdue band — eggz doesn't guess how overdue an undated receipt is. See [Receipts without a date](/help/guides/receipt-dates).
+Outstanding includes invoices and bills only. Receipts never show here (with or without a transaction date), because a receipt means the money is already paid.
 
 Outstanding always shows the **remaining amount**, not the original total. If a \$1,000 invoice has had \$300 paid, Outstanding shows the \$700 that's still owed.
 
@@ -142,9 +139,5 @@ Tap a chart to see its details in a tooltip — tap **Show More** inside the too
 
   <Accordion title="What does 'N with no due date' mean?">
     Some documents don't have a due date, so eggz can't work out how overdue they are. Rather than guess, it shows them as **Current** and tells you how many there are ("N with no due date") so nothing is hidden or mis-aged.
-  </Accordion>
-
-  <Accordion title="What's the difference between 'Undated' and 'N with no due date'?">
-    They're about different missing dates. **"N with no due date"** is the number of invoices or bills with no **due date** — eggz shows them as Current rather than guess how overdue they are. **Undated** is specific to receipts with no **transaction date** — eggz can't tell how overdue they are at all, so they get their own tag instead of a days-overdue band. Both are "eggz won't guess" behaviours, just for different missing fields — see [Receipts without a date](/help/guides/receipt-dates).
   </Accordion>
 </AccordionGroup>

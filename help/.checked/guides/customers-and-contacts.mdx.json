@@ -67,7 +67,7 @@
       "helpingwithtech/eggzWebApp:components/detail/EditableText.tsx": "15e2ddf1e31d20e92a94fdc09fef295f56bbe4cd841b359cdf490a4ef4834a69"
     },
     "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a670e3484f173717e340ccfeda3af7dad048c42baef5b3a2ce4018070e1655a9"
+      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a895758eb84e0c2649b3cb82e7456c21902c1de00b7ec9dc8d1edc4f2690263f"
     },
     "helpingwithtech/eggzWebApp:components/detail/RelatedDocuments.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/RelatedDocuments.tsx": "114c28d98176c2c0320af76e1ca9e06144a25a64f90bdc6421e935c019b4845f"
@@ -88,7 +88,7 @@
       "helpingwithtech/eggzWebApp:components/forms/CreateAccountForm.tsx": "73698b05f371ed5d052c8b271b88e7fc9763ec1af71711e4652624da0a98ce57"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": {
-      "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": "c7e50a51c4f460a2c1ef7621f5a1a4de00a058e708c9abf9e6f39df7f99d7b4a"
+      "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": "b63116dbfe6f377d7e6d77424f0dee0d9541b4ba712e6c755b45514ff571ce09"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": {
       "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": "6be5de1c250d6b0250c9d769a82c59a82823f9f1bc8f5a2fbdde57914d504bad"
@@ -149,5 +149,5 @@
     }
   },
   "doc": "f0f0005049452f65bee70653aa431178c51d425273a169ad35443a0cc99d03a8",
-  "reason": "Read against CreateQuoteForm.tsx at eggzWebApp pull request 2836 (#2830). That change is only about the tax and total Edit quote shows and saves. What this guide says of quotes stays true: New Quote opens the customer list with + Add New Customer, and the new record is picked on the quote after saving."
+  "reason": "Still right, read against eggzWebApp pull request 2788 merged with main at 96983f845 (#2662). In EntityTimeline.tsx it adds the labels Voided and Draft deleted for bills only, and the Activity on a customer's page lists only questions to eggheadz. In CreateBillForm.tsx it takes Voided out of the choices for a new bill's status, and this guide does not name those choices."
 }

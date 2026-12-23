@@ -2,7 +2,7 @@
 title: "How Xero receipts become expenses"
 description: "eggz turns each Xero receipt into an expense, or keeps it as proof of payment on a bill, so the same purchase is never included twice."
 icon: "link"
-version: 6
+version: 9
 created: 2026-07-08
 updated: 2026-12-24
 covers:
@@ -29,6 +29,9 @@ covers:
   - helpingwithtech/eggzWebApp:components/receipts/ReconciliationDialog.tsx
   - helpingwithtech/eggzWebApp:convex/lib/publishReceiptPlan.ts
   - helpingwithtech/eggzWebApp:convex/lib/publishAttachments.ts
+  - helpingwithtech/eggzWebApp:convex/lib/persistBills.ts
+  - helpingwithtech/eggzWebApp:components/receipts/ReceiptDateFix.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx
 ---
 Updated 24 Dec 2026.
 
@@ -154,12 +157,12 @@ The **Process** panel names the receipt's stage and explains it in a line:
 | Stage | What it means |
 |-------|---------------|
 | **Reading** | eggz is still reading the receipt — the details fill in automatically when it's done. |
-| **Not sent** | The document was stored but never reached the reader. The eggheadz have been notified. Press **Try again**. |
+| **Not sent** | The document was stored but never reached the reader, and the eggheadz have been notified. See [Not sent: send the receipt to the reader again](#not-sent-send-the-receipt-to-the-reader-again) below. |
 | **Waiting to read** | The reader is busy right now, so eggz reads the document again by itself. There is no button and nothing to do. |
-| **Needs a new copy** | eggz can't use this file. The panel says why and shows one button: **Upload a clearer copy** when eggz found no total, **Upload a smaller copy** when the file is too big, or **Upload it again** when eggz can't open the file (save it as a PDF or a photo first). |
-| **Couldn't read** | Something went wrong at eggz — the eggheadz have been notified and there is no button; contact support only if it's urgent. If someone set the receipt to Failed in the list, press **Try again**, check that the document is clear, or delete it and upload it again. |
-| **Out of documents** | Your workspace had no documents left when processing was attempted, so it's held. **Upgrade your plan** or buy a pack, then press **Try again**. |
-| **Needs review** | Something's missing before it can be recorded. A chip shows what: **No date**, **No amount**, **No supplier**, **No currency**, **No exchange rate** or **Items don't add up**. For **No date**, press **Add a date** at the top of the receipt page. For **No amount**, enter the total in the **Amount** column of the Receipts list on **Expenses** (the receipt page has no field for it). For **No supplier**, eggz has no field to enter a supplier on a receipt (not on the receipt page and not in the Receipts list). If the document shows the supplier's name but eggz did not read it, open the More actions menu (**⋯**), press **Delete receipt**, and upload a clearer copy. If the document shows no name and came from someone whose only role is Expenses, it needs its supplier before it goes for approval and cannot go to Xero before it is approved — delete the receipt and upload a copy that shows the supplier's name. If the document shows no name on any other receipt, leave the chip as it is — the receipt can still go to Xero, where the contact is **Unknown Merchant**, and you can change the contact in Xero. For **No currency**, pick the currency in the **Currency** list on the page. For **No exchange rate**, press **Edit rate** below the total at the top of the receipt page to open **Set exchange rate**, enter the rate or the amount in your own currency, and press **Save rate** (to undo it, open **Edit rate** again and press **Revert to daily rate**). For **Items don't add up**, a line may be missing or misread — check the items against the document, then press **Edit GST** beside **GST** on the receipt page (or **Set GST** when no GST is recorded), check the figure, and press **Save GST**. When the items do not add up, **Reconcile line items** opens — correct the amounts until **Remaining** shows zero, then press **Save**. (On the Receipts list, a missing date shows as a **Needs date** chip in the Transaction date column — see [Receipts without a date](/help/guides/receipt-dates).) |
+| **Needs a new copy** | eggz can't use this file — the panel says why and shows one upload button. See [Needs a new copy: upload a replacement file](#needs-a-new-copy-upload-a-replacement-file) below. |
+| **Couldn't read** | Something went wrong at eggz, or someone set the receipt to Failed in the list. See [Couldn't read: check the receipt or try again](#couldnt-read-check-the-receipt-or-try-again) below. |
+| **Out of documents** | Your workspace had no documents left when eggz tried to read this one, so it's held. See [Out of documents: add documents and try again](#out-of-documents-add-documents-and-try-again) below. |
+| **Needs review** | Something is missing before the receipt can be recorded. A chip shows what: [**No date**](#no-date-add-a-date), [**No amount**](#no-amount-enter-the-total), [**No supplier**](#no-supplier-replace-or-leave-the-receipt), [**No currency**](#no-currency-pick-the-currency), [**No exchange rate**](#no-exchange-rate-set-the-exchange-rate) or [**Items don't add up**](#items-dont-add-up-fix-gst-and-line-items). See [Fixing Needs review](#fixing-needs-review) below. |
 | **Needs a decision** | eggz needs you to choose how to record it: it's proof of payment for a bill, or its own expense. |
 | **Looks like a bill** | An invoice still to be paid. It isn't included until you record it. |
 | **Expense** | Recorded as its own expense. |
@@ -170,19 +173,165 @@ The **Process** panel names the receipt's stage and explains it in a line:
 | **Supplier statement** | The statement a supplier sends of your account with them. It lists invoices and isn't a new purchase, so it isn't included as spending. |
 | **Published to Xero** | Sent to Xero. |
 | **Waiting for approval** | The receipt came from someone whose only role is Expenses. An admin or accountant approves it before it can go to Xero. See [Approving receipts from the Expenses role](/help/guides/team-receipt-approval). |
-| **Sent back** | An approver sent it back — their reason is in the **Process** panel. Correct what the reason names: edit the amount in the **Amount** column of the Receipts list on **Expenses**, or edit **GST** on the receipt page. A saved change sends the receipt for approval again, as long as it still has its amount, its date and its supplier. |
+| **Sent back** | An approver sent the receipt back — their reason is in the **Process** panel. See [Sent back: fix what the approver asked for](#sent-back-fix-what-the-approver-asked-for) below. |
+
+#### Fixing Needs review
+
+A receipt can have more than one chip. While it has a chip, its stage is **Needs review**. When the last chip is gone, the badge shows the receipt's stage: **Expense**, **Needs a decision** or **Looks like a bill**.
+
+#### No date: add a date
+
+**Before you start:** Have the date on the document ready.
+
+1. On the receipt page, press **Add a date** at the top. The page goes to the **Needs date** section.
+2. If eggz found a bank payment that fits, press the button starting with **Use** — eggz sets that date at once. Otherwise, pick the day and press **Set date**. The message *"Date set — reports updated"* shows and the chip is gone.
+
+To change the date later, edit the **Transaction date** column of the Receipts list on **Expenses**. In that list, a missing date shows as a **Needs date** chip in the same column. See [Receipts without a date](/help/guides/receipt-dates).
+
+#### No amount: enter the total
+
+**Before you start:** Have the total printed on the document, GST included. The receipt page has no field for the total.
+
+1. Open **Expenses** and find the receipt in the Receipts list.
+2. Click its cell in the **Amount** column, type the total, and press **Enter**.
+   - If the receipt has one item, eggz changes the item and tax to match, and the confirmation message has an **Undo** button.
+   - If the receipt has two or more items that don't add up to the new total, **Reconcile line items** opens.
+3. If **Reconcile line items** opens, correct the amounts until **Remaining** shows zero and press **Save** (or press **Cancel** to save nothing).
+
+- **Invalid amount:** If you enter a value that isn't an amount, eggz refuses it with *"Enter a valid amount, like 47.99."* Type a valid amount and press **Enter** again.
+
+To change the total later, follow the same steps again. See [editing amounts](/help/guides/editing-amounts) for more.
+
+#### No supplier: replace or leave the receipt
+
+eggz has no field for a receipt's supplier, on the receipt page or in the Receipts list. What you do depends on the document and who captured it:
+
+- **The document shows the supplier's name, but eggz didn't read it:** Replace the document with a clearer copy.
+- **The document shows no name, and the receipt came from someone whose only role is Expenses:** It needs its supplier before it goes for approval, and it cannot go to Xero before it is approved. Replace the document with a copy that shows the supplier's name.
+- **The document shows no name, and the receipt came from anyone else:** Leave the chip as it is. The receipt can still go to Xero, where the contact is **Unknown Merchant**, and you can change the contact in Xero.
+
+To replace the document:
+
+**Before you start:** Have the clearer copy ready first — a deleted receipt cannot be brought back.
+
+1. On the receipt page, open the **More actions** menu (**⋯**) and press **Delete receipt**. The browser asks if you are sure and warns that the action cannot be undone.
+2. Confirm the deletion. eggz opens **Home**.
+3. Upload the new copy from **Home** (see [uploading documents](/help/guides/uploading-documents)). eggz reads it as a new receipt.
+
+#### No currency: pick the currency
+
+**Before you start:** Know the currency of the document.
+
+1. Open the receipt page and go to the **Process** panel.
+2. Pick the currency in the **Currency** list. eggz saves it at once with no Save button, and the chip and list disappear.
+
+- **Unreadable total:** If *"Enter a valid amount, like 47.99."* shows, the receipt's total isn't readable. Correct the total first (see [No amount: enter the total](#no-amount-enter-the-total) above), then pick the currency again.
+
+To change the currency later, click the cell in the **Currency** column of the Receipts list on **Expenses**, type the three-letter code, and press **Enter**.
+
+#### No exchange rate: set the exchange rate
+
+**Before you start:** Have the exchange rate, or the amount in your own currency.
+
+1. On the receipt page, press **Edit rate** below the total at the top. **Set exchange rate** opens.
+2. Choose **Enter rate** and type the rate, or choose **Enter amount** and type the amount in your own currency. A line in the window shows the result.
+3. Press **Save rate**. The message *"Exchange rate updated."* shows. The rate applies to this document only.
+
+To undo it, press **Edit rate** again and press **Revert to daily rate**.
+
+#### Items don't add up: fix GST and line items {#items-dont-add-up-fix-gst-and-line-items}
+
+**Before you start:** Have the document ready, because an item may be missing or misread.
+
+1. Compare the items on the receipt page with the document.
+2. In the **Process** panel, press **Edit GST** beside **GST** (or **Set GST** when no GST is recorded).
+3. Check the figure in **GST amount** and press **Save GST**. If the items don't add up with it, **Reconcile line items** opens.
+4. In **Reconcile line items**, correct the amounts until **Remaining** shows zero and press **Save** (or press **Cancel** to save nothing). The message *"Receipt total and lines saved."* shows.
+
+To change it later, follow the same steps again.
+
+#### Not sent: send the receipt to the reader again
+
+**Before you start:** Open the receipt page for the receipt showing **Not sent**. The document was stored but never reached the reader, and the eggheadz have been notified.
+
+1. In the **Process** panel, press **Try again**. The stage changes to **Reading**.
+
+- **If it doesn't work:** A message says the eggheadz are looking into it. Contact support if it is urgent.
+
+#### Needs a new copy: upload a replacement file
+
+The **Process** panel says why eggz can't use the file and shows one button: **Upload a clearer copy** when eggz found no total, **Upload a smaller copy** when the file is too big, or **Upload it again** when eggz can't open the file.
+
+**Before you start:** Have the new copy ready. If eggz couldn't open the file, save it as a PDF or a photo first.
+
+1. In the **Process** panel on the receipt page, press the upload button shown. The Receipts list on **Expenses** opens with the upload area at the top.
+2. Upload the new copy there.
+
+The old document stays in eggz until you delete it: open its receipt page, open the **More actions** menu (**⋯**), and press **Delete receipt**. A deleted receipt cannot be brought back.
+
+#### Couldn't read: check the receipt or try again {#couldnt-read-check-the-receipt-or-try-again}
+
+There are two cases:
+
+- **No button in the Process panel:** Something went wrong at eggz. The eggheadz have been notified and will send the document again, so there is nothing to press; contact support only if it is urgent.
+- **A Try again button in the Process panel:** Someone set the receipt to Failed in the list.
+
+When **Try again** is shown:
+
+If the document is clear:
+
+**Before you start:** Check that the document on the receipt page is clear.
+
+1. In the **Process** panel, press **Try again**. The stage changes to **Reading**.
+
+If the document isn't clear, replace it:
+
+**Before you start:** Have the clearer copy ready first — a deleted receipt cannot be brought back.
+
+1. On the receipt page, open the **More actions** menu (**⋯**) and press **Delete receipt**. The browser asks if you are sure and warns that the action cannot be undone.
+2. Confirm the deletion. eggz opens **Home**.
+3. Upload the new copy from **Home** (see [uploading documents](/help/guides/uploading-documents)). eggz reads it as a new receipt.
+
+#### Out of documents: add documents and try again
+
+**Before you start:** You need a bigger plan or a document pack. Only someone with the **Manage Billing** permission can buy a pack (see [document packs](/help/guides/uploading-documents#document-packs)).
+
+1. In the **Process** panel on the receipt page, press **Upgrade your plan**. **Settings > Billing** opens.
+2. Upgrade your plan or buy a document pack.
+3. Go back to the receipt page and press **Try again** in the **Process** panel. eggz reads the document, which uses one document of your plan.
+
+#### Sent back: fix what the approver asked for
+
+**Before you start:** Open the receipt page and read the approver's reason in the **Process** panel.
+
+1. Correct what the reason names:
+   - **Amount:** Edit the **Amount** column of the Receipts list on **Expenses**.
+   - **Date:** Edit the **Transaction date** column of the Receipts list on **Expenses**.
+   - **GST:** Press **Edit GST** on the receipt page and save the updated figure.
+2. Save the change. As long as the receipt still has its amount, its date and its supplier, it goes for approval again and its stage changes to **Waiting for approval**.
+
+See [Approving receipts from the Expenses role](/help/guides/team-receipt-approval) for more.
 
 ### The one next step
 
 The button at the top of the page matches the stage:
 
-- **Needs a decision → Resolve.** Opens a short menu: **Attach as proof of payment…** or **Create expense**.
+- **Needs a decision → Resolve.** Opens a short menu: **Attach as proof of payment…** (see [Attaching proof of payment to a bill](#attaching-proof-of-payment-to-a-bill)) or **Create expense** (see [Record a receipt as its own expense](#record-a-receipt-as-its-own-expense)).
 - **Needs review (no date) → Add a date.** Jumps to the date fix on the same page — see [Receipts without a date](/help/guides/receipt-dates).
 - **Looks like a bill →** no top button — its two buttons are in the **Record it** box (see *Looks like a bill* on this page).
 - **Recorded as a bill / Proof of payment → View bill.** Opens the bill eggz made from the document, or the bill the receipt pays.
 - **Published to Xero → View bill** (only when the receipt is linked to a bill in eggz). A receipt that went to Xero as a Spend money transaction has no top button.
 - **Expense →** no top button — publishing is its own **Publish to Xero** step further down the page, so it never competes for the same slot. The panel says *"Publish it to Xero below when you're ready."*
 - **When reading failed →** no top button — when there is a button for the stage, it is in the **Process** panel.
+
+#### Record a receipt as its own expense
+
+**Before you start:** You need a receipt in the **Needs a decision** stage, because only this stage has the **Resolve** button. If the receipt has any chips, its stage is **Needs review** — fix its chips first.
+
+1. Open the receipt page and press **Resolve** at the top. A short menu opens.
+2. Press **Create expense**. The message *"Recorded as an expense."* shows, the stage changes to **Expense**, and the receipt is included as its own expense.
+
+**Undo or change it:** No button puts the receipt straight back in **Needs a decision**. If it is really a bill, use **This is actually a bill** (see **This is actually a bill** on this page). To attach it to a bill as proof of payment after all, press **This is actually a bill** (which makes a draft bill), then take the receipt off that bill with **Separate from bill** (see **Separating from a bill** on this page). The stage returns to **Needs a decision**, and the draft bill stays until you delete it on its bill page.
 
 ### Attaching proof of payment to a bill
 
@@ -247,17 +396,18 @@ Use **Separate from bill** to take a receipt off a bill when it is on the wrong 
 What happens to the bill:
 
 - **Nothing is deleted:** The bill stays in eggz unchanged, with its amount and its payments, even if eggz made that bill from this document.
-- **Avoid counting a purchase twice:** If eggz made the bill from this document and you then record the receipt as its own expense, the receipt's payment leaves the bill, but the bill itself stays. Delete or void that bill so the purchase isn't included twice.
+- **Avoid counting a purchase twice:** If eggz made the bill from this document and you then record the receipt as its own expense, the receipt's payment leaves the bill, but the bill itself stays. Delete or void that bill so the purchase isn't included twice: open the bill page, open its **More actions** menu (**⋯**), and choose **Delete draft** for a draft bill (see [Delete a draft bill](/help/guides/bill-page#delete-a-draft-bill)) or **Void** for an approved bill (see [Void a bill](/help/guides/bill-page#void-a-bill)). Only one of the two appears at a time, only a role that can approve bills sees them, and neither can be undone.
 - **Delete receipt is different:** **Delete receipt** lives in the same **More actions** (**⋯**) menu. It deletes the receipt and is not a way to separate it.
 
 ## You always have the final say
 
-eggz classifies every document for you, but its classification is a starting point, not a verdict. The **Change how this is recorded** section of the receipt page (headed **Record it** when the stage is **Looks like a bill**) lets you override it, and eggz asks rather than blocks, with four limits:
+eggz classifies every document for you, but its classification is a starting point, not a verdict. The **Change how this is recorded** section of the receipt page (headed **Record it** when the stage is **Looks like a bill**) lets you override it, and eggz asks rather than blocks, with five limits:
 
 - A receipt with no readable total can't become a bill until you enter its printed total.
 - A statement can never become a bill, because it lists invoices and payments that would be included twice. Send eggz each invoice on it instead.
 - A receipt that is already in Xero, or combined with another document as its supporting document, has no buttons in **Change how this is recorded** or **Record it**.
 - A receipt that is proof of payment on a bill has no buttons in **Change how this is recorded** until you take it off that bill with **Separate from bill**.
+- A receipt with no currency (shown by the **No currency** chip) can't become a bill yet. **Record as a bill** and **This is actually a bill** still show on it, but pressing either makes no bill — the message says only that the bill was not made and that the eggheadz have been notified, without naming the currency. Pick the currency in the **Currency** list in the **Process** panel on the receipt page, then press the button again.
 
 Where a change has a real accounting consequence, an orange note explains it first; you can still proceed.
 
@@ -265,23 +415,24 @@ Where a change has a real accounting consequence, an orange note explains it fir
 
 When eggz reads an invoice that's still to be paid, the receipt's stage is **Looks like a bill** and the page leads with two choices. Until you press one of them in the **Record it** box, the document is not included anywhere.
 
-Before you record it as a bill, make sure the document has a readable total.
+Before you record it as a bill, make sure the document has a readable total (entered in the **Amount** column of the Receipts list on **Expenses**) and a currency (picked in the **Currency** list in the **Process** panel).
 
 1. Open the receipt page and find the **Record it** box.
 2. Choose one of the two buttons:
-   - **Record as a bill** makes a draft bill from it for you to approve. If an orange note appears first, click **Create the bill anyway** to proceed, or **Don't make the bill** to close the note and change nothing.
-   - **It's already paid** records it as its own expense.
+   - **Record as a bill** makes a draft bill from it for you to approve. If an orange note appears first, nothing is made yet — click **Create the bill anyway** to make the draft bill, or **Don't make the bill** to close the note and change nothing. Once the bill is made, the message *"Recorded as a bill."* shows, the stage changes to **Recorded as a bill**, and **View bill** appears at the top of the page.
+   - **It's already paid** records it as its own expense. The message *"Recorded as an expense."* shows and the stage changes to **Expense**.
 
-There is no third button to leave the document out. **Don't make the bill** appears only after you click **Record as a bill**, and only when an orange note comes first.
+There is no third button to leave the document out. **Don't make the bill** appears only after you click **Record as a bill**, and only when an orange note comes first. **It's already paid** has no Undo button — if the document is really a bill, use **This is actually a bill** on the same page.
 
 ### This is actually a bill
 
-Sometimes what eggz recorded as an expense is really a bill: money you still owe, not money already spent. Before you start, make sure the receipt has a readable total and is not a statement, already in Xero, or linked as a supporting document.
+Sometimes what eggz recorded as an expense is really a bill: money you still owe, not money already spent. Before you start, make sure the receipt has a readable total (entered in the **Amount** column of the Receipts list on **Expenses**) and a currency (picked in the **Currency** list in the **Process** panel), and is not a statement, already in Xero, or linked as a supporting document.
 
 1. Open the receipt page for an expense or a receipt that needs a decision, and go to **Change how this is recorded**.
 2. Click **This is actually a bill**.
+3. If an orange note appears, nothing is made yet — click **Create the bill anyway** to make the draft bill, or **Keep as expense** to close the note and change nothing (a receipt in **Needs a decision** stays in **Needs a decision**).
 
-eggz makes a draft bill from the receipt, keeps the receipt with that bill, and shows **Recorded as a bill**. The draft bill is not in your bills to pay until you [approve the bill](/help/guides/expenses#approve-a-captured-bill). When the document is an invoice still to be paid, the approved bill is a bill to pay. When the document is a receipt that was already paid, the bill holds that payment, so the approved bill is a paid bill and is never a bill to pay.
+eggz makes a draft bill from the receipt, keeps the receipt with that bill, shows the message *"Recorded as a bill."*, changes the stage to **Recorded as a bill**, and shows **View bill** at the top of the page. The draft bill is not in your bills to pay until you [approve the bill](/help/guides/expenses#approve-a-captured-bill). When the document is an invoice still to be paid, the approved bill is a bill to pay. When the document is a receipt that was already paid, the bill holds that payment, so the approved bill is a paid bill and is never a bill to pay.
 
 If a matching bill already exists, an orange note headed **"This purchase may already be a bill"** warns that a second bill would include the same purchase twice. If the document itself looks like proof the payment was made, a note headed **"This looks like proof of payment"** points out that turning it into an unpaid bill may misstate what's outstanding. Either way the choice stays yours: **Create the bill anyway** or **Keep as expense**. In the **Looks like a bill** stage, the second button is **Don't make the bill**.
 
@@ -292,11 +443,13 @@ If a matching bill already exists, an orange note headed **"This purchase may al
 **Before you start:** The bill must still be a draft or be voided, and the receipt must still be on that bill. Once the bill is approved, or after you use **Separate from bill**, the Undo button is gone.
 
 1. Open the receipt page and go to **Change how this is recorded**.
-2. Click the Undo button:
-   - On a receipt that was an expense, click **Undo — restore as its own expense**. The receipt goes back to being an expense and a message confirms it.
+2. Click the Undo button (its name depends on the stage the receipt had when it was recorded as a bill):
+   - On a receipt that was in **Expense** or **Needs a decision**, click **Undo — restore as its own expense**. The receipt becomes an expense and a message confirms it — a receipt that was in **Needs a decision** does not go back to **Needs a decision**.
    - On a document that was in the **Looks like a bill** stage, click **Undo: don't record it as a bill**. The document goes back to **Looks like a bill** and isn't included until you record it.
 
-Undo deletes the draft bill. If the bill you created has since had activity, such as a payment, eggz keeps the bill and tells you so. The receipt still leaves that bill.
+To choose again for a receipt that was in **Needs a decision**, use **Separate from bill** instead of Undo. The stage returns to **Needs a decision**, and the draft bill stays until you delete it (see **Separating from a bill** on this page).
+
+Undo deletes a draft bill that has had no other activity. A voided bill stays, and if the bill you created has since had activity, such as a payment, eggz keeps the bill and tells you so. The receipt still leaves that bill.
 
 - **Couldn't undo the change:** If the bill was approved in another tab before you clicked Undo, eggz shows *"Couldn't undo the change."* Refresh the page to see its current state.
 
@@ -352,7 +505,7 @@ The card updates to **Published to Xero**, showing what was sent and when. A rec
 - **No expense account set:** If an item has no category mapped to a Xero account and no default account is set, eggz refuses to publish and says no expense account is set. Pick an account in **Expense account (optional)** in the dialog (used for every item), or set a default under **Settings > Integrations** in **Account Mappings**, then publish again.
 - **Xero not connected or expired:** The card shows **Connect Xero** or **Reconnect Xero**, which opens **Settings > Integrations** so you can connect Xero.
 - **No bank account listed:** A bank account archived in Xero isn't listed. When no account is in the list at all, sync your Xero accounts first, then try again.
-- **Payment changed on the bill in eggz:** eggz won't send a receipt recorded as a bill if someone recorded a payment on that bill in eggz or took the receipt's payment off it.
+- **Payment changed on the bill in eggz:** eggz won't send a receipt recorded as a bill if someone recorded a payment on that bill in eggz or took the receipt's payment off it. If someone recorded a payment on that bill in eggz, remove that payment on the bill page (see [Remove a payment from a bill](/help/guides/bill-page#remove-a-payment-from-a-bill)), then publish the receipt again. If the receipt's own payment was taken off the bill, eggz can no longer send this receipt to Xero — add the purchase in Xero by hand.
 - **Combined with a main document:** A combined document doesn't publish on its own. Publish the main document instead and both files go to Xero with it.
 - **Bill created, payment refused:** If Xero creates the bill but refuses the payment, eggz shows Xero's reason and won't resend the bill. Match the bill to your bank feed in Xero to record the payment.
 - **File didn't attach in Xero:** The bill or transaction is still in Xero, and eggz says which file is missing. eggz won't send the file again and the receipt can't be published again — add the file by hand to that bill or transaction in Xero.

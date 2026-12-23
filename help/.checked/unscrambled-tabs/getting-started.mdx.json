@@ -40,9 +40,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "58f2bb90fd5cd6ecc25cfaae142ac99a45b1bf3c75472da4f63c1e78ba9f056b"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "614683fd44938b1413868f871ad9b3cf3b3a9b1c3b7b95d4ced4ca8ba56599e4"
     }
   },
   "doc": "04b0af3504255b452cd489034e1afa8a8e9bab3eeedf38e6f73db2e3436416b6",
-  "reason": "Read against eggzChromeExtension PR 1007 at 5f762e94: the small card that follows the cursor still says what letting go does. It hides that line only over a drop place for the ask bar, and no screen has that drop place yet. The steps to move, copy and undo work as before."
+  "reason": "Read against eggzChromeExtension PR 1086 at d8a7b47b: the PR adds questions and a line about chosen tabs to the chat, and nothing else. The welcome steps, sign-in and the steps to move, copy and undo work as before. No screen lets a person choose tabs for a question before issue 868."
 }

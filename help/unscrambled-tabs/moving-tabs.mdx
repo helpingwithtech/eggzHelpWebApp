@@ -3,9 +3,9 @@ title: "Moving tabs into workspaces"
 description: "Drag a tab into a workspace to move or copy it, or use its Move menu, with 10 seconds to undo the move or copy"
 icon: "arrow-right-arrow-left"
 keywords: ['drag and drop', 'move tab', 'copy tab', 'undo', 'option key', 'alt key']
-version: 14
+version: 19
 created: 2026-08-01
-updated: 2026-12-21
+updated: 2026-12-23
 covers:
   - helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx
   - helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx
@@ -23,8 +23,10 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
   - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
   - helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/eggheadz/TabPlanCard.jsx
+  - helpingwithtech/eggzChromeExtension:src/lib/tabPlan.js
 ---
-Updated 21 Dec 2026.
+Updated 23 Dec 2026.
 
 The supplier price list you opened this morning belongs with Marchmont Cafe, not with the job you are actually doing. Dragging is how it gets there.
 
@@ -152,3 +154,5 @@ On the dashboard, press **⌘K** (**Ctrl+K**), type *move*, and choose **Move ta
 To keep the page as a task instead, choose **eggz Tab Manager & Bill Capture → Save as a task**. The tab stays open.
 
 To copy or move the tab you are on, use the **Copy or move tab to workspace** shortcut (**⌥D** on a Mac, **Alt+D** on Windows and Linux). It opens a menu with **Move tab to workspace…** and **Copy tab to workspace…** for that tab. Choose an option and pick a workspace. Copy keeps the tab open. Move closes it here. Both show **Undo** for 10 seconds. Or press **⌘K** and type *save*.
+
+You can also select tabs in **Open Tabs** and click **Ask**. For a whole tab group, open the group's **⋯** menu and click **Ask about this group**, or drag the group's heading onto the ask bar. Then ask eggheadz to move them to a workspace. eggheadz answers with a card titled **Plan for these tabs**. Nothing moves until you click the gold button on the card. The tabs leave this window and go to the workspace as a tab group. A group keeps its name and colour only when you choose the whole group in one of those two ways. The card's **Undo** button does not run out after ten seconds. It goes away when Chrome restarts, when the extension is updated or reloaded, and when eggheadz gives a newer plan in the same chat. See [eggheadz knows about these tabs too](/help/unscrambled-tabs/open-tabs#eggheadz-knows-about-these-tabs-too) for the steps.

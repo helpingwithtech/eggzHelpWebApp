@@ -2,7 +2,7 @@
 title: "How Xero receipts become expenses"
 description: "eggz turns each Xero receipt into an expense, or keeps it as proof of payment on a bill, so the same purchase is never included twice."
 icon: "link"
-version: 15
+version: 17
 created: 2026-07-08
 updated: 2026-12-24
 covers:
@@ -217,10 +217,11 @@ To change the date later, edit the **Transaction date** column of the Receipts l
 3. If **Reconcile line items** opens, correct the amounts until **Remaining** shows zero and press **Save** (or press **Cancel** to save nothing).
 
 - **Invalid amount:** If you enter a value that isn't an amount, eggz refuses it with *"Enter a valid amount, like 47.99."* Type a valid amount and press **Enter** again.
-- **Total is less than the saved GST:** On a receipt with no items, or one whose items already add up to the new total, if the total you type is less than the GST already saved on the receipt, eggz refuses it and saves nothing. A message on the Receipts list shows the GST and total figures, says that the total already includes the GST and that one of the two is wrong, and asks you to check both on the document.
-  - If the total you typed is wrong, type the correct total in the same cell and press **Enter**.
-  - If the GST is wrong and the receipt already has a total, correct the GST on the receipt page with **Edit GST** (see [Set or change the GST](#set-or-change-the-gst) on this page), and then type the new total again.
-  - If the GST is wrong and the receipt has no total yet, eggz does not save a new GST on an expense before the receipt has a total. For a receipt with no items, first type a total that is as high as the saved GST or higher and press **Enter**, then correct the GST on the receipt page with **Edit GST**, and then type the correct total and press **Enter**.
+- **Total is less than the saved GST:** If the total you type is lower than the GST saved on the receipt, eggz can refuse it and save nothing. A message on the Receipts list shows both figures and asks you to check both on the document.
+  - **Wrong total:** Type the correct total in the same cell and press **Enter**.
+  - **Wrong GST:** Type a temporary total in the same cell — higher than the saved GST and all item amounts added together — and press **Enter**. If **Reconcile line items** does not open, open the receipt page, press **Edit GST**, type the correct GST, and press **Save GST** (see [Set or change the GST](#set-or-change-the-gst)).
+    - When **Reconcile line items** opens, match **New total**, **Tax**, and each item amount (without GST) to the document until **Remaining** shows zero, then press **Save**; you are done. Items plus **Tax** make **New total**, so item amounts that include GST will not bring **Remaining** to zero.
+    - If **Reconcile line items** does not open after **Save GST**, type the correct total in the **Amount** cell on the Receipts list and press **Enter**.
 
 To correct a total you entered wrong, or to change the total later, follow the same steps again. When a receipt already has a total and eggz changes its one item to match a new total, the message includes an **Undo** button, which brings the earlier figures back only when the earlier total was readable and the earlier figures added up. Changes made in **Reconcile line items** have no **Undo** button. See [editing amounts](/help/guides/editing-amounts) for more.
 
@@ -342,7 +343,7 @@ The button at the top of the page matches the stage:
 - **Needs review (no date) → Add a date.** Jumps to the date fix on the same page — see [Receipts without a date](/help/guides/receipt-dates).
 - **Looks like a bill →** no top button — its two buttons are in the **Record it** box (see *Looks like a bill* on this page).
 - **Recorded as a bill / Proof of payment → View bill.** Opens the bill eggz made from the document, or the bill the receipt pays.
-- **Published to Xero → View bill** (only when the receipt is linked to a bill in eggz). A receipt that went to Xero as a Spend money transaction has no top button until you record it as a bill in eggz with **This is actually a bill**. It is then linked to that bill, its stage stays **Published to Xero**, and **View bill** is at the top.
+- **Published to Xero → View bill** (only when the receipt is linked to a bill in eggz, however it went to Xero). A receipt that is not linked to a bill has no top button; if it went to Xero as a Spend money transaction, you can record it as a bill in eggz with **This is actually a bill**. It is then linked to that bill, its stage stays **Published to Xero**, and **View bill** is at the top.
 - **Expense →** no top button — publishing is its own **Publish to Xero** step further down the page, so it never competes for the same slot. The panel says *"Publish it to Xero below when you're ready."*
 - **When reading failed →** no top button — when there is a button for the stage, it is in the **Process** panel.
 

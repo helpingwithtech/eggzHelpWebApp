@@ -1,6 +1,6 @@
 ---
 title: Check and approve a bill
-version: 3
+version: 4
 created: 2026-12-23
 updated: 2026-12-23
 covers:
@@ -19,13 +19,15 @@ covers:
   - helpingwithtech/eggzWebApp:lib/money/rateOverride.ts
   - helpingwithtech/eggzWebApp:convex/bills.ts
   - helpingwithtech/eggzWebApp:convex/lib/billApprove.ts
+  - helpingwithtech/eggzWebApp:convex/lib/persistBills.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billLines.ts
 description: "Check a bill's details, approve it, see what's paid and owed, set an exchange rate on an approved or paid bill, and fix problems."
 ---
 Updated 23 Dec 2026.
 
 This guide is for anyone who looks after bills in eggz. Use it to open a bill, check its details and lines, see the document behind it, approve it, see what is paid and owed, set an exchange rate on an approved or paid bill, or get past a problem on the bill page.
 
-A bill page shows one bill's details, its payments, and links to its supplier and any evidence receipt. Bills reach eggz in five ways: from Xero, from **New Bill** (see [Expenses](/help/guides/expenses)), from a receipt recorded as a bill (see [How receipts become expenses and bills](/help/guides/receipts-and-bills)), from eggz inside ChatGPT or Claude (see [ChatGPT and Claude](/help/guides/ai-bill-capture)), or from an automation that drafts a bill from a receipt. A bill made inside ChatGPT or Claude, or by an automation, starts as a **DRAFT** and needs **Approve**. This page has no button to change, void, or delete a bill, or to record a payment on it.
+A bill page shows one bill's details, its payments, and links to its supplier and any evidence receipt. Bills reach eggz in five ways: from Xero, from **New Bill** (see [Expenses](/help/guides/expenses)), from a receipt recorded as a bill (see [How receipts become expenses and bills](/help/guides/receipts-and-bills)), from eggz inside ChatGPT or Claude (see [ChatGPT and Claude](/help/guides/ai-bill-capture)), or from an automation that drafts a bill from a receipt. A bill recorded from a receipt, made inside ChatGPT or Claude, or drafted by an automation starts as a **DRAFT**. A bill from **New Bill** starts as a **DRAFT** too, unless you pick another status. Any bill eggz made that is still a **DRAFT** needs **Approve**. This page has no button to change, void, or delete a bill, or to record a payment on it.
 
 ## Open a bill
 
@@ -44,7 +46,7 @@ Before you start: Open the bill you want to check.
 On a computer, the place of the document is on the left and shows **No document attached**, and the details sit on the right. On a phone, there are two tabs, **Details** and **View document** (which shows **No document attached**), and the main button of the page sits in a bar at the bottom of the screen.
 
 1. Check the **Bill Details** card for **Contact**, **Bill Number**, **Reference**, **Date**, and **Due Date**. Any detail eggz does not have shows two short dashes (--).
-2. Check the **Line Items** card for **Description**, **Qty**, **Unit Price**, and **Amount**. A bill with no lines in eggz does not show this card. A bill from Xero never shows **Line Items** in eggz, even when it has lines in Xero; click **Open in Xero** to see its lines.
+2. Check the **Line Items** card for **Description**, **Qty**, **Unit Price**, and **Amount**. A bill with no lines in eggz does not show this card. A bill that first came to eggz from Xero has no lines in eggz, so click **Open in Xero** to see its lines. A bill recorded from a receipt in eggz and then published to Xero keeps its lines and shows both **Line Items** and **Open in Xero**.
 3. Check the **Financial** card for **Sub Total**, **Tax**, **Total**, **Amount Due**, and **Amount Paid**. Any figure eggz does not have shows two short dashes (--).
 4. Scroll to the end of the details to see where the bill came from. A bill from Xero shows **Sync Information** with **Last Updated (Xero)**. Any other bill shows **Source** with **Manually captured**.
 
@@ -54,12 +56,22 @@ When eggz knows the supplier, click the **Supplier** card to open that supplier'
 
 Before you start: Open the bill. Every bill page shows **No document attached**, so you cannot view or download a file directly on this page.
 
-If the bill was made from a receipt:
+A bill from **New Bill**, or from ChatGPT or Claude, has no document in eggz unless a receipt is attached to it.
+
+If a receipt is linked to the bill (recorded as this bill from the receipt page, attached to this bill, or published to Xero as this bill):
 
 1. Find the **Evidence receipt** card on the bill page.
 2. Click **Evidence receipt**. The receipt page opens with the document.
 
 To return to the bill, use your browser's Back button.
+
+If an automation drafted the bill from a receipt, the bill page has no **Evidence receipt** card and no link to the receipt. Find the receipt on the **Receipts** tab instead:
+
+1. Click **Back to Bills**. The **Bills** tab on the expenses page opens.
+2. Click the **Receipts** tab. Your list of receipts appears.
+3. Click the receipt with the same supplier and total as the bill. The receipt page opens with the document.
+
+To return to the bill, click **Expenses**, click the **Bills** tab, and click the bill again.
 
 If the bill is from Xero:
 
@@ -154,8 +166,12 @@ To ask about something else, click the **×** on the chip to remove the bill.
 
 ### The page shows **No document attached**, or **Line Items** is missing
 
-- **No document attached**: Bill pages do not hold files today. For a bill made from a receipt, click **Evidence receipt** to see the document on the receipt. For a bill from Xero, click **Open in Xero**.
-- **No Line Items card**: Bills with no lines in eggz, and all bills from Xero, do not show **Line Items**. For a bill from Xero, click **Open in Xero** to see its lines.
+- **No document attached**: Bill pages do not hold files today.
+  - If a receipt is linked to the bill (recorded as this bill from the receipt page, attached to this bill, or published to Xero as this bill), click **Evidence receipt** to see the document on the receipt.
+  - If an automation drafted the bill from a receipt, there is no **Evidence receipt** card on this page. Click **Back to Bills**, click the **Receipts** tab, and open the receipt with the same supplier and total.
+  - If the bill came from **New Bill** or from ChatGPT or Claude, it has no document in eggz unless a receipt is attached to it.
+  - If the bill is from Xero, click **Open in Xero**.
+- **No Line Items card**: A bill with no lines in eggz, including a bill that first came to eggz from Xero, does not show **Line Items**. Click **Open in Xero** to see its lines in Xero. (A bill recorded from a receipt in eggz and then published to Xero keeps its lines and shows **Line Items**.)
 
 ### **This bill is already approved. It's in Bills you need to pay.**
 

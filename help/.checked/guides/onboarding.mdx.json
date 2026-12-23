@@ -136,7 +136,7 @@
       "helpingwithtech/eggzWebApp:convex/welcomeStates.ts": "25ddf4115ddc26e0281ec383418bb9f5ed6f83dbe4bcd90330986a47acea9388"
     },
     "helpingwithtech/eggzWebApp:convex/xero/publishReceiptCore.ts": {
-      "helpingwithtech/eggzWebApp:convex/xero/publishReceiptCore.ts": "35b0b522b2467c3e59a17c9b236a2f26898b9066f18436559247dde439266055"
+      "helpingwithtech/eggzWebApp:convex/xero/publishReceiptCore.ts": "426b7413b7fe92c65651b7dd27442c75c12b0df4a6d18de523919d0b76302855"
     },
     "helpingwithtech/eggzWebApp:lib/auth/namePrompt.ts": {
       "helpingwithtech/eggzWebApp:lib/auth/namePrompt.ts": "d2146898d82058c220609aa6f972c15544643a0057c4011a35cfe32f9df20337"
@@ -167,5 +167,5 @@
     }
   },
   "doc": "d43bd74a6fbae977738f8d8c178c7b29fc9bf2ef65914ce1570009d65212e193",
-  "reason": "Still right for eggzWebApp pull request 2742, read against its commit 8a27aa3cb063d940a3e506f99e921c21b8d53aac. That pull request changes only the words a person sees when the tax they type on a receipt is above its total, and refuses it on more ways to save. This guide gives no message for that case. What it says about the receipt page does not change: set the tax there, enter 0 if the document has none, correct the tax, and the lines, tax and total must match before the publish to Xero."
+  "reason": "Version 20 is still right, read against eggzWebApp pull request 2788 merged with main at 404d0d7f7 (#2662). publishReceiptCore.ts has one new refusal, for a receipt recorded as a bill that holds a payment a person recorded in eggz. The welcome's publish steps, results and errors do not change, and the bill page guide has that refusal and its way out."
 }

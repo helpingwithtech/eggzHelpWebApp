@@ -64,7 +64,7 @@
       "helpingwithtech/eggzWebApp:convex/lib/outstandingPredicate.ts": "0fcb54b99902d0fe624f74b83f23ce4669c4e3d9a24290362771ffad65e2c158"
     },
     "helpingwithtech/eggzWebApp:convex/lib/periodLedger.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/periodLedger.ts": "44c8e2c524a1c7da03e5ddbde9fb367754773afca78b5399af40b4f6c2bfe775"
+      "helpingwithtech/eggzWebApp:convex/lib/periodLedger.ts": "efe19e489b0f44e9667ecfea589ca718eb84496dc750a4a3ac2b00db501dc3ec"
     },
     "helpingwithtech/eggzWebApp:convex/lib/pipelineQuotes.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/pipelineQuotes.ts": "00981a49b37c5553d10fcbf83fb49b3b49f4ca9b9812091c51f7dc6d19cea437"
@@ -73,12 +73,12 @@
       "helpingwithtech/eggzWebApp:convex/lib/reportingBasis.ts": "80124d992c90461a4ef8637a67795f6711386fb23359b3c8a916108274471cd9"
     },
     "helpingwithtech/eggzWebApp:convex/lib/spendByCategory.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/spendByCategory.ts": "083a7912df4605127357e39d997563ba8f1b5a997d17837a9f3b514b213ce4a9"
+      "helpingwithtech/eggzWebApp:convex/lib/spendByCategory.ts": "f946eb7653730464e46588d86d63c36fa057aedd6f8efb2f53804a8250d17107"
     },
     "helpingwithtech/eggzWebApp:lib/reporting/basisLabels.ts": {
       "helpingwithtech/eggzWebApp:lib/reporting/basisLabels.ts": "0d1ee4f46361fa5bb7903d3df865a028f290910218c47f7d9d6232ae898fc672"
     }
   },
   "doc": "7a7af6e48a0f3d6ebd23ffccc6db8ac1866ccdc3102b939382bdd702a7b09644",
-  "reason": "Read against eggzWebApp pull request 2821, which holds pull request 2823, merged with main at 8394ce847. The Quote Pipeline card takes no reporting view and shows the total of every open quote (getPipelineSummary, openQuoteRows). Outstanding leaves every receipt out (isOutstandingPayable), so it holds invoices and bills only."
+  "reason": "Version 3 is still right, read against eggzWebApp pull request 2788 merged with main at 404d0d7f7 (#2662). Cash still counts a payment in the month of its date and leaves out a receipt with no date, now also when that receipt was recorded as a bill. Accrual counts approved bills only, a voided bill leaves both what is owed and Accrual, and Outstanding does not change."
 }

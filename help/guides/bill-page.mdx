@@ -1,6 +1,6 @@
 ---
 title: Check and approve a bill
-version: 13
+version: 15
 created: 2026-12-23
 updated: 2026-12-24
 covers:
@@ -38,6 +38,8 @@ covers:
   - helpingwithtech/eggzWebApp:convex/lib/recordPayment.ts
   - helpingwithtech/eggzWebApp:convex/lib/payments.ts
   - helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billPaper.ts
+  - helpingwithtech/eggzWebApp:convex/lib/receiptBillPublish.ts
 description: "Check a bill's details, approve it, record or remove a payment, void it, delete a draft, see what's paid and owed, set an exchange rate on an approved or paid bill, and fix problems."
 ---
 Updated 24 Dec 2026.
@@ -60,7 +62,7 @@ To go back to the list, click **Back to Bills**.
 
 Before you start: Open the bill you want to check.
 
-On a computer, the document sits on the left and the details sit on the right. On a phone, there are two tabs, **Details** and **View document**, and the main button of the page sits in a bar at the bottom of the screen. A bill made from a receipt (recorded from the receipt page, or published to Xero from a receipt) shows that receipt's file; a bill with no document shows **No document attached** in that same place (see **See the document behind a bill** below).
+On a computer, the document sits on the left and the details sit on the right. On a phone, there are two tabs, **Details** and **View document**, and the main button of the page sits in a bar at the bottom of the screen. When there is no document to show, that same place shows **No document attached** (see **See the document behind a bill** below).
 
 1. Check the **Bill Details** card for **Contact**, **Bill Number**, **Reference**, **Date**, and **Due Date**. Any detail eggz does not have shows two short dashes (--).
 2. Check the **Line Items** card for **Description**, **Qty**, **Unit Price**, and **Amount**. A bill with no lines in eggz does not show this card. A bill that first came to eggz from Xero has no lines in eggz, so click **Open in Xero** to see its lines. A bill recorded from a receipt in eggz and then published to Xero keeps its lines and shows both **Line Items** and **Open in Xero** until it is voided or deleted in Xero. After the next sync, eggz removes its lines and **Line Items** disappears; click **Open in Xero** to see them in Xero, or **Evidence receipt** to open the receipt.
@@ -74,7 +76,7 @@ When eggz knows the supplier, click the **Supplier** card to open that supplier'
 
 Before you start: Open the bill.
 
-A bill that eggz made from a receipt — either recorded from the receipt page, or published to Xero from a receipt — shows that receipt's file on the bill page itself, even after the bill is voided. Every other bill (from **New Bill**, from ChatGPT or Claude, drafted by an automation, from Xero with no receipt published as it, or with a receipt only attached to it) shows **No document attached** and has no **Download** button. Admins and accountants can open every receipt in the organisation; members and people with the Expenses role can open only receipts they created, so anyone who cannot open the receipt sees **No document attached** on the bill made from it.
+A bill that eggz made from a receipt — either recorded from the receipt page, or published to Xero from a receipt — shows that receipt's file on the bill page itself, even after the bill is voided. Every other bill (from **New Bill**, from ChatGPT or Claude, drafted by an automation, from Xero with no receipt published as it, or with a receipt only attached to it) shows **No document attached** and has no **Download** button. Admins and accountants can open every receipt in the organisation; members and people with the Expenses role can open only receipts they created, so anyone who cannot open the receipt sees **No document attached** on the bill made from it; if the receipt was deleted from eggz, its file is gone too and everyone sees **No document attached**.
 
 If the bill page shows a document:
 
@@ -84,7 +86,7 @@ If the bill page shows a document:
 
 A bill from **New Bill**, or from ChatGPT or Claude, has no document in eggz unless a receipt is attached to it.
 
-Each receipt linked to the bill (recorded as this bill from the receipt page, attached to this bill, or published to Xero as this bill) shows an **Evidence receipt** card. When only an attached receipt has the document, use this card to open it (voiding a bill in eggz removes the link and hides the card, though a bill made from a receipt still shows its file on the bill page). To open a linked receipt:
+Each receipt linked to the bill that you can open (recorded as this bill from the receipt page, attached to this bill, or published to Xero as this bill) shows an **Evidence receipt** card. When only an attached receipt has the document, use this card to open it (voiding a bill in eggz removes the link and hides the card, though a bill made from a receipt still shows its file on the bill page). To open a linked receipt:
 
 1. Find the **Evidence receipt** card on the bill page.
 2. Click **Evidence receipt**. The receipt page opens with the document.
@@ -151,7 +153,7 @@ Before you start:
 - The bill must be held by eggz (not in Xero), its status must be **AUTHORISED** or **PAID**, and your role must be able to approve bills.
 - The payment must have been recorded in eggz. A payment that came from Xero has no **Remove payment** button.
 - eggz sends nothing to Xero or to the supplier when you remove a payment.
-- If the bill was recorded from a receipt and you remove the receipt's own payment from it, that receipt can no longer be published to Xero.
+- If the bill was recorded from a receipt and you remove the receipt's own payment from it, that receipt cannot be published to Xero while it is still on this bill, even if you record the payment again. To publish it, take the receipt off the bill, record it as its own expense, publish it to Xero as a Spend money transaction, and void this bill so the purchase is not counted twice (see [When a receipt won't publish](/help/guides/receipts-and-bills#publishing-a-receipt-to-xero)).
 
 1. Go to the **Settlement** card and click the row of the payment you want to remove. The **Payment** panel opens.
 2. Click **Remove payment** at the end of the panel. The **Remove payment from this bill?** box opens and shows the payment amount and date.
@@ -331,7 +333,7 @@ Xero already brought a Spend Money payment with the same amount and currency wit
 ### **Oops... something went wrong. Our eggheadz have been notified and are working on a fix now. Contact support if this is urgent.**
 
 - **In Record payment, Remove payment, Void, or Delete draft**: The bill changed after the box opened, because another person paid, voided, or deleted it. Nothing was saved. Close the box, look at the bill again, and try again if the button still shows.
-- **When publishing a receipt recorded as a bill to Xero**: A receipt recorded as a bill cannot be published to Xero while a payment you recorded is on that bill, or after you removed the receipt's own payment from it. If a payment you recorded is on the bill, remove that payment first and publish again.
+- **When publishing a receipt recorded as a bill to Xero**: A receipt recorded as a bill cannot be published to Xero while it is still on that bill if a payment you recorded is on it, or if the receipt's own payment was removed from it. If a payment you recorded is on the bill, remove that payment first and publish again. If the receipt's own payment was removed, take the receipt off the bill, record it as its own expense, publish it to Xero as a Spend money transaction, and void the bill so the purchase is not counted twice (see [When a receipt won't publish](/help/guides/receipts-and-bills#publishing-a-receipt-to-xero)).
 
 ### **The payment didn't record. The eggheadz have been notified and are on it. Contact support if this is urgent.**
 

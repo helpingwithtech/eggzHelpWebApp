@@ -2,7 +2,7 @@
 title: "Invoices and Quotes"
 description: "View sales invoices and quotes synced from Xero in eggz, track payment status, filter by customer, and monitor your sales pipeline at a glance."
 icon: "file-invoice-dollar"
-version: 4
+version: 6
 created: 2026-03-13
 updated: 2026-12-23
 covers:
@@ -33,6 +33,9 @@ covers:
   - helpingwithtech/eggzWebApp:convex/lib/quoteConversion.ts
   - helpingwithtech/eggzWebApp:app/(organization)/quote/[id]/edit/page.tsx
   - helpingwithtech/eggzWebApp:convex/xero/quoteEditActions.ts
+  - helpingwithtech/eggzWebApp:convex/analyticsQueries.ts
+  - helpingwithtech/eggzWebApp:convex/xero/quoteEdit.ts
+  - helpingwithtech/eggzWebApp:convex/lib/quoteXeroEdit.ts
 ---
 Updated 23 Dec 2026.
 
@@ -215,12 +218,12 @@ An **Accepted** quote — whether you created it in eggz or synced it from Xero 
   </Step>
 </Steps>
 
-The two documents link to each other from then on: the quote shows an **Invoice** card, the invoice shows a **Source quote** card (see [Related records](#related-records)) — and the quote's own status becomes **Invoiced**, its final state.
+The two documents link to each other from then on: the quote shows an **Invoice** card, the invoice shows a **Source quote** card (see [Related records](#related-records)) — and the quote's own status becomes **Invoiced**. Deleting the draft invoice clears the link and puts the quote back to **Accepted** in eggz.
 
 <Note>**Convert to invoice** only appears on a quote that's **Accepted** and not already converted — and, on a quote in Xero, only if you can [publish quotes to Xero](/help/guides/publish-to-xero). A **Draft** or **Sent** quote needs to be marked **Accepted** first; a **Declined** quote can't convert. For a quote in Xero, eggz marks it **Invoiced** in Xero first and then creates the draft invoice in eggz; if Xero refuses or can't be reached, eggz creates no invoice and says why. If the quote was already converted in another window, clicking **Convert to invoice** opens the existing invoice (if you can open it) and creates no second invoice.</Note>
 
 ### Quotes in analytics
 
-Open quotes feed into the **Quote Pipeline** widget on the dashboard. The total shows the value of every open quote you can see — any draft, sent or accepted quote with no invoice yet — whatever its Expected Close date. Declined and invoiced quotes are not in the total or the chart. The six-month chart shows this month and the five months before it, putting each open quote in the month of its Expected Close date (or its quote date if synced from Xero), so the chart and the total can differ. The percentage compares this month's open quotes with last month's by those same dates. Click a month in the chart to open the quotes for that month. Quotes are not revenue yet, so the widget keeps them apart from your income.
+Open quotes feed into the **Quote Pipeline** widget on the dashboard. The total shows the value of this month's open quotes only — any draft, sent or accepted quote with no invoice yet. Declined and invoiced quotes are not in the total or the chart. The six-month chart shows this month and the five months before it, putting each open quote in the month of its Expected Close date (or its quote date if synced from Xero), so the total is the same figure as the last month of the chart (this month). The percentage compares this month's open quotes with last month's by those same dates. Click a month in the chart to open the quotes for that month. Quotes are not revenue yet, so the widget keeps them apart from your income.
 
-<Note>If you can publish quotes to Xero, you can edit, delete and [convert](#converting-a-quote-to-an-invoice) a quote synced from Xero in eggz. Edits to the customer, reference, status, Valid Until, currency or line items are saved in Xero first and then in eggz; Owner, Expected Close, Win Likelihood and Terms & Notes are kept in eggz only. Deleting a quote deletes it in Xero first and then in eggz, and converting it marks it invoiced in Xero first and then creates the draft invoice in eggz. A quote you **draft in eggz** can also be published to Xero as a draft. See [Publish invoices & quotes to Xero](/help/guides/publish-to-xero).</Note>
+<Note>If you can publish quotes to Xero, you can edit, delete and [convert](#converting-a-quote-to-an-invoice) a quote synced from Xero in eggz. Edits to the customer, reference, status, Valid Until, currency or line items are saved in Xero first and then in eggz; Owner, Expected Close, Win Likelihood and Terms & Notes are kept in eggz only. Xero refuses changes to the line items, amount, currency, Valid Until or reference of a quote that is **Accepted**, **Declined** or **Invoiced**, and refuses changing the status back to **Draft**. When Xero refuses, eggz changes nothing and says why. Deleting a quote deletes it in Xero first and then in eggz, and converting it marks it invoiced in Xero first and then creates the draft invoice in eggz. A quote you **draft in eggz** can also be published to Xero as a draft. See [Publish invoices & quotes to Xero](/help/guides/publish-to-xero).</Note>

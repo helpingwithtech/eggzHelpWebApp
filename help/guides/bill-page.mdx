@@ -1,0 +1,203 @@
+---
+title: Check and approve a bill
+version: 7
+created: 2026-12-23
+updated: 2026-12-23
+covers:
+  - helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx
+  - helpingwithtech/eggzWebApp:components/bills/ApproveBillAction.tsx
+  - helpingwithtech/eggzWebApp:components/bills/BillEvidenceReceipts.tsx
+  - helpingwithtech/eggzWebApp:components/detail/RateOverrideControl.tsx
+  - helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx
+  - helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx
+  - helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx
+  - helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx
+  - helpingwithtech/eggzWebApp:components/detail/FieldSection.tsx
+  - helpingwithtech/eggzWebApp:components/detail/ConversionNote.tsx
+  - helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx
+  - helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx
+  - helpingwithtech/eggzWebApp:lib/money/rateOverride.ts
+  - helpingwithtech/eggzWebApp:convex/bills.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billApprove.ts
+  - helpingwithtech/eggzWebApp:convex/lib/persistBills.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billLines.ts
+  - helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts
+  - helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts
+description: "Check a bill's details, approve it, see what's paid and owed, set an exchange rate on an approved or paid bill, and fix problems."
+---
+Updated 23 Dec 2026.
+
+This guide is for anyone who looks after bills in eggz. Use it to open a bill, check its details and lines, see the document behind it, approve it, see what is paid and owed, set an exchange rate on an approved or paid bill, or get past a problem on the bill page.
+
+A bill page shows one bill's details, its payments, and links to its supplier and any evidence receipt. Bills reach eggz in five ways: from Xero, from **New Bill** (see [Expenses](/help/guides/expenses)), from a receipt recorded as a bill (see [How receipts become expenses and bills](/help/guides/receipts-and-bills)), from eggz inside ChatGPT or Claude (see [ChatGPT and Claude](/help/guides/ai-bill-capture)), or from an automation that drafts a bill from a receipt. A bill recorded from a receipt, made inside ChatGPT or Claude, or drafted by an automation starts as a **DRAFT**. A bill from **New Bill** starts as a **DRAFT** too, unless you pick another status. Any bill eggz made that is still a **DRAFT** needs **Approve**. This page has no button to change, void, or delete a bill, or to record a payment on it.
+
+## Open a bill
+
+Before you start: You need a role that can view bills, and at least one bill in your organisation.
+
+1. Click **Expenses** in the menu. The expenses page opens.
+2. Click the **Bills** tab. Your list of bills appears.
+3. Click the bill you want to view. The bill page opens with the bill number as the title (or its reference if it has no number, or **Bill** if it has neither) and its status next to the title. On a computer, **Amount due** is at the top right on the same row as the title. On a phone, it is under the title.
+
+To go back to the list, click **Back to Bills**.
+
+## Check the details and the lines of a bill
+
+Before you start: Open the bill you want to check.
+
+On a computer, the place of the document is on the left and shows **No document attached**, and the details sit on the right. On a phone, there are two tabs, **Details** and **View document** (which shows **No document attached**), and the main button of the page sits in a bar at the bottom of the screen.
+
+1. Check the **Bill Details** card for **Contact**, **Bill Number**, **Reference**, **Date**, and **Due Date**. Any detail eggz does not have shows two short dashes (--).
+2. Check the **Line Items** card for **Description**, **Qty**, **Unit Price**, and **Amount**. A bill with no lines in eggz does not show this card. A bill that first came to eggz from Xero has no lines in eggz, so click **Open in Xero** to see its lines. A bill recorded from a receipt in eggz and then published to Xero keeps its lines and shows both **Line Items** and **Open in Xero** until it is voided or deleted in Xero. After the next sync, eggz removes its lines and **Line Items** disappears; click **Open in Xero** to see them in Xero, or **Evidence receipt** to open the receipt.
+3. Check the **Financial** card for **Sub Total**, **Tax**, **Total**, **Amount Due**, and **Amount Paid**. Any figure eggz does not have shows two short dashes (--).
+4. Scroll to the end of the details to see whether the bill is in Xero. A bill that is in Xero (either it first came to eggz from Xero, or it was recorded from a receipt in eggz and then published to Xero) shows **Sync Information** with **Last Updated (Xero)** and has the **Open in Xero** button. A bill that is not in Xero shows **Source** with **Manually captured** and has no **Open in Xero** button.
+
+When eggz knows the supplier, click the **Supplier** card to open that supplier's page. The **Activity** card lists what happened to the bill, newest first, once something has happened.
+
+## See the document behind a bill
+
+Before you start: Open the bill. Every bill page shows **No document attached**, so you cannot view or download a file directly on this page.
+
+A bill from **New Bill**, or from ChatGPT or Claude, has no document in eggz unless a receipt is attached to it.
+
+If a receipt is linked to the bill (recorded as this bill from the receipt page, attached to this bill, or published to Xero as this bill):
+
+1. Find the **Evidence receipt** card on the bill page.
+2. Click **Evidence receipt**. The receipt page opens with the document.
+
+To return to the bill, use your browser's Back button.
+
+If an automation drafted the bill from a receipt, the bill page has no **Evidence receipt** card and no link to the receipt. Find the receipt on the **Receipts** tab instead:
+
+1. Click **Back to Bills**. The **Bills** tab on the expenses page opens.
+2. Click the **Receipts** tab. Your list of receipts appears.
+3. Click the receipt with the same supplier and total as the bill. The receipt page opens with the document.
+
+To return to the bill, click **Expenses**, click the **Bills** tab, and click the bill again.
+
+If the bill is from Xero:
+
+1. Click **Open in Xero** at the top of the page (or at the bottom on a phone). The bill opens in Xero in a new browser tab, where you can see what Xero holds.
+
+To return to eggz, switch back to the eggz browser tab.
+
+## Approve a bill
+
+Before you start:
+- The bill must have the status **DRAFT** or **SUBMITTED**, it must not be from Xero, and your role must be able to approve bills.
+- An approval cannot be taken back on this page. Check the supplier, the amount, and the dates first.
+
+Until a bill is approved, eggz does not count it. It is not in **Bills you need to pay** on the dashboard, in spending, or in totals on the supplier's page. After approval, it counts in spending (including **Monthly Spend** when the dashboard is set to **Accrual**) and on its supplier's page. A bill that is still owed also moves into **Bills you need to pay** on the dashboard. A bill made from a paid receipt becomes **PAID**, so it is not in **Bills you need to pay**.
+
+1. Click **Approve** at the top of the page (or at the bottom on a phone). The **Approve this bill?** box opens and shows the bill number and amount.
+2. Click **Approve bill**. The message **Bill approved. It's now in Bills you need to pay.** shows for both unpaid and paid bills. The status changes to **AUTHORISED**, or to **PAID** for a bill made from a paid receipt.
+
+To leave the bill as it is, click **Leave unapproved** in the box. The box closes and nothing changes.
+
+## Open a bill from Xero in Xero
+
+Before you start: The bill must be in Xero (either it first came to eggz from Xero, or it was recorded from a receipt in eggz and then published to Xero), and you must be signed in to Xero with the organisation that holds the bill. A bill that is not in Xero has no **Open in Xero** button.
+
+A bill in Xero is approved, changed, and paid in Xero. The next sync brings the change into eggz.
+
+1. Click **Open in Xero** at the top of the page (or at the bottom on a phone). The bill opens in Xero in a new browser tab.
+2. Approve, change, or pay the bill in Xero.
+
+To return to eggz without changing anything, close the Xero tab or switch back to eggz.
+
+To get the newest version from Xero at once (admins and accountants only):
+
+1. Return to the bill page in eggz and click **Back to Bills**. The **Bills** tab opens.
+2. Click **Sync from Xero** above the list. eggz brings in the latest changes from Xero.
+
+## See what is paid and what is still owed
+
+Before you start: Open the bill you want to check.
+
+The **Settlement** card shows **Total**, **Paid**, and **Amount due**. Under them is one row for each payment or credit, with **Date**, **Source**, **Applied**, and **Balance**. A bill with no payments shows only the figures.
+
+1. Go to the **Settlement** card to review the summary figures and rows.
+2. Click a payment row. A **Payment** panel opens with **Date**, **Amount**, **Method**, **Reference**, **Contact**, and **Source**. Rows for a credit note, overpayment, or prepayment do not open.
+3. Close the panel when you finish to return to the bill page.
+
+A payment that no longer counts stays in the list with a line through it, and the row says why.
+
+## Set the exchange rate of an approved bill in another currency
+
+Before you start:
+- Open a bill in a currency other than your organisation's reporting currency.
+- The bill's status must be **AUTHORISED** or **PAID**. A bill that is not approved does not show the reporting-currency line or **Edit rate**; approve it first in eggz, or in Xero for a bill from Xero.
+
+When eggz has no rate for a currency, the line under **Amount due** says **Reporting-currency amount unavailable**, and **Edit rate** sits next to it. Setting a rate by hand fixes it. The rate you set applies to this bill only.
+
+1. Click **Edit rate** next to the conversion line under **Amount due**. The **Set exchange rate** box opens.
+2. Click **Enter rate** to set a rate, or click **Enter amount** to enter the total in the reporting currency. The input field updates to match.
+3. Type the rate or the reporting amount. The box shows the converted result before you save.
+4. Click **Save rate**. The box closes and the message **Exchange rate updated.** shows.
+
+To close the box without saving, click **Cancel**.
+
+To go back to the daily rate:
+
+1. Click **Edit rate** again. The **Set exchange rate** box opens.
+2. Click **Revert to daily rate**. The box closes and the message **Reverted to the daily rate.** shows. **Revert to daily rate** shows only when a rate was set by hand.
+
+## Ask eggheadz about a bill
+
+Before you start: Open the bill you want to ask about.
+
+1. Click **Ask eggheadz about this bill** under the title. The chat opens with the bill shown as a chip above the message box.
+2. Type your question in the message box.
+3. Send the message. eggheadz answers about this bill.
+
+To ask about something else, click the **×** on the chip to remove the bill.
+
+## Get past a problem
+
+### There is no **Approve** button on the page
+
+- **The status is AUTHORISED or PAID**: The bill is already approved.
+- **The status is VOIDED or DELETED**: There is nothing to approve.
+- **The bill is from Xero**: Click **Open in Xero** and approve it in Xero.
+- **Your role cannot approve bills**: Ask an admin of your organisation.
+
+### There is no **Edit rate** link or reporting-currency line
+
+- **The bill is not approved**: The conversion line and **Edit rate** show only when the status is **AUTHORISED** or **PAID**. Approve the bill in eggz first, or in Xero if it is from Xero.
+- **The bill is in your organisation's reporting currency**: Only foreign-currency bills show a conversion line and **Edit rate**.
+
+### The page shows **No document attached**, or **Line Items** is missing
+
+- **No document attached**: Bill pages do not hold files today.
+  - If a receipt is linked to the bill (recorded as this bill from the receipt page, attached to this bill, or published to Xero as this bill), click **Evidence receipt** to see the document on the receipt.
+  - If an automation drafted the bill from a receipt, there is no **Evidence receipt** card on this page. Click **Back to Bills**, click the **Receipts** tab, and open the receipt with the same supplier and total.
+  - If the bill came from **New Bill** or from ChatGPT or Claude, it has no document in eggz unless a receipt is attached to it.
+  - If the bill is from Xero, click **Open in Xero**.
+- **No Line Items card**: A bill with no lines in eggz does not show **Line Items**.
+  - If the bill first came to eggz from Xero, it has no lines in eggz. Click **Open in Xero** to see its lines in Xero.
+  - If the bill was recorded from a receipt in eggz and then published to Xero, it keeps its lines and shows **Line Items** until it is voided or deleted in Xero. When it is voided or deleted in Xero, the next sync removes its lines from eggz, and **Line Items** disappears. Click **Open in Xero** to see its lines in Xero, or click **Evidence receipt** to open the receipt.
+  - If the bill is not in Xero, it has no **Open in Xero** button. It has no lines when none were typed or read, or when it was saved before eggz kept the lines typed in **New Bill**. You cannot add lines to that bill on its page, and the amounts in the **Financial** card are still right.
+
+### **This bill is already approved. It's in Bills you need to pay.**
+
+Another person approved the bill first. Click **Leave unapproved** to close the box. The bill stays approved.
+
+### **That approval didn't land. The eggheadz have been notified and are looking into it. Contact support if this is urgent.**
+
+The approval failed for a reason eggz did not expect, and the bill is not approved. Click **Approve bill** to try again, or contact support if this is urgent.
+
+### **Bill Not Found**
+
+The bill does not exist or has been removed. Click **Back to Bills** and look for it in the list.
+
+### **Access restricted**
+
+The bill exists in your organisation, but your role cannot open it. Ask an admin of your organisation.
+
+### **Exchange rate must be a positive number.** or **Reporting amount must be a positive number.**
+
+The number in **Set exchange rate** is zero or below zero, so **Save rate** stays grey. Type a number above zero, then click **Save rate**.
+
+### **This document has no positive amount to apply a manual rate to.**
+
+The bill has a total of zero or below zero, so no exchange rate can be set for it. Click **Cancel** to close the box.

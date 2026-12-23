@@ -6,6 +6,9 @@
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
     },
+    "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "fc3e974465fb13662c91c0775bea956897d8ddfa22cdf0873fffbfbaa23623bc"
+    },
     "helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx": "0c7a3992f65691f6dde49b8ce176d68c4816d9a60f6cf5cde8dd973330713047"
     },
@@ -43,13 +46,13 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspacePickMenu.jsx": "a5e10920a83f3405c469b05aa66034b84b7e5d19025dfa7d4b30ec347859a1ee"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "3b5c1e906913bd78ffa66e2556bdbff4eb52fd03a9cd0783be119430c38fa13d"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "a95a00064839cea33d7f78ec4d5ff67b39b10104d30d73ef1f587ed1bc7a8c7c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskDropHint.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/AskDropHint.jsx": "37f8d95f488437e643daaa5d0a07d8476c4671681ff8662d8ac1d4bfcc3b5aba"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/useAskAbout.js": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/useAskAbout.js": "7a0e8d4f0e4c75e2d279699c810b2bb11981f2f46ffd9f992d2dcde0fdcfb44f"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/useAskAbout.js": "b256ce52acb1bfc3c11759eb52ce8a641d81da82c0519fc5b10a91cdc4039aec"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/useAskDropZone.js": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/useAskDropZone.js": "fc869795f6f86dce8fc50f0b1362b0b84d9104aaf5171352b602a48b0aa3f34e"
@@ -82,9 +85,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "8d54323a94d5599678214452f0a76a532ba002f1def35c69967575a7d9bf2417"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "82623c226d8ad5c0e3a17ea2144039ac882ac9f15e3f586cbdcb0acc2f43eda2"
     }
   },
-  "doc": "94366ffca22151f45c4aeeeef7f8477b58af5e09dd3e69baa013c0b04f21cb20",
-  "reason": "Right for eggzChromeExtension PR 1087. The chosen tabs are kept only in the memory of the side panel or dashboard page, so the label goes when that page closes or reloads, when another chat opens, on the cross, and when the last chosen tab closes. The chat itself comes back. The three ways to choose, the limit of 20 and the plan card with its Undo are as the guide says."
+  "doc": "05e216a221ec6c005fedb906d49581661292377fd12d93f4939eb44d1f705e08",
+  "reason": "The three ways, the drag that does nothing between screens and the label that stays in the card on the next tab or page match extension PR 1091, and covers now names EggzCrmChat.jsx, which decides when the label goes."
 }

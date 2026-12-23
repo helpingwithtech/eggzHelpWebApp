@@ -1,6 +1,6 @@
 ---
 title: "Ask eggheadz & search"
-version: 4
+version: 6
 created: 2026-05-09
 updated: 2026-12-23
 covers:
@@ -34,6 +34,9 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx
   - helpingwithtech/eggzChromeExtension:src/lib/ai/useChosenPageReads.js
   - helpingwithtech/eggzChromeExtension:src/lib/eggheadz/askSubject.js
+  - helpingwithtech/eggzChromeExtension:src/components/ask/useAskAbout.js
+  - helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx
 description: "One chat that knows your tabs, your workspaces and your eggz books, plus search for your tabs, records and tasks, and a command bar that runs actions by name"
 icon: "sparkles"
 keywords: ['eggheadz', 'AI assistant', 'chat', 'ask bar', 'command bar', 'search', 'organize tabs']
@@ -90,7 +93,7 @@ A sleeping tab stays asleep while the chat needs only its name and web address. 
 
 ## eggheadz asks before it reads a page you did not choose {#it-asks-before-it-reads-a-page}
 
-Chosen pages are read with no permission card. For every other page, and before looking at a record, eggheadz asks first. To [choose pages](/help/unscrambled-tabs/open-tabs#eggheadz-knows-about-these-tabs-too), select tabs in **Open Tabs** and click **Ask**, choose **Ask about this group** in a tab group menu, or drag tabs or a group onto the ask bar. eggheadz reads up to 20 chosen pages, only after you send a question. Choosing tabs never moves, closes or changes them.
+Chosen pages are read with no permission card. For every other page, and before looking at a record, eggheadz asks first. To [choose pages](/help/unscrambled-tabs/open-tabs#eggheadz-knows-about-these-tabs-too), select tabs in **Open Tabs** and click **Ask**, choose **Ask about this group** in a tab group menu, or drag tabs or a group onto the ask bar. All three work the same in the side panel, on the dashboard and in the floating card eggz shows over a web page. eggheadz reads up to 20 chosen pages, only after you send a question. Choosing tabs never moves, closes or changes them.
 
 The permission card appears in the chat when needed. It reads *eggheadz want to read this page*, shows the site and title, and has a **Reads** or **Acts** label for looking or acting. Click **Approve** for this request only, or click **Deny** to refuse. It asks every time.
 

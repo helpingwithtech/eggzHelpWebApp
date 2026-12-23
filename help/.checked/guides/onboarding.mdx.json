@@ -79,7 +79,7 @@
       "helpingwithtech/eggzWebApp:components/receipts/ReceiptDateFix.tsx": "a1bd5d46d53f6b33de5f81ff9122b55c6d2ad2ea58f34146284afa8f8315f860"
     },
     "helpingwithtech/eggzWebApp:components/receipts/ReceiptGstControl.tsx": {
-      "helpingwithtech/eggzWebApp:components/receipts/ReceiptGstControl.tsx": "2cc3692de58e652784a11950709780e1c717ccd658ed3ea9345ca4026ab2d3c0"
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptGstControl.tsx": "64df513c7c5e4c3c62dcffa42f3b34f90d4f4e4e1d8011cf95138199ba347c3a"
     },
     "helpingwithtech/eggzWebApp:components/receipts/ReceiptLinesBox.tsx": {
       "helpingwithtech/eggzWebApp:components/receipts/ReceiptLinesBox.tsx": "3518f17f8bba39c47930c00a456d2277da57aec33b073813907d8dc3fea1c18b"
@@ -167,5 +167,5 @@
     }
   },
   "doc": "d43bd74a6fbae977738f8d8c178c7b29fc9bf2ef65914ce1570009d65212e193",
-  "reason": "Version 20 of the page is right. The lines that changed since version 18 were read against eggzWebApp commit b18fd581c9f24f7755e8c67694f89b31294edee5, which holds main with both pull request 2763 and pull request 2654, and the extension files on main. Only a person who manages the settings gets the Xero card on Settings, Integrations; everyone else sees no card and no message there that names Xero. The three files added to the covers list are described by the page."
+  "reason": "Still right for eggzWebApp pull request 2742, read against its commit 8a27aa3cb063d940a3e506f99e921c21b8d53aac. That pull request changes only the words a person sees when the tax they type on a receipt is above its total, and refuses it on more ways to save. This guide gives no message for that case. What it says about the receipt page does not change: set the tax there, enter 0 if the document has none, correct the tax, and the lines, tax and total must match before the publish to Xero."
 }

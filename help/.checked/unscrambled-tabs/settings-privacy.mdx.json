@@ -61,9 +61,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "8d54323a94d5599678214452f0a76a532ba002f1def35c69967575a7d9bf2417"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "82623c226d8ad5c0e3a17ea2144039ac882ac9f15e3f586cbdcb0acc2f43eda2"
     }
   },
   "doc": "f5fb2bc32b3362aea15718074df85468db28a02e005847b8edea27ce3490d250",
-  "reason": "Changed in this pull request and right against the code: a page you chose and asked about is read without a card, any other page needs your approval first, and incognito tabs and Chrome pages are never sent. The rest of the settings are untouched by the code."
+  "reason": "Read the part Your privacy, plainly against PR 1091: names and web addresses are shared by default, and page content goes only for a page the person chose and asked about, or approved. The floating card follows the same two cases, and Wipe all data clears the chosen tabs that the card now keeps."
 }

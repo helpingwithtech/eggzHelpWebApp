@@ -31,7 +31,7 @@
       "helpingwithtech/eggzWebApp:components/data-grid/GroupByPopover.tsx": "cd3a736adefdff50114b412781ccdd022347022cbd497ed1beefed9586e50cdd"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/ResourceHeadlessTable.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/ResourceHeadlessTable.tsx": "d36e1a0bc0483ab0558c3c5a4de86a6c297e7746ae0b7c99f63c8c9b869f9ee9"
+      "helpingwithtech/eggzWebApp:components/data-grid/ResourceHeadlessTable.tsx": "8120d99944486d119afa030a14d817c422ed4036e02239625da099c68c5e3448"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/TableToolbar.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/TableToolbar.tsx": "679769925fa45d0e844ca6a79231c25c7c779ad365eb4aa499b13c719062cc18"
@@ -47,6 +47,9 @@
     },
     "helpingwithtech/eggzWebApp:components/data-grid/tables/ContactTable.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/tables/ContactTable.tsx": "ffa415fbe7d09e1ad9b2f7ab242e911e2c810a9a2272d86683dbf0ba3d51ab5d"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/useRowOpens.ts": {
+      "helpingwithtech/eggzWebApp:components/data-grid/useRowOpens.ts": "bc41eb9997e13fa5e5557f8f6e6b43deb53d40068f755fe2a99e4c264e0e19dd"
     },
     "helpingwithtech/eggzWebApp:components/detail/AccountRelatedCard.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/AccountRelatedCard.tsx": "bb72c3313f2a7e46e4526a7de99d159d3030290b080e23a44c970bdc328745aa"
@@ -85,10 +88,10 @@
       "helpingwithtech/eggzWebApp:components/forms/CreateAccountForm.tsx": "73698b05f371ed5d052c8b271b88e7fc9763ec1af71711e4652624da0a98ce57"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": {
-      "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": "a0c1577639166d4bb9bb5451d6dd25e2caef04a38590ab7ebd0862a93e5c1c61"
+      "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": "c7e50a51c4f460a2c1ef7621f5a1a4de00a058e708c9abf9e6f39df7f99d7b4a"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": {
-      "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": "6a68a29c4acdf383cd8be6bbc0eb1048e2cfd073e9725988308ab7c7acf3ee53"
+      "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": "43eeabaaae6a005bd840b2a9b8fb62cb5bf2a2fcd1ed77b97d481aaa015ae9da"
     },
     "helpingwithtech/eggzWebApp:components/forms/formBlocks.tsx": {
       "helpingwithtech/eggzWebApp:components/forms/formBlocks.tsx": "5fbd92166c30e04158fa00819fa7442c51cbf3c0b87fb2473eaa61ff2f8bb982"
@@ -109,7 +112,7 @@
       "helpingwithtech/eggzWebApp:components/navigation/nav-data.ts": "4472576b618e22ea19053fb0077acd760ef79e0578eb80f9cbb9e9ac89dd8395"
     },
     "helpingwithtech/eggzWebApp:components/providers/CreateDialogProvider.tsx": {
-      "helpingwithtech/eggzWebApp:components/providers/CreateDialogProvider.tsx": "aa50b46bc9b334d746b3bbe263768a86d492fc64d52f467ffd30722f015beb96"
+      "helpingwithtech/eggzWebApp:components/providers/CreateDialogProvider.tsx": "9deb0c300355ab407ade411fbc607b23caf33bbad2c09f988dea78eb17e2c491"
     },
     "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": {
       "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": "f72ba201d37a2b0c78beca3399c01071920af4406a057c8625c9bda48baa099f"
@@ -145,6 +148,6 @@
       "helpingwithtech/eggzWebApp:convex/xero/customerEditActions.ts": "8c109b129b32c6e157462583701f0477010552f9180888e79ced7ca52596ff92"
     }
   },
-  "doc": "b439e0fea80d91f8b2a019939528bd5e2dcb1bded634553c883f296cbe566ef5",
-  "reason": "eggzWebApp pull request 2686 makes New Bill send its typed lines and limits a description to 2,000 characters, and changes only a comment in convex/lib/analytics.ts. The supplier steps in New Bill and the totals on a customer's page stay as the guide says."
+  "doc": "f0f0005049452f65bee70653aa431178c51d425273a169ad35443a0cc99d03a8",
+  "reason": "Read against eggzWebApp pull request 2821, which holds pull request 2823, merged with main at 8394ce847. The code that opens a record from its row moved from ResourceHeadlessTable.tsx to useRowOpens.ts with no change in what a click does, and useRowOpens.ts is now on the covers list. The words did not change and are still right."
 }

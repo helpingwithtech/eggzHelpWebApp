@@ -1,81 +1,119 @@
 ---
 title: "Try eggz without an account"
-version: 1
+version: 2
 created: 2026-10-09
 updated: 2026-12-23
 covers:
   - helpingwithtech/eggzWebApp:app/try/page.tsx
+  - helpingwithtech/eggzWebApp:app/api/try/start/route.ts
+  - helpingwithtech/eggzWebApp:app/sign-up/route.ts
   - helpingwithtech/eggzWebApp:components/try/TryScreen.tsx
-description: "Upload a receipt without an account, see what eggz reads from it, and take it into a new account when you are ready."
+  - helpingwithtech/eggzWebApp:components/try/TryHeader.tsx
+  - helpingwithtech/eggzWebApp:components/try/ReceiptPreview.tsx
+  - helpingwithtech/eggzWebApp:lib/demoParse/runner.ts
+  - helpingwithtech/eggzWebApp:lib/demoParse/claim.ts
+  - helpingwithtech/eggzWebApp:lib/taxRowName.ts
+  - helpingwithtech/eggzWebApp:convex/demoParses.ts
+description: "Upload a receipt without an account, see what eggz reads from it, and take it into a new or existing account when you are ready."
 icon: "wand-magic-sparkles"
 ---
 Updated 23 Dec 2026.
 
-This guide is for anyone who wants to see eggz read a receipt before making an account. You can upload one receipt for free, check what eggz reads from it, and take it into a new account when you are ready.
+This guide is for anyone who wants to see eggz read a receipt before making an account. You can upload one receipt for free, check what eggz reads from it, and take it into a new or existing eggz account when you are ready.
 
 ## Upload a receipt without an account
 
 **Before you start:**
 
 - You do not need an eggz account or a credit card.
-- Have one receipt ready as a PDF, JPEG, PNG, or WebP file, up to 10 MB. You can try one receipt at a time.
-- Make sure you are signed out of eggz. If you are already signed in and upload a receipt on [eggz.ai](https://eggz.ai), eggz sends you to the app and files the receipt into your account automatically, the same as an upload inside the app.
+- Have one receipt ready as a PDF, JPEG, PNG, or WebP file, up to 4 MB. One browser holds one read at a time.
+- Make sure you are signed out of eggz. If you are already signed in and drop a receipt on [eggz.ai](https://eggz.ai), eggz opens the app and adds the receipt to your account.
 
-1. Go to [eggz.ai](https://eggz.ai) or open the try page in the eggz app. On the try page, you see **Try it out for free today** and **Upload a receipt**.
-2. Select **Upload a receipt** and choose your file, or drag and drop the file onto the page. While you drag a file over the try page, you see **Let go to upload your receipt**. Once sent, the button changes to **Sending it…**, and the page shows your receipt beside **Your eggheadz are working**.
-3. Wait while eggz finishes three steps: **Found the supplier**, **Categorising line items**, and **Getting ready to publish**. Each step gets a tick as it completes.
-4. Check the finished read when **Ready for Xero** appears. You see the supplier name, **Date**, **Total**, a tax row, and up to five line items with their categories. If there are more than five line items, a final row shows how many more there are.
+1. Go to [eggz.ai/try](https://eggz.ai/try), or use the upload control on the front page of [eggz.ai](https://eggz.ai). On the try page, you see **Try it out for free today** and **Upload a receipt**.
+2. Select **Upload a receipt** and pick your file, or drag and drop the file onto the page. While you drag a file over the page, you see **Let go to upload your receipt**. While the file sends, the button changes to **Sending it…**, and then the reading screen replaces it with your receipt beside **Your eggheadz are working**.
+3. Wait while eggz works through three steps: **Found the supplier**, **Categorising line items**, and **Getting ready to publish**. The first two steps get a tick as they finish, and then **Ready for Xero** replaces the list.
+4. Check the result under **Ready for Xero**. You see the merchant name, **Total**, a tax row, and up to the first five line items with their categories. **Date** appears when eggz read one, and a final row shows how many more line items there are if there are more than five.
 
-The tax row uses the usual name for tax in your country, or a general name if your country is not known. If the receipt states no tax, this row says **Not recorded**.
+The tax row says **GST** in Australia, New Zealand, or Canada; **VAT** in the United Kingdom; **Sales Tax** in the United States; and **Tax** in every other country. When the receipt states no tax, the row shows zero.
 
-**To undo this:** You do not need to do anything. If you leave without signing in, your file deletes itself within 24 hours.
+**To undo this:** You do not need to do anything. If you leave without signing up or signing in, eggz deletes the file by itself one day after upload.
 
 ## Take the receipt into a new account
 
 **Before you start:**
 
-- Wait until eggz finishes reading your receipt and shows **Ready for Xero**.
-- Have an email address ready, or an account with Google, Microsoft, Apple, LinkedIn, or Xero. No password is needed.
+- Wait until eggz finishes reading your receipt and shows **Ready for Xero**. A receipt does not go into an account if the read failed.
+- Have an email address or a Google account ready.
 
-1. Select **Continue, it's free**. The button changes to **Waiting for your sign-in…**, and sign-in opens in a small window on desktop (or in the same tab on a phone, tablet, or if pop-ups are blocked).
-2. Sign up with your email address or a Google, Microsoft, Apple, LinkedIn, or Xero account. When sign-in finishes, the small window closes and the page shows **Claim my free account now**.
-3. Select **Claim my free account now**. eggz takes you to finish setting up your free account, with your receipt already read and saved in it.
+1. Select **Continue, it's free**.
+   - On a computer with a mouse and a browser window at least 1024 pixels wide, the button changes to **Waiting for your sign-in…** and sign-up opens in a small window.
+   - On a phone, on a tablet, in a narrower window, or if your browser blocks the small window, sign-up opens in the same tab.
+2. Sign up with your email address or Google account.
+   - If you used the small window, it closes when sign-up finishes and the page shows **Claim my free account now**.
+   - If you used the same tab, eggz takes you straight on to set up your account (**Claim my free account now** does not appear).
+3. If you see **Claim my free account now**, select it. eggz takes you to finish setting up your account. Your receipt goes into the account, where eggz reads it again (you can see eggz reading it there).
 
-**To stop before signing in:** While the page says **Waiting for your sign-in…**, select **Cancel and go back**. The sign-in window closes and **Continue, it's free** returns without losing your read receipt.
+**To stop before signing up:** Close the small sign-up window, or select **Cancel and go back** while the button says **Waiting for your sign-in…**. The button returns to **Continue, it's free**, and your receipt stays on the page.
 
-**To undo this:** After the receipt is in your account, delete the receipt inside your eggz account.
+**To undo this:** Open the receipt in your eggz account, choose **More actions** (the three dots), and then choose **Delete receipt**.
 
-## Try again if eggz could not read the receipt
+## Take the receipt into an account you already have
 
 **Before you start:**
 
-- You are on the screen that says **We couldn't read this one cleanly**. If eggz found partial details, it shows **Here's what we got.** with any **Supplier**, **Date**, or **Total** it found; otherwise it shows **Nothing usable came off it.**
-- Have a clearer copy or another receipt ready as a PDF, JPEG, PNG, or WebP file, up to 10 MB.
+- Wait until eggz finishes reading your receipt and shows **Ready for Xero**. A receipt does not go into an account if the read failed.
+- Make sure your eggz account has documents left.
 
-1. Select **Upload another receipt** and choose your file, or drop a file onto the page. While you drag a file over the page, you see **Let go to upload your receipt**. Once sent, the button changes to **Sending it…**, and eggz starts reading the new file beside **Your eggheadz are working**.
-2. Wait while eggz completes the three reading steps. When it finishes cleanly, you see **Ready for Xero** and the details eggz read.
+1. Select **Sign in** at the top right of the page. The sign-in page opens.
+2. Sign in to your eggz account. eggz opens your account and moves the receipt into it, where eggz reads it again (you can see eggz reading it there).
 
-**To undo this:** If you do not want to keep the new read, leave the page without signing in. Your file deletes itself within 24 hours.
+If you are already signed in and drop a receipt on [eggz.ai](https://eggz.ai), eggz opens the app and adds the receipt straight to your account.
+
+**To undo this:** Open the receipt in your eggz account, choose **More actions** (the three dots), and then choose **Delete receipt**.
+
+## Try again when eggz could not read the receipt
+
+**Before you start:**
+
+- You are on the screen that says **We couldn't read this one cleanly**. If eggz found some details, it shows **Here's what we got.** with any **Supplier**, **Date**, or **Total** it found; otherwise it shows **Nothing usable came off it.**
+- Have a clearer copy or another receipt ready as a PDF, JPEG, PNG, or WebP file, up to 4 MB.
+
+1. Select **Upload another receipt** and pick your file, or drag and drop the file onto the page. While you drag a file over the page, you see **Let go to upload your receipt**. While the file sends, the button changes to **Sending it…**, and then the reading screen opens beside **Your eggheadz are working**.
+2. Wait while eggz works through the three steps (**Found the supplier**, **Categorising line items**, and **Getting ready to publish**). The first two steps get a tick as they finish, and then **Ready for Xero** replaces the list with the details eggz read.
+
+**To undo this:** If you do not want to keep the new read, leave the page without signing up or signing in. eggz deletes the file by itself one day after upload.
 
 ## When it goes wrong
 
-- **That file is over 10MB. A photo of the receipt works.**
-  Your file is larger than the 10 MB limit. Upload a smaller file or take a photo of the receipt (JPEG, PNG, or WebP) and try again.
+- **That file type didn't work. A PDF or a photo does.**
+  The file is not a supported format. Upload a PDF, JPEG, PNG, or WebP file instead.
 
-- **We couldn't take that one. Try again.**
-  eggz could not accept the file. Make sure it is a PDF, JPEG, PNG, or WebP file up to 10 MB, then upload it again.
+- **That file is over 10MB. A photo of the receipt works.**
+  The file is too large—only files up to 4 MB get through. Upload a smaller file (4 MB or less) or take a photo of the receipt and try again.
 
 - **Your connection dropped out. Try again?**
-  Your internet connection broke during the upload. Reconnect and upload the receipt again.
+  Either your internet connection broke during the upload, or the file is between about 4.5 MB and 10 MB (files in that range show this message even when your connection is fine). If the file is over 4 MB, upload a smaller file or photo. Otherwise, check your connection and try again.
+
+- **We couldn't take that one. Try again.** or **We couldn't take that one. Try again in a moment.**
+  eggz could not save the file. Wait a moment and upload it again, making sure it is a PDF, JPEG, PNG, or WebP file of 4 MB or less.
 
 - **You already have a read going. This is that one, not the file you just picked. It clears itself within 24 hours.**
-  eggz keeps one active demo receipt per browser at a time, so it is showing your earlier receipt instead of the file you just picked. Either take the earlier receipt into a new account, or wait up to 24 hours for it to clear before trying another file.
+  One browser holds one read at a time, so eggz showed your earlier receipt instead of the file you just picked. Take the earlier receipt into an account, or wait up to 24 hours for it to clear before trying another file.
+
+- **We couldn't show your receipt here.**
+  The page could not display the picture of your receipt. Select **Open your receipt** to view the file in a new tab.
+
+- **We couldn't read this one cleanly**
+  eggz could not get a complete read—for example, when the file is not a receipt or an invoice, or when eggz read the merchant and total but not the line items. The page says why and shows what it did get. Failed reads do not go into an account. Select **Upload another receipt** and try a clearer copy or a different receipt.
 
 - **That demo has expired**
-  Demo receipts delete themselves after 24 hours. Go to [eggz.ai](https://eggz.ai) and drop a new receipt.
+  eggz deletes demo files by itself one day after upload. Go to [eggz.ai](https://eggz.ai) or [eggz.ai/try](https://eggz.ai/try) and drop the receipt again.
 
 - **The page stays on Waiting for your sign-in…**
-  The sign-in window may be behind your browser or may have closed before sign-in finished. Select **Cancel and go back** to return to **Continue, it's free**, then try again. Your read receipt stays on the page.
+  The small sign-up window may be behind your browser window. Bring it to the front to finish signing up, or close it to let the page go back to **Continue, it's free** by itself. You can also select **Cancel and go back** without losing your receipt, then try again.
 
-- **You went straight to the eggz app instead of the try page**
-  You are already signed in to eggz. Any receipt you dropped on [eggz.ai](https://eggz.ai) goes into your account automatically, the same as an upload inside the app. Check your account to see it.
+- **The receipt is not in your account after signing up or signing in**
+  A receipt does not go into an account when the read on the try page failed, or when the account has no documents left. If the read failed, try again with a clearer receipt. If your account has no documents left, the receipt cannot be added until documents are available in your account.
+
+- **You went straight to the eggz app after dropping a receipt on eggz.ai**
+  You are already signed in to eggz, so the receipt went straight into your account. Open your eggz account to see it.

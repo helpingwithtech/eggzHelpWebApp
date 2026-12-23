@@ -2,7 +2,7 @@
 title: "Invoices and Quotes"
 description: "View sales invoices and quotes synced from Xero in eggz, track payment status, filter by customer, and monitor your sales pipeline at a glance."
 icon: "file-invoice-dollar"
-version: 6
+version: 7
 created: 2026-03-13
 updated: 2026-12-23
 covers:
@@ -224,6 +224,6 @@ The two documents link to each other from then on: the quote shows an **Invoice*
 
 ### Quotes in analytics
 
-Open quotes feed into the **Quote Pipeline** widget on the dashboard. The total shows the value of this month's open quotes only — any draft, sent or accepted quote with no invoice yet. Declined and invoiced quotes are not in the total or the chart. The six-month chart shows this month and the five months before it, putting each open quote in the month of its Expected Close date (or its quote date if synced from Xero), so the total is the same figure as the last month of the chart (this month). The percentage compares this month's open quotes with last month's by those same dates. Click a month in the chart to open the quotes for that month. Quotes are not revenue yet, so the widget keeps them apart from your income.
+Open quotes feed into the **Quote Pipeline** widget on the dashboard. The total shows the value of this month's open quotes only — any draft, sent or accepted quote with no invoice yet. Declined and invoiced quotes are not in the total or the chart. The six-month chart shows this month and the five months before it, so the total is the same figure as the last month of the chart (this month). An open quote made in eggz that is not in Xero counts in the month of its Expected Close date, or the month it was made if it has no Expected Close date. An open quote in Xero — whether synced from Xero or published from eggz — counts in the month of its quote date in Xero; a quote published from eggz moves to that month at the next sync from Xero. The percentage compares this month's open quotes with last month's by those same dates. Click a month in the chart to open the quotes for that month. Quotes are not revenue yet, so the widget keeps them apart from your income.
 
 <Note>If you can publish quotes to Xero, you can edit, delete and [convert](#converting-a-quote-to-an-invoice) a quote synced from Xero in eggz. Edits to the customer, reference, status, Valid Until, currency or line items are saved in Xero first and then in eggz; Owner, Expected Close, Win Likelihood and Terms & Notes are kept in eggz only. Xero refuses changes to the line items, amount, currency, Valid Until or reference of a quote that is **Accepted**, **Declined** or **Invoiced**, and refuses changing the status back to **Draft**. When Xero refuses, eggz changes nothing and says why. Deleting a quote deletes it in Xero first and then in eggz, and converting it marks it invoiced in Xero first and then creates the draft invoice in eggz. A quote you **draft in eggz** can also be published to Xero as a draft. See [Publish invoices & quotes to Xero](/help/guides/publish-to-xero).</Note>

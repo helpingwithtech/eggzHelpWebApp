@@ -2,7 +2,27 @@
 title: "How Xero receipts become expenses"
 description: "eggz turns each Xero receipt into an expense, or keeps it as proof of payment on a bill, so the same purchase is never included twice."
 icon: "link"
+version: 1
+created: 2026-07-08
+updated: 2026-12-24
+covers:
+  - helpingwithtech/eggzWebApp:app/(organization)/receipt/[id]/page.tsx
+  - helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx
+  - helpingwithtech/eggzWebApp:components/receipts/ReceiptOverrideControls.tsx
+  - helpingwithtech/eggzWebApp:components/receipts/ReceiptGstControl.tsx
+  - helpingwithtech/eggzWebApp:components/receipts/PairReviewList.tsx
+  - helpingwithtech/eggzWebApp:components/receipts/TeamApprovalBadge.tsx
+  - helpingwithtech/eggzWebApp:components/settings/EmailInSettingsCard.tsx
+  - helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx
+  - helpingwithtech/eggzWebApp:convex/receipts.ts
+  - helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts
+  - helpingwithtech/eggzWebApp:convex/lib/receiptConsequenceSignals.ts
+  - helpingwithtech/eggzWebApp:convex/lib/documentPairs.ts
+  - helpingwithtech/eggzWebApp:convex/lib/receiptBillPublish.ts
+  - helpingwithtech/eggzWebApp:lib/reading/readFailureOutcome.ts
+  - helpingwithtech/eggzWebApp:lib/eggheadz/waitingSources.ts
 ---
+Updated 24 Dec 2026.
 
 ## A receipt is proof of a purchase
 
@@ -72,6 +92,7 @@ The **Process** panel names the receipt's stage and explains it in a line:
 | **Needs a decision** | eggz needs you to choose how to record it: it's proof of payment for a bill, or its own expense. |
 | **Looks like a bill** | An invoice still to be paid. It isn't included until you record it. |
 | **Expense** | Recorded as its own expense. |
+| **Recorded as a bill** | The bill eggz made from this document carries the amount, so the purchase is only counted once. Shown on a document turned into a bill with **Record as a bill** or **This is actually a bill**, before and after the bill is paid. |
 | **Proof of payment** | Attached to a bill as proof of payment. The bill carries the amount, so the purchase is included once, not twice. |
 | **Combined** | Combined with another document as the same purchase. The main document carries the amount, so it's included once, not twice. |
 | **Published to Xero** | Sent to Xero. |
@@ -84,7 +105,7 @@ The button at the top of the page matches the stage:
 
 - **Needs a decision → Resolve.** Opens a short menu: **Attach as proof of payment…** or **Create expense**.
 - **Needs review (no date) → Add a date.** Jumps to the date fix on the same page — see [Receipts without a date](/help/guides/receipt-dates).
-- **Proof of payment / Published to Xero → View bill.** Opens the bill the receipt pays.
+- **Recorded as a bill / Proof of payment / Published to Xero → View bill.** Opens the bill eggz made from the document, or the bill the receipt pays.
 - **Expense →** no top button — publishing is its own **Publish to Xero** step further down the page, so it never competes for the same slot. The panel says *"Publish it to Xero below when you're ready."*
 
 ### Attaching proof of payment to a bill

@@ -49,7 +49,7 @@
       "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": "9ee3b5384e1a63e51afaa529bbb43e805c719b9fe402e5e768c3e301196f52c2"
     },
     "helpingwithtech/eggzWebApp:convex/bills.ts": {
-      "helpingwithtech/eggzWebApp:convex/bills.ts": "f76c77bca935f14d2779315749d5ca662089263a5f13b4b61fe1a1d6707cea12"
+      "helpingwithtech/eggzWebApp:convex/bills.ts": "2d65ca50c8283e511c9c96338f7ee3b8f5f07857a9e137d98ddceb227ef09dc7"
     },
     "helpingwithtech/eggzWebApp:convex/documentPairs.ts": {
       "helpingwithtech/eggzWebApp:convex/documentPairs.ts": "bcc16e7e889729d580bade759d9ffb871d2f01ee496b5c2230226e59cf0c257d"
@@ -57,8 +57,14 @@
     "helpingwithtech/eggzWebApp:convex/lib/accounting/purchaseTax.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/accounting/purchaseTax.ts": "0930877255f6b952f4e02cbc15cb5f3f0bc21dc1a63de4eb190464233ee363b6"
     },
+    "helpingwithtech/eggzWebApp:convex/lib/billDueDate.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billDueDate.ts": "6bf662e239cdb9c48d3d466f53430ba5d91cdd676046093a60b0491eda18fd2b"
+    },
     "helpingwithtech/eggzWebApp:convex/lib/billLifecycle.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/billLifecycle.ts": "9db6e42eac4406a6053cd18642b2ba53ee998b0e106e662d0d38b579bb32f815"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billPaper.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billPaper.ts": "572319e710b18b688504a89b2aea69171748333048102ab45b83785d943d1a44"
     },
     "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": "0c6aaf165e465c14346c3f991b5128d8c5353d6b9088be67f7a50de2ad0a32f4"
@@ -88,7 +94,7 @@
       "helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts": "c934d34331d5708512825bd221448504fc3ba9f53d761428abb84663855c6620"
     },
     "helpingwithtech/eggzWebApp:convex/lib/receiptBillPublish.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/receiptBillPublish.ts": "660b180558967ac23563749411047e66f2ddb9feb9654177227680b75bb556f9"
+      "helpingwithtech/eggzWebApp:convex/lib/receiptBillPublish.ts": "7e154958cad16132c455effc3a567ed014ba11ba36289a7a335045adff2393ac"
     },
     "helpingwithtech/eggzWebApp:convex/lib/receiptConsequenceSignals.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/receiptConsequenceSignals.ts": "0f207c6f293e220a4399292d51687f5a243f78fadab04dae7da382fa0e1a7056"
@@ -124,6 +130,6 @@
       "helpingwithtech/eggzWebApp:lib/reading/readFailureOutcome.ts": "bafedb077d1a68f8371e7b65bb67f8363c2350e654e78475cb2bfd186edca642"
     }
   },
-  "doc": "93eeb272565f5c378e21868f42ddba8c31934b6899e3bb30d072a869191842a0",
-  "reason": "Read against eggzWebApp PR 2838 at 6566a790. The way out when a total is lower than the saved GST gives the correct figures with the app's own functions for no item, one item and two items, each with no total, an unreadable total and a readable total. View bill depends on the link to a bill. All 41 covers paths exist."
+  "doc": "b53634f2468c5dc5dc485f9f2c21663c923697d06e06a8d807204a15938db8df",
+  "reason": "The due date and document sentences were read against web pull request 2837 at 632f46c48: the bill takes the due date the document prints, or the document's date when there is none or it is earlier, never one worked out from payment terms, and none when there is neither. All true."
 }

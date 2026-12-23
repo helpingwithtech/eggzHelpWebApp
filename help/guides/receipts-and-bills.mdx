@@ -2,7 +2,7 @@
 title: "How Xero receipts become expenses"
 description: "eggz turns each Xero receipt into an expense, or keeps it as proof of payment on a bill, so the same purchase is never included twice."
 icon: "link"
-version: 17
+version: 19
 created: 2026-07-08
 updated: 2026-12-24
 covers:
@@ -47,6 +47,8 @@ covers:
   - helpingwithtech/eggzWebApp:convex/lib/lineReconciliation.ts
   - helpingwithtech/eggzWebApp:lib/money/reconcile.ts
   - helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billPaper.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billDueDate.ts
 ---
 Updated 24 Dec 2026.
 
@@ -445,6 +447,8 @@ Before you record it as a bill, make sure the document has a readable total (ent
 2. Choose one of the two buttons:
    - **Record as a bill** makes a draft bill from it for you to approve. If an orange note appears first, nothing is made yet — click **Create the bill anyway** to make the draft bill, or **Don't make the bill** to close the note and change nothing. Once the bill is made, the message *"Recorded as a bill."* shows, the stage changes to **Recorded as a bill**, and **View bill** appears at the top of the page.
    - **It's already paid** records it as its own expense. The message *"Recorded as an expense."* shows and the stage changes to **Expense**.
+
+A draft bill made with **Record as a bill** or **This is actually a bill** gets the due date eggz read on the document. If eggz read no due date, or one before the document's date, the bill gets the document's date as its due date (eggz does not work out a due date from payment terms, and a document with neither date gives a bill with no due date). The bill page shows the document to everyone who can open the receipt — see [the bill page guide](/help/guides/bill-page#see-the-document-behind-a-bill).
 
 There is no third button to leave the document out. **Don't make the bill** appears only after you click **Record as a bill**, and only when an orange note comes first. **It's already paid** has no Undo button — if the document is really a bill, use **This is actually a bill** on the same page.
 

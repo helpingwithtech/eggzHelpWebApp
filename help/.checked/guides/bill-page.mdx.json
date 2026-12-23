@@ -3,6 +3,9 @@
     "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": {
       "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": "4d1dba747bca0c2ab209ef91444cd4fffe2fbc81688c31204c5f30a5e0296f79"
     },
+    "helpingwithtech/eggzWebApp:app/(organization)/receipt/[id]/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/receipt/[id]/page.tsx": "d8411dd287c07ed7e3f72398e764b90a17599aabb40f7ebd767ca2598f941171"
+    },
     "helpingwithtech/eggzWebApp:components/bills/ApproveBillAction.tsx": {
       "helpingwithtech/eggzWebApp:components/bills/ApproveBillAction.tsx": "c834ed05f2cc9ed548491b05a3e1656c9c961c8df9c08a7e568e2a7f4834d84c"
     },
@@ -54,8 +57,14 @@
     "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": {
       "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": "92f55fb268f4b4e94b733715aff409c4402d27bb53f9b971b4ca5aae1c76cb76"
     },
+    "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": "2d5895849bf9a1e05fa489357b5a05a673091f2229f0e0ff591d127e916087d3"
+    },
+    "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": "9ee3b5384e1a63e51afaa529bbb43e805c719b9fe402e5e768c3e301196f52c2"
+    },
     "helpingwithtech/eggzWebApp:convex/bills.ts": {
-      "helpingwithtech/eggzWebApp:convex/bills.ts": "f76c77bca935f14d2779315749d5ca662089263a5f13b4b61fe1a1d6707cea12"
+      "helpingwithtech/eggzWebApp:convex/bills.ts": "2d65ca50c8283e511c9c96338f7ee3b8f5f07857a9e137d98ddceb227ef09dc7"
     },
     "helpingwithtech/eggzWebApp:convex/lib/billApprove.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/billApprove.ts": "3366b8eab26d0747ec316578579cde44e46463d3d6e3306998f358d2b20675c8"
@@ -65,6 +74,9 @@
     },
     "helpingwithtech/eggzWebApp:convex/lib/billLines.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/billLines.ts": "f259e5082a86e20269d45bc0aad32b7ad791081f7938ff6485a48789d779d367"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billPaper.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billPaper.ts": "572319e710b18b688504a89b2aea69171748333048102ab45b83785d943d1a44"
     },
     "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": "0c6aaf165e465c14346c3f991b5128d8c5353d6b9088be67f7a50de2ad0a32f4"
@@ -87,6 +99,9 @@
     "helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts": "c934d34331d5708512825bd221448504fc3ba9f53d761428abb84663855c6620"
     },
+    "helpingwithtech/eggzWebApp:convex/lib/receiptBillPublish.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/receiptBillPublish.ts": "7e154958cad16132c455effc3a567ed014ba11ba36289a7a335045adff2393ac"
+    },
     "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "bb2dde32a39ed33526f7b81f3a75ff9973fd2a2579fad33d804a54ff50af31ac"
     },
@@ -103,6 +118,6 @@
       "helpingwithtech/eggzWebApp:lib/money/rateOverride.ts": "b4ae33bd50d81ad881ae8e29d58fb3f2a703b0e7a820105bdc9474f169c8236e"
     }
   },
-  "doc": "476d30477487e8f890452a024dff3c9da043424ca5bffb166b7f4d485b9637e1",
-  "reason": "Version 11 is right, its changed sentences read word for word against eggzWebApp pull request 2831 at a099516fd (helpingwithtech/eggzWebApp#2747). The box and the message of ApproveBillAction.tsx are quoted exactly. approvedBillStatus in billApprove.ts gives PAID only when nothing is due and more than 0 was paid, so a bill paid in full, such as one from a paid receipt, gets the paid words; a bill with money due, a part paid bill and a 0.00 bill with nothing paid keep the words for Bills you need to pay and become AUTHORISED. page.tsx passes the same rule to the box, and the message reads the status that bills.approve saved."
+  "doc": "7ce19b1be784082e93bc9674c062445bb3068a406da26cfb08ed173b927a7194",
+  "reason": "Second documents review against web pull request 2837 at 955c314b9: the two redrafted points (when No document attached shows on a bill made from a receipt, and the order that publishes a receipt whose payment was removed and counts the purchase once in Cash) are true of the code, and the covers list now names the receipt page, its Resolve menu and the Publish to Xero card."
 }

@@ -39,6 +39,9 @@
     "helpingwithtech/eggzWebApp:convex/lib/billApprove.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/billApprove.ts": "3366b8eab26d0747ec316578579cde44e46463d3d6e3306998f358d2b20675c8"
     },
+    "helpingwithtech/eggzWebApp:convex/lib/billPaper.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billPaper.ts": "572319e710b18b688504a89b2aea69171748333048102ab45b83785d943d1a44"
+    },
     "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": "0c6aaf165e465c14346c3f991b5128d8c5353d6b9088be67f7a50de2ad0a32f4"
     },
@@ -52,6 +55,6 @@
       "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "bb2dde32a39ed33526f7b81f3a75ff9973fd2a2579fad33d804a54ff50af31ac"
     }
   },
-  "doc": "79fa527479e008a2b80cce955f0b6a093b8458be0345781fee06f937fc7b3e8c",
-  "reason": "Still right for eggzWebApp pull request 2831 at a099516fd (helpingwithtech/eggzWebApp#2747). The change in the bill page only passes approvedBillStatus to the approval box, which picks its words. The guide quotes neither text. Its sentences stay true: the box shows the bill number and amount, a bill still owed becomes AUTHORISED and is in Bills you need to pay, and a bill made from a paid receipt becomes PAID and is not."
+  "doc": "95d83dbfd4ea271360c5fad3a3f60ae1cb9ba22e1f2e085c2dcfd616fdcfe2c8",
+  "reason": "The Bill detail page part was read against web pull request 2837 at 632f46c48: a bill made from a receipt shows the receipt's file to a person who can open the receipt, every other bill has no file, and a bill drafted by an automation starts with no attached receipt. All true."
 }

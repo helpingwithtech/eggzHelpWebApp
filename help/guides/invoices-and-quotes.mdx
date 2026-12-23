@@ -2,7 +2,7 @@
 title: "Invoices and Quotes"
 description: "View sales invoices and quotes synced from Xero in eggz, track payment status, filter by customer, and monitor your sales pipeline at a glance."
 icon: "file-invoice-dollar"
-version: 15
+version: 16
 created: 2026-03-13
 updated: 2026-12-24
 covers:
@@ -200,6 +200,8 @@ Click a quote to view:
 
 - All list fields plus notes
 - **Edit** to open **Edit quote**, change the quote and save it — shown on a quote that is not in Xero, and on a quote that is in Xero if you can [publish quotes to Xero](/help/guides/publish-to-xero) (saving updates the quote in Xero too)
+
+  When an accounting system is connected and you open **Edit quote** for a quote that is not in the accounting system, a line item saved with no tax rate starts on the default tax rate only when the defaults under **Account mappings** give the same tax as the quote was saved with, to the cent. When the defaults give a different tax, that line item's **Tax rate** box stays empty, and its **Account** box stays empty too when no account was saved. The tax and total of the quote then stay as they were saved until you add or remove a line item, or change a quantity, unit price, or tax rate. After one of those changes, eggz works out the tax and total again. Picking an **Account** for a line item with no tax rate also fills in that account's default tax rate, if it has one, which is a change of tax rate too.
 - **Download** for the PDF (if attached), and **View branded PDF** for a quote that is in Xero
 - A **Publish to Xero** card on a quote you created in eggz
 - **View invoice** to open the invoice this quote became — shown on a converted quote, if you can open that invoice

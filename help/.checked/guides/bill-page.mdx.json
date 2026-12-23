@@ -1,0 +1,63 @@
+{
+  "covers": {
+    "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": "a97255f9fec490e58919613e0f377b66a4929ca153f5ee61015104ff334bf66b"
+    },
+    "helpingwithtech/eggzWebApp:components/bills/ApproveBillAction.tsx": {
+      "helpingwithtech/eggzWebApp:components/bills/ApproveBillAction.tsx": "9fecbce067bc40327b61497955a767c3dd02c5c209f85201bebc8d9a502d0ec2"
+    },
+    "helpingwithtech/eggzWebApp:components/bills/BillEvidenceReceipts.tsx": {
+      "helpingwithtech/eggzWebApp:components/bills/BillEvidenceReceipts.tsx": "01ede0ff10e0fb97c357b20035e31f208dfc52a1857cc74de9d21a2ab5ffe4a2"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": "5914a628b6dc655c2adb11d677a3ad0e592cb8b7f9e25f2273cd59a7fe1d343b"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/ConversionNote.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/ConversionNote.tsx": "1d062fcc04833272517f5545fd9318eb286e71e1dfbc62ae98efc9f8493258f3"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": "69e6c3d4923da21b9e2c1d952ca20158de215012b99381f25394fed95d0b0f06"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "0fbaefe2f1f236d06e911bb0312023edf1f7c0c036eb64a849312c4119367ffb"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a670e3484f173717e340ccfeda3af7dad048c42baef5b3a2ce4018070e1655a9"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/FieldSection.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/FieldSection.tsx": "d4e848383a358594a821474afd1b91ccb9e163d310c2a0ab6ca69a69aa7554fc"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx": "f44da5864efa083fbcc30345eba0ff4100842e6b6a852ee5d41e21dae629a5ac"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/RateOverrideControl.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/RateOverrideControl.tsx": "586dcea68c1a765869305dacecbbd07e3e5004a37ae3081e122f329a73b98fa6"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": "22a3f6648290541820524960f8b8db18203dae592c4c9daff71ca44c50bb3f8f"
+    },
+    "helpingwithtech/eggzWebApp:convex/bills.ts": {
+      "helpingwithtech/eggzWebApp:convex/bills.ts": "0401efff60fbd82a87438bf0b8e054baabd1c836d8efd056b15e81894f302814"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billApprove.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billApprove.ts": "3366b8eab26d0747ec316578579cde44e46463d3d6e3306998f358d2b20675c8"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billLines.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billLines.ts": "f259e5082a86e20269d45bc0aad32b7ad791081f7938ff6485a48789d779d367"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": "7f1591669c723d6e4a10efe8498c992f50690b094c1f98da06559d80ba9036ba"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts": "c934d34331d5708512825bd221448504fc3ba9f53d761428abb84663855c6620"
+    },
+    "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": {
+      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "62551b2ee2ab0e71bc77f6f5ba85d471ab6ca479e4ddd41ea0514a4db0d9d042"
+    },
+    "helpingwithtech/eggzWebApp:lib/money/rateOverride.ts": {
+      "helpingwithtech/eggzWebApp:lib/money/rateOverride.ts": "b4ae33bd50d81ad881ae8e29d58fb3f2a703b0e7a820105bdc9474f169c8236e"
+    }
+  },
+  "doc": "fb7b9621ad3ff63f3eacbfa7d3710ea51ac19eb3192b679538c25573a51ffa8d",
+  "reason": "Read against the web code of eggzWebApp pull request 2686 at a55c146da: the Xero sync removes the lines of a receipt's bill once it is voided or deleted in Xero, and Open in Xero and Evidence receipt stay, as the guide now says."
+}

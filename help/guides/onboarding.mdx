@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with eggz"
-version: 10
+version: 11
 created: 2026-03-13
 updated: 2026-12-23
 covers:
@@ -91,14 +91,24 @@ Before you start, have an email address or a Google account ready.
   <Step title="Create your workspace">
     Next, eggz shows **Set up your workspace** with both boxes filled in already:
 
-    - **Workspace name**: Needs at least 3 characters. It does not have to be your legal business name. You can change it later in **Settings > General**.
+    - **Workspace name**: Needs between 3 and 80 characters. It does not have to be your legal business name. You can change it later in **Settings > General**.
     - **Company domain**: Taken from your email address. If you use a well-known public email service, eggz fills in a made-up domain that you can keep or replace with your business domain. You can only change it on this screen, before you click **Create workspace**. No page in **Settings** can change it later. To add teammates later, an admin invites them in **Settings > Users**.
 
     1. Check **Workspace name** and **Company domain**.
     2. Change either box if needed.
     3. Click **Create workspace**. eggz creates your workspace and opens the welcome.
 
-    If a message appears under **Workspace name** (for example, if it is empty, has fewer than 3 characters, or cannot be used) or under **Company domain** (if it is empty), fix the highlighted box and click **Create workspace** again. If an error appears below **Create workspace**, try clicking **Create workspace** again.
+    If a message appears under **Workspace name** (if it is empty, has fewer than 3 characters, or uses characters eggz does not allow) or under **Company domain** (if it is empty), fix the highlighted box and click **Create workspace** again.
+
+    A message below **Create workspace** can have several causes, including a refused **Company domain** (domain refusals appear below the button, not under the **Company domain** box). Clicking **Create workspace** again without changing anything only helps for a temporary fault, such as when eggz could not save your workspace.
+
+    - **Domain already used by another workspace**: Another workspace already uses that domain. This is normal if someone from your company already created a workspace, because eggz fills in the domain from your email address. Clicking again with the same domain gets the same refusal. Ask a teammate to invite you, or enter a different domain and click **Create workspace**.
+    - **Domain not valid or personal email service**: eggz refuses public email services, full web addresses, email addresses, and text with no dot. Clicking again with the same domain gets the same refusal. Enter a business domain with nothing before or after it (for example, `yourcompany.com`) and click **Create workspace**.
+    - **Workspace name longer than 80 characters**: Enter a shorter name (between 3 and 80 characters) and click **Create workspace**.
+    - **Account already has a workspace**: Every click is refused because your account already belongs to a workspace. Go to [app.eggz.ai](https://app.eggz.ai) to open it.
+    - **Temporary fault**: If eggz could not save your workspace right now, click **Create workspace** again.
+
+    For the fix for each error message, see the **Troubleshooting** section on this page.
 
     If you added a document in [Try eggz without an account](/help/guides/try-eggz) and then signed up, you do not see **Set up your workspace**. eggz makes the workspace for you and opens the welcome. The **What should we call you?** screen can still come first. You can change your workspace name later in **Settings > General**.
   </Step>

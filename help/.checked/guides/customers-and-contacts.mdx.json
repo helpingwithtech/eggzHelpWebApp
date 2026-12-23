@@ -85,7 +85,7 @@
       "helpingwithtech/eggzWebApp:components/forms/CreateAccountForm.tsx": "73698b05f371ed5d052c8b271b88e7fc9763ec1af71711e4652624da0a98ce57"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": {
-      "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": "a0c1577639166d4bb9bb5451d6dd25e2caef04a38590ab7ebd0862a93e5c1c61"
+      "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": "06b5d2b7cb4373d8971831d05e175afda683a81434c2297004c8cff07d2c6d0a"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": {
       "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": "6a68a29c4acdf383cd8be6bbc0eb1048e2cfd073e9725988308ab7c7acf3ee53"
@@ -121,7 +121,7 @@
       "helpingwithtech/eggzWebApp:convex/accounts.ts": "0586026b578f1ca7bd301c86b23b270129b37505317866a9d12e780ff37c5107"
     },
     "helpingwithtech/eggzWebApp:convex/lib/analytics.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/analytics.ts": "f350cba4820399e7d6fbd991ece80c22fce88fd16b4202a1ee22d1a5709c0d25"
+      "helpingwithtech/eggzWebApp:convex/lib/analytics.ts": "896ae9a3253fde6ba19f359c647df8e80e4a032979e0711c91f850e346c53950"
     },
     "helpingwithtech/eggzWebApp:convex/lib/customerEdits.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/customerEdits.ts": "5cd4cdceba119e9a1fef956e6354e2055c499eea325d5f618e38681e3f063217"
@@ -143,11 +143,8 @@
     },
     "helpingwithtech/eggzWebApp:convex/xero/customerEditActions.ts": {
       "helpingwithtech/eggzWebApp:convex/xero/customerEditActions.ts": "8c109b129b32c6e157462583701f0477010552f9180888e79ced7ca52596ff92"
-    },
-    "helpingwithtech/eggzWebApp:lib/copy.ts": {
-      "helpingwithtech/eggzWebApp:lib/copy.ts": "db4fa174f50df05b7e1c04cea4dec12ff3ee34f3b6f3d3c93fd4b0ad2bba6c77"
     }
   },
-  "doc": "33967e118bb61f3bdb88f768bec8b47df0622ff0343f3192aff916a74f3e7075",
-  "reason": "eggzWebApp pull request 2686 makes New Bill send its typed lines and limits a description to 2,000 characters, and changes only a comment in convex/lib/analytics.ts. The supplier steps in New Bill and the totals on a customer's page stay as the guide says."
+  "doc": "b439e0fea80d91f8b2a019939528bd5e2dcb1bded634553c883f296cbe566ef5",
+  "reason": "eggzHelpWebApp PR 229 took only lib/copy.ts of eggzWebApp off the covers list. No word of the guide changed. The 48 files still on the list are on eggzWebApp main the same as at the last stamp, and each sentence the guide takes from lib/copy.ts is still the same there, so every statement is still true."
 }

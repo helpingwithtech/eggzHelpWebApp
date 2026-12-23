@@ -1,0 +1,171 @@
+{
+  "covers": {
+    "helpingwithtech/eggzChromeExtension:src/components/AuthGate.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/AuthGate.jsx": "58aea3009a9e4bb433f437e38505ba6bed29c2f8e9d94de0079e6b6af5f083a4"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
+    },
+    "helpingwithtech/eggzWebApp:actions/createOrganization.ts": {
+      "helpingwithtech/eggzWebApp:actions/createOrganization.ts": "79469510d8b02277d98ebeebbd983f33f96ff4a442d29abbbb2b695c6cdd2dc0"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/page.tsx": "d4124958ae87b74bc4cf98c6a44f5213314dae6460c6e151d01dde62d5279d76"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/settings/integrations/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/settings/integrations/page.tsx": "09b0f8ccd3c0022aa8c8579b034ab54eacab716171a81334d488cebbf211ca87"
+    },
+    "helpingwithtech/eggzWebApp:app/api/founding/claim/route.ts": {
+      "helpingwithtech/eggzWebApp:app/api/founding/claim/route.ts": "da24bb2a045d930488dd6e443d364e9216a9cd2eb3f9bd4c5e41c08674f2e33f"
+    },
+    "helpingwithtech/eggzWebApp:app/extension/auth/success/auto-close.tsx": {
+      "helpingwithtech/eggzWebApp:app/extension/auth/success/auto-close.tsx": "5c0d5ff0c5f3bfb17eb93829f97d31ed67ad16721f92d15848e17cf85783994c"
+    },
+    "helpingwithtech/eggzWebApp:app/extension/auth/success/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/extension/auth/success/page.tsx": "5002d981e876e4cd862ad899186f5aaecc58d774a31cb6ec162a314f583b938f"
+    },
+    "helpingwithtech/eggzWebApp:app/onboarding/founding/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/onboarding/founding/page.tsx": "723a564c72e7f62af3d4ff8c1ba28c0ee9fb4063101647b09ec7ff5ada45f5c9"
+    },
+    "helpingwithtech/eggzWebApp:app/onboarding/instant/route.ts": {
+      "helpingwithtech/eggzWebApp:app/onboarding/instant/route.ts": "63970c2627453e39ee0490ba684f97c3cef1d37983810a040458e3346fc175df"
+    },
+    "helpingwithtech/eggzWebApp:app/onboarding/name/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/onboarding/name/page.tsx": "96a0be969491c72d9469f9755f55721b6d16a8bb5582ebd5ae2654b83b60a187"
+    },
+    "helpingwithtech/eggzWebApp:app/onboarding/organization/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/onboarding/organization/page.tsx": "6ee4683174ef1d2c2c71b8f9ba1133fa1b1fcc6d06717e4914d46d5c2a4c7a77"
+    },
+    "helpingwithtech/eggzWebApp:app/onboarding/welcome/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/onboarding/welcome/page.tsx": "5b595a95c553c11e6a501e585f7e2ae434e791af1f4201e7257d671bdcf28d92"
+    },
+    "helpingwithtech/eggzWebApp:app/onboarding/wizard/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/onboarding/wizard/page.tsx": "9fa32388170229ff786c29ee8a60b8973a958571681bcafb399454cb0310107f"
+    },
+    "helpingwithtech/eggzWebApp:components/PDFDropzone.tsx": {
+      "helpingwithtech/eggzWebApp:components/PDFDropzone.tsx": "b1b5eeba47bb00edccf81e55ea7341945fad679da91f601c3ffc8d2e80b029fa"
+    },
+    "helpingwithtech/eggzWebApp:components/billing/FoundingClaim.tsx": {
+      "helpingwithtech/eggzWebApp:components/billing/FoundingClaim.tsx": "93108840b99563a37553632c6417cee615507a02b5c34c163a31f7c67b96c5df"
+    },
+    "helpingwithtech/eggzWebApp:components/onboarding/FoundingClaimCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/onboarding/FoundingClaimCard.tsx": "04cdd0d6b74c4694fbf6ff4011f0f6463e98f8366ec3fb7f34772a5de4a02276"
+    },
+    "helpingwithtech/eggzWebApp:components/onboarding/FoundingWelcome.tsx": {
+      "helpingwithtech/eggzWebApp:components/onboarding/FoundingWelcome.tsx": "c4f902f67addddb31819bb1117b11e11a65efad1720bebc8635dfe1a4a80bdce"
+    },
+    "helpingwithtech/eggzWebApp:components/onboarding/NamePromptForm.tsx": {
+      "helpingwithtech/eggzWebApp:components/onboarding/NamePromptForm.tsx": "3b7aab1656f426bc2e438e56b98a521312e990cf78ddc6626bf9e883aaeca1a8"
+    },
+    "helpingwithtech/eggzWebApp:components/onboarding/OrganizationOnboardingForm.tsx": {
+      "helpingwithtech/eggzWebApp:components/onboarding/OrganizationOnboardingForm.tsx": "43c006e2001effa5ec0378416eba139647f543de625015e71403401372de4d89"
+    },
+    "helpingwithtech/eggzWebApp:components/onboarding/WizardProgress.tsx": {
+      "helpingwithtech/eggzWebApp:components/onboarding/WizardProgress.tsx": "1482ba0952bf7dd2d2be5171e496babe2fdf0da61dfa4d2736dd453eca270dd0"
+    },
+    "helpingwithtech/eggzWebApp:components/onboarding/steps/AccountingMethodStep.tsx": {
+      "helpingwithtech/eggzWebApp:components/onboarding/steps/AccountingMethodStep.tsx": "1b874f2d6e41c6d1ed3dadaa5ddaa446fab0b53ebed2f7b21514d8e484b170bb"
+    },
+    "helpingwithtech/eggzWebApp:components/profile/ProfileForm.tsx": {
+      "helpingwithtech/eggzWebApp:components/profile/ProfileForm.tsx": "c7db1e304ff9f0c915692d463b602228d82623fb60f9cca127b89bcb08f22d0b"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/LineItemRow.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/LineItemRow.tsx": "d54953350472a896b98a21c7ae31f569b239665bf99007d272397964ebcbdab2"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/ReceiptDateFix.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptDateFix.tsx": "a1bd5d46d53f6b33de5f81ff9122b55c6d2ad2ea58f34146284afa8f8315f860"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/ReceiptGstControl.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptGstControl.tsx": "2cc3692de58e652784a11950709780e1c717ccd658ed3ea9345ca4026ab2d3c0"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/ReceiptLinesBox.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptLinesBox.tsx": "3518f17f8bba39c47930c00a456d2277da57aec33b073813907d8dc3fea1c18b"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/ReceiptOverrideControls.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptOverrideControls.tsx": "8ffb1616cb7a3ac3f185952765d67b1d6af0b173459d5709e8e6270302c88c0e"
+    },
+    "helpingwithtech/eggzWebApp:components/settings/EmailInSettingsCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/settings/EmailInSettingsCard.tsx": "c133a381e2dc14736d9d61428470afffe0fd4efe3bfd5161fbe5d0c4314990a4"
+    },
+    "helpingwithtech/eggzWebApp:components/settings/EmailInSlugPicker.tsx": {
+      "helpingwithtech/eggzWebApp:components/settings/EmailInSlugPicker.tsx": "5bf45113c5284af8c5b358412a817f9d506cedaf87dd4e0d2eef4f3a711345a5"
+    },
+    "helpingwithtech/eggzWebApp:components/settings/GeneralSettingsForm.tsx": {
+      "helpingwithtech/eggzWebApp:components/settings/GeneralSettingsForm.tsx": "e6f3a77634c3207513bc1e0347cd069e1e99485dff21b866981e7972bdcea858"
+    },
+    "helpingwithtech/eggzWebApp:components/settings/XeroAccountMappingCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/settings/XeroAccountMappingCard.tsx": "57328afce451240afbb015b1bc5ce3c1187eee7f95569b8e20ded44cb5493ac0"
+    },
+    "helpingwithtech/eggzWebApp:components/settings/XeroConnectionCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/settings/XeroConnectionCard.tsx": "e33d6d25f7b898f2c8147eed7b81f2e8bda3969948263628717d7b5a9695595b"
+    },
+    "helpingwithtech/eggzWebApp:components/settings/XeroDataSyncCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/settings/XeroDataSyncCard.tsx": "db7836ceb6b9da6355ccb9c7f4a0f7d4c2b80d846387f3d82ce96b50665ff69b"
+    },
+    "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": "9ee3b5384e1a63e51afaa529bbb43e805c719b9fe402e5e768c3e301196f52c2"
+    },
+    "helpingwithtech/eggzWebApp:components/xero/XeroTenantSelector.tsx": {
+      "helpingwithtech/eggzWebApp:components/xero/XeroTenantSelector.tsx": "5cf3c267066eee5b580f8958a4b5c26991773cc59a70da06bbc25242bb64231b"
+    },
+    "helpingwithtech/eggzWebApp:convex/emailIngest.ts": {
+      "helpingwithtech/eggzWebApp:convex/emailIngest.ts": "ae0553278054a7db51f3a27f56c214f12af04b647768f19f3b4db686bc2c0c79"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/captureFate.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/captureFate.ts": "6f1321fdd4cec2f74edf0eecba473a3ed772935bb479aae2137864f9cd7d2389"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/emailIngest.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/emailIngest.ts": "9ecb846bda1f909e4bd294afc4523be1fd698a2bc67c3382c832469bc74e3a9c"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": "7f1591669c723d6e4a10efe8498c992f50690b094c1f98da06559d80ba9036ba"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/planCatalog.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/planCatalog.ts": "7694b0006509928bfced326f9dbd90e997615ede935b4aae28c9ca6f65bfee1c"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/publishReceiptPlan.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/publishReceiptPlan.ts": "64602d6845c0e924ec07439237b590d194abaca821634c35e2aa2892b412fdd9"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/validators.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/validators.ts": "668b0f86f89089daa71159a03485b55d1bf7720f6d32d2b4f654e5663335ac5b"
+    },
+    "helpingwithtech/eggzWebApp:convex/welcomeStates.ts": {
+      "helpingwithtech/eggzWebApp:convex/welcomeStates.ts": "25ddf4115ddc26e0281ec383418bb9f5ed6f83dbe4bcd90330986a47acea9388"
+    },
+    "helpingwithtech/eggzWebApp:convex/xero/publishReceiptCore.ts": {
+      "helpingwithtech/eggzWebApp:convex/xero/publishReceiptCore.ts": "35b0b522b2467c3e59a17c9b236a2f26898b9066f18436559247dde439266055"
+    },
+    "helpingwithtech/eggzWebApp:lib/auth/namePrompt.ts": {
+      "helpingwithtech/eggzWebApp:lib/auth/namePrompt.ts": "d2146898d82058c220609aa6f972c15544643a0057c4011a35cfe32f9df20337"
+    },
+    "helpingwithtech/eggzWebApp:lib/billing/planLines.ts": {
+      "helpingwithtech/eggzWebApp:lib/billing/planLines.ts": "c3520f418da114b032d6ab933ec03df139b83c786471375d85b6f17d6e67e0fe"
+    },
+    "helpingwithtech/eggzWebApp:lib/founding/provision.ts": {
+      "helpingwithtech/eggzWebApp:lib/founding/provision.ts": "44657744de3f1db419ab91838ea5626978fa75c8a1498345ce66016b65c04995"
+    },
+    "helpingwithtech/eggzWebApp:lib/hooks/useEmailInAlias.ts": {
+      "helpingwithtech/eggzWebApp:lib/hooks/useEmailInAlias.ts": "0136a17543dcbe3fc9d656653c20b9deaaba5e285233c01ac343db4ee4284526"
+    },
+    "helpingwithtech/eggzWebApp:lib/onboarding/owedWelcome.ts": {
+      "helpingwithtech/eggzWebApp:lib/onboarding/owedWelcome.ts": "58b2920910afe10959307f63fa54e53f5633f2e37e83c7ac97493bbaac48c432"
+    },
+    "helpingwithtech/eggzWebApp:lib/orgOnboarding.ts": {
+      "helpingwithtech/eggzWebApp:lib/orgOnboarding.ts": "6d2cee3dd873a00f1783cd1b9dcfa57c844e02bbfa0cebcf0eff96ac87099bb2"
+    },
+    "helpingwithtech/eggzWebApp:lib/reporting/basisLabels.ts": {
+      "helpingwithtech/eggzWebApp:lib/reporting/basisLabels.ts": "0d1ee4f46361fa5bb7903d3df865a028f290910218c47f7d9d6232ae898fc672"
+    },
+    "helpingwithtech/eggzWebApp:lib/taxRowName.ts": {
+      "helpingwithtech/eggzWebApp:lib/taxRowName.ts": "68aa32ce8744f6c8c28ffb914f3cf2136c9ebafa41a07d0ed063012d125c3bd3"
+    },
+    "helpingwithtech/eggzWebApp:lib/upload/uploadDocuments.js": {
+      "helpingwithtech/eggzWebApp:lib/upload/uploadDocuments.js": "5715630d26549a1b4ca27fa8f45f7c4e6944e0ed886201fab33b7929c8e0f026"
+    }
+  },
+  "doc": "d43bd74a6fbae977738f8d8c178c7b29fc9bf2ef65914ce1570009d65212e193",
+  "reason": "Version 20 of the page is right. The lines that changed since version 18 were read against eggzWebApp commit b18fd581c9f24f7755e8c67694f89b31294edee5, which holds main with both pull request 2763 and pull request 2654, and the extension files on main. Only a person who manages the settings gets the Xero card on Settings, Integrations; everyone else sees no card and no message there that names Xero. The three files added to the covers list are described by the page."
+}

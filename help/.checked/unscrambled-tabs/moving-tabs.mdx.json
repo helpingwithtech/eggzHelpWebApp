@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "aaa6d172e8d6f29b75be13470a64000c364222e5c6895715090ae9e3936425f8"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0d4e0ec241d7a59fb3de133cfa462c900099b44738184f7a8f7b69d6b071972"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "313f2e1d639212a4dbd94cfaf7df7e9632862efd91ae2ed370a2ef73b441234c"
@@ -24,6 +24,9 @@
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
     },
+    "helpingwithtech/eggzChromeExtension:src/components/eggheadz/TabPlanCard.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/eggheadz/TabPlanCard.jsx": "aac346f7d60b3a40af4b03af7113c4371145838e3829c3a53396c0bdf9e0f87f"
+    },
     "helpingwithtech/eggzChromeExtension:src/dashboard/ResourcesPanel.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/ResourcesPanel.jsx": "6b658dcd0eeb6e5c826ecb00777de756b53382d3078fa8bd03314b83ab08ce78"
     },
@@ -45,10 +48,13 @@
     "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
+    "helpingwithtech/eggzChromeExtension:src/lib/tabPlan.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/tabPlan.js": "4e29a4c538c8d7ac21ff7545e17189bd7fd4911234415165f3dd18318f38f0d8"
+    },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "614683fd44938b1413868f871ad9b3cf3b3a9b1c3b7b95d4ced4ca8ba56599e4"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "8d54323a94d5599678214452f0a76a532ba002f1def35c69967575a7d9bf2417"
     }
   },
-  "doc": "50b625402664e1412e97d558e9ba8b44b9c9cf0469e4f62806563e39c85d625a",
-  "reason": "Read against eggzChromeExtension PR 1086 at d8a7b47b: the PR reads the open tabs and moves none. The places a tab, a group or a saved link can go, the label that follows the cursor and Undo are the same. No screen lets a person choose tabs for a question before issue 868."
+  "doc": "a613c52e22743612f32d8588504f03bc04b60eeead72528c0266fa61bdbe0383",
+  "reason": "Right for eggzChromeExtension PR 1087. Ask takes the selected tabs. A whole group is chosen with Ask about this group or by a drag of its heading onto the ask bar, and only then does the plan move the group as it is, with its name and colour. Nothing moves before the gold button, and the card's Undo goes away in the three cases that the guide names."
 }

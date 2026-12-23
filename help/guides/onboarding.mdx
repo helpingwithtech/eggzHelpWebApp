@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with eggz"
-version: 4
+version: 9
 created: 2026-03-13
 updated: 2026-12-23
 covers:
@@ -37,6 +37,18 @@ covers:
   - helpingwithtech/eggzWebApp:app/extension/auth/success/auto-close.tsx
   - helpingwithtech/eggzWebApp:app/api/founding/claim/route.ts
   - helpingwithtech/eggzWebApp:lib/billing/planLines.ts
+  - helpingwithtech/eggzWebApp:convex/lib/publishReceiptPlan.ts
+  - helpingwithtech/eggzWebApp:convex/xero/publishReceiptCore.ts
+  - helpingwithtech/eggzWebApp:convex/emailIngest.ts
+  - helpingwithtech/eggzWebApp:convex/lib/emailIngest.ts
+  - helpingwithtech/eggzWebApp:lib/reporting/basisLabels.ts
+  - helpingwithtech/eggzWebApp:lib/founding/provision.ts
+  - helpingwithtech/eggzWebApp:components/settings/EmailInSettingsCard.tsx
+  - helpingwithtech/eggzWebApp:components/settings/XeroAccountMappingCard.tsx
+  - helpingwithtech/eggzWebApp:convex/lib/planCatalog.ts
+  - helpingwithtech/eggzWebApp:convex/welcomeStates.ts
+  - helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx
 description: "Sign up, create your workspace, and take your first receipt through the welcome: pick your accounting method, connect Xero, and publish."
 icon: "rocket"
 ---
@@ -85,31 +97,51 @@ Before you start, have an email address or a Google account ready.
     2. Change either box if needed.
     3. Click **Create workspace**. eggz creates your workspace and opens the welcome.
 
+    If a message appears under **Workspace name** (for example, if it is empty, has fewer than 3 characters, or cannot be used) or under **Company domain** (if it is empty), fix the highlighted box and click **Create workspace** again. If an error appears below **Create workspace**, try clicking **Create workspace** again.
+
     If you added a document in [Try eggz without an account](/help/guides/try-eggz) and then signed up, you do not see **Set up your workspace**. eggz makes the workspace for you and opens the welcome. The **What should we call you?** screen can still come first. You can change your workspace name later in **Settings > General**.
   </Step>
 </Steps>
 
 ### Start from eggz Tab Manager & Bill Capture
 
-Before you start, install **eggz Tab Manager & Bill Capture** (our Chrome extension).
+Before you start, install **eggz Tab Manager & Bill Capture** (our Chrome extension) and have an email address or a Google account ready.
 
-1. Sign up from the extension. The browser tab shows **You're signed in** and closes by itself (if it stays open, you can close it).
-2. Continue in the eggz side panel in Chrome.
-3. When you visit [app.eggz.ai](https://app.eggz.ai), the welcome opens automatically only if your workspace has no documents yet. If you saved a document with the extension first, the welcome does not open by itself; everything the welcome sets up is also in **Settings**.
+1. In the extension, click **Get started**. The **Connect your eggz account** screen opens.
+2. Click **Sign in to eggz**. A browser tab opens with the eggz sign-in page.
+3. Click **Sign up** under the email field. The sign-up page opens.
+4. Sign up with your email or Google account.
+5. If **What should we call you?** appears, type your **First name**, add **Last name (optional)** if you want, and click **Save and continue**.
+6. On **Set up your workspace**, check or change **Workspace name** and **Company domain**, then click **Create workspace**. The browser tab shows **You're signed in** and closes by itself (if it stays open, you can close it).
+7. Continue in the eggz side panel in Chrome.
+
+If you clicked **Skip for now** on **Connect your eggz account**, or you are signed out in the extension, you can still create an account:
+
+- Click **Sign in to eggz** on the card in the extension chat, then click **Sign up** under the email field on the sign-in page.
+- Or, when you use **Bookmark** or pick a way to group tabs that needs eggz, click **Create a free account** on the sign-in sheet that opens. This opens the sign-up page directly.
+
+Once you are on the sign-up page, follow steps 4 to 7 above.
+
+When you visit [app.eggz.ai](https://app.eggz.ai), the welcome opens automatically only while your workspace has no documents yet. If you saved a document with the extension first, the welcome does not open by itself; everything the welcome sets up is also in **Settings**.
 
 ### Start from a personal invite
 
-Before you start, have the email address that the personal invite from the eggz team was sent to.
+Before you start, have the personal invite email from the eggz team and the email address it was sent to. The link in the invite email works for 14 days.
 
-1. Go to [app.eggz.ai](https://app.eggz.ai) and sign in with the email address the invite was sent to.
-2. If **What should we call you?** appears, type your **First name**, add **Last name (optional)** if you want, and click **Save and continue**.
-3. eggz opens the welcome straight away. Your workspace is already created, so you do not see **Set up your workspace**.
+1. Open the link in your invite email.
+2. Sign in with the email address the invite was sent to.
+3. If **What should we call you?** appears, type your **First name**, add **Last name (optional)** if you want, and click **Save and continue**.
+4. eggz adds you to the workspace it already made for you and opens the welcome straight away. You do not see **Set up your workspace**.
+
+Do not go straight to [app.eggz.ai](https://app.eggz.ai) without the invite link. If you sign in there instead, you are not added to that workspace; **Set up your workspace** appears, and creating a workspace there makes a second workspace without your business name or the note from the eggz team.
+
+If your invite link is older than 14 days and no longer works, contact support for a new invite.
 
 If you were invited to someone else's workspace, open the link in the invitation email and use the same email address that the invitation went to.
 
 ## Your first ten minutes: the welcome
 
-Every new workspace opens on the same welcome. A bar along the top shows five dots for the five steps.
+Every new workspace opens on the same welcome. A bar along the top shows five dots with no step names for the five steps.
 
 Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC, up to 25 MB) and your Xero sign-in details.
 
@@ -145,7 +177,7 @@ Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC
     When Xero is connected, eggz shows **Done while you connected Xero** with your receipt's merchant, total, and line items extracted. If eggz is still reading it, the screen updates automatically when it is ready. If you added two or three documents, each appears in its own row and publishing any one finishes setup.
 
     1. Click **Approve & publish to Xero**. The **Publish to Xero** box opens in the welcome, showing the contact, date, amount, and number of line items.
-    2. Choose an **Expense account (optional)**, or leave it blank to use your account mappings.
+    2. Choose an account under **Expense account (optional)**. Even though the label says optional, a new workspace has no account mappings yet, so leaving it blank is refused and nothing goes to Xero. You can leave it blank only after you set up account mappings in **Settings > Integrations** (on the Xero card, open **Xero settings**, then **Account mappings**).
     3. If the receipt goes to Xero as already paid, choose a **Bank account (paid from)**. The **Publish to Xero** button stays off until you choose one. If it goes to Xero as an unpaid bill, there is no bank account to choose.
     4. Click **Publish to Xero** (or click **Cancel** to close without publishing).
 
@@ -171,12 +203,16 @@ Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC
 
 ### Set up an email address for receipts
 
+Before you start, you must be a workspace admin (the person who creates a workspace is an admin).
+
 On the **Your pipeline is live** screen, you can claim your eggz email address right away.
 
 1. Under **Email integration**, click **Set up email integration**.
 2. In **Choose your eggz email address**, type only the first part of the address. Use 3 to 30 characters with lowercase letters, numbers, and hyphens, and no hyphen at the start or the end. Do not type a whole email address.
 3. Check the full address preview below the box; eggz adds the rest of the address for you.
 4. Click **Claim address**. When setup finishes, your full address appears so you can copy it and forward receipts to it.
+
+To change the address later (admin only), go to **Settings > Integrations**, open the menu on the **Email-in** card, and click **Change address**. The old address stops working at once, and mail sent to it goes back to the sender.
 
 ### Claim a founding place
 
@@ -213,7 +249,7 @@ Once you reach the dashboard, eggz begins working immediately:
   </Card>
 
   <Card title="Sync from Xero" icon="arrows-rotate" href="/help/guides/xero-sync">
-    Your invoices, bills, quotes, and contacts sync automatically from Xero.
+    When you connect Xero, eggz reads your contacts, invoices, bills, and quotes. After that, only contacts sync automatically (every 8 hours). To bring in new or changed invoices, bills, and quotes, open Xero settings on the Xero card in Settings &gt; Integrations and click Refresh.
   </Card>
 
   <Card title="Explore the dashboard" icon="chart-line" href="/help/guides/dashboard">
@@ -224,7 +260,7 @@ Once you reach the dashboard, eggz begins working immediately:
     Adjust your timezone, reporting currency, integrations, team members, and billing plan.
   </Card>
 
-  <Card title="Add the Chrome extension" icon="chrome" href="https://chromewebstore.google.com/detail/eggz-tab-manager-bill-cap/gfjdjhpcemmakhoaggnihfcohkmfcfcc">
+  <Card title="Add eggz Tab Manager & Bill Capture" icon="chrome" href="https://chromewebstore.google.com/detail/eggz-tab-manager-bill-cap/gfjdjhpcemmakhoaggnihfcohkmfcfcc">
     Get eggz Tab Manager & Bill Capture, our free Chrome extension, to capture bills from any page, take a whole billing page in one run, and organise your browser into a workspace per client. It is part of eggz.ai.
   </Card>
 </CardGroup>
@@ -269,12 +305,16 @@ Once you reach the dashboard, eggz begins working immediately:
     - Make sure you are signed in to the correct Xero account. If you have multiple Xero organisations, you are asked to choose which one to connect.
     - "That Xero connection didn't complete. Give it another go." means the Xero connection did not finish. Click **Connect Xero** again.
     - On the Xero organisation list, "No pending Xero connection found. Please try connecting again.", "Failed to load Xero organisations.", or "Failed to connect. Please try again." means eggz could not finish connecting to your organisation. Click **Connect Xero** under the message to start the Xero connection again.
-    - In **Settings > Integrations**, check the Xero card. If Xero is not connected, click **Connect**. If the connection expired ("Connection expired. Reconnect to keep syncing.") or stopped answering ("Xero stopped answering. Reconnect to keep syncing."), click **Reconnect**. The **Disconnect Xero** option only appears while Xero is connected.
+    - In **Settings > Integrations**, check the Xero card. If Xero is not connected, click **Connect**. If the connection expired ("Connection expired. Reconnect to keep syncing.") or stopped answering ("Xero stopped answering. Reconnect to keep syncing."), click **Reconnect**. The **Disconnect Xero** option appears only while Xero is connected, so it cannot be used for a failed connection.
   </Accordion>
 
   <Accordion title="My receipt won't publish to Xero">
     - "Add a date before publishing to Xero — Xero would otherwise stamp today's date.", or **Date** showing "Today's date will be used", means the receipt has no date. eggz does not publish a receipt without a date. Open the receipt from **Expenses > Receipts**, add the date on the receipt page, and publish from there.
-    - A message saying the receipt is missing its tax or GST amount (or asking you to set or check it) means eggz needs a tax amount before publishing. Open the receipt from **Expenses > Receipts**, set the tax amount on the receipt page (use `0` if the document has none), and publish from there.
+    - "This receipt has no GST amount recorded, so there is no way to tell whether its lines carry GST. Set the GST amount (enter 0 if the document has none), then publish again." means no tax amount is saved on the receipt. Open the receipt from **Expenses > Receipts**, set the tax amount on the receipt page (enter `0` if the document has none), and publish from there.
+    - "No tax rate in Xero matches this receipt's [tax] (\$[amount]). Check the [tax], then publish again." or "The [tax] on this receipt (\$[amount]) doesn't match [rate]% of its line items (\$[amount]). Check the [tax], then publish again." means the receipt has a tax amount, but it does not agree with the line items or with a tax rate in Xero. Open the receipt from **Expenses > Receipts**, correct the tax amount on the receipt page, and publish from there.
+    - A message starting with "No expense account is set for..." means no account was chosen and your workspace has no account mapping for the receipt, so nothing went to Xero. Choose an account under **Expense account (optional)** and click **Publish to Xero** again, or set a default account in **Settings > Integrations** (on the Xero card, open **Xero settings**, then **Account mappings**) and publish again.
+    - A message starting with "This receipt's figures don't add up:" means the line items, tax, and total do not match. Open the receipt from **Expenses > Receipts**, fix the total and line items (see [Editing amounts](/help/guides/editing-amounts)) or fix the tax amount on the receipt page, and publish again.
+    - "This receipt's [tax] fits two tax rates in Xero. Add it in Xero yourself." or a message starting with "Xero works out [tax] line by line" means eggz cannot publish that receipt to Xero. Add it in Xero by hand instead.
     - "No active bank accounts found in Xero. Sync your Xero accounts, then try again." means eggz has no active Xero bank account to pay the expense from. Go to **Settings > Integrations**, open **Xero settings** on the Xero card, find the **Chart of accounts** row, and click **Refresh**. After it refreshes, publish the receipt again.
     - "Publishing to Xero failed." means the publish did not go through. Your receipt stays in eggz. Publish it again from **Expenses > Receipts**, or contact support if it fails again.
   </Accordion>

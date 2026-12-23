@@ -1,15 +1,66 @@
 ---
 title: "Getting Started with eggz"
+version: 11
+created: 2026-03-13
+updated: 2026-12-23
+covers:
+  - helpingwithtech/eggzWebApp:app/onboarding/name/page.tsx
+  - helpingwithtech/eggzWebApp:app/onboarding/organization/page.tsx
+  - helpingwithtech/eggzWebApp:app/onboarding/welcome/page.tsx
+  - helpingwithtech/eggzWebApp:app/onboarding/founding/page.tsx
+  - helpingwithtech/eggzWebApp:app/onboarding/wizard/page.tsx
+  - helpingwithtech/eggzWebApp:app/onboarding/instant/route.ts
+  - helpingwithtech/eggzWebApp:app/extension/auth/success/page.tsx
+  - helpingwithtech/eggzWebApp:actions/createOrganization.ts
+  - helpingwithtech/eggzWebApp:components/onboarding/FoundingWelcome.tsx
+  - helpingwithtech/eggzWebApp:components/onboarding/FoundingClaimCard.tsx
+  - helpingwithtech/eggzWebApp:components/onboarding/NamePromptForm.tsx
+  - helpingwithtech/eggzWebApp:components/onboarding/OrganizationOnboardingForm.tsx
+  - helpingwithtech/eggzWebApp:components/onboarding/steps/AccountingMethodStep.tsx
+  - helpingwithtech/eggzWebApp:components/billing/FoundingClaim.tsx
+  - helpingwithtech/eggzWebApp:components/profile/ProfileForm.tsx
+  - helpingwithtech/eggzWebApp:lib/auth/namePrompt.ts
+  - helpingwithtech/eggzWebApp:lib/orgOnboarding.ts
+  - helpingwithtech/eggzWebApp:convex/lib/validators.ts
+  - helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx
+  - helpingwithtech/eggzWebApp:components/xero/XeroTenantSelector.tsx
+  - helpingwithtech/eggzWebApp:components/onboarding/WizardProgress.tsx
+  - helpingwithtech/eggzWebApp:components/PDFDropzone.tsx
+  - helpingwithtech/eggzWebApp:components/settings/EmailInSlugPicker.tsx
+  - helpingwithtech/eggzWebApp:components/settings/GeneralSettingsForm.tsx
+  - helpingwithtech/eggzWebApp:components/settings/XeroConnectionCard.tsx
+  - helpingwithtech/eggzWebApp:components/settings/XeroDataSyncCard.tsx
+  - helpingwithtech/eggzWebApp:lib/hooks/useEmailInAlias.ts
+  - helpingwithtech/eggzWebApp:lib/upload/uploadDocuments.js
+  - helpingwithtech/eggzWebApp:lib/onboarding/owedWelcome.ts
+  - helpingwithtech/eggzWebApp:app/(organization)/page.tsx
+  - helpingwithtech/eggzWebApp:app/extension/auth/success/auto-close.tsx
+  - helpingwithtech/eggzWebApp:app/api/founding/claim/route.ts
+  - helpingwithtech/eggzWebApp:lib/billing/planLines.ts
+  - helpingwithtech/eggzWebApp:convex/lib/publishReceiptPlan.ts
+  - helpingwithtech/eggzWebApp:convex/xero/publishReceiptCore.ts
+  - helpingwithtech/eggzWebApp:convex/emailIngest.ts
+  - helpingwithtech/eggzWebApp:convex/lib/emailIngest.ts
+  - helpingwithtech/eggzWebApp:lib/reporting/basisLabels.ts
+  - helpingwithtech/eggzWebApp:lib/founding/provision.ts
+  - helpingwithtech/eggzWebApp:components/settings/EmailInSettingsCard.tsx
+  - helpingwithtech/eggzWebApp:components/settings/XeroAccountMappingCard.tsx
+  - helpingwithtech/eggzWebApp:convex/lib/planCatalog.ts
+  - helpingwithtech/eggzWebApp:convex/welcomeStates.ts
+  - helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/AuthGate.jsx
 description: "Sign up, create your workspace, and take your first receipt through the welcome: pick your accounting method, connect Xero, and publish."
 icon: "rocket"
 ---
+Updated 23 Dec 2026.
 
 ## Welcome to eggz
 
-eggz connects your email to Xero so you can automate invoices, bills, receipts, and more. This guide walks you through your first few minutes: from signing up to publishing your first document.
+This guide is for people who are new to eggz and setting up a workspace, so you finish with your first document published to Xero.
 
 <Info>
-Sign-up is open. Go to [app.eggz.ai](https://app.eggz.ai) and choose to sign up to create your account and workspace. You don't need an invite. If someone sent you a personal invite, your welcome also carries a note from the eggz team. Want a look first? [Try eggz without an account](/help/guides/try-eggz).
+Sign-up is open. Go to [app.eggz.ai](https://app.eggz.ai) and choose to sign up to create your account and workspace. You don't need an invite. A personal invite is an email from the eggz team that works for the email address it was sent to; your welcome then shows your name and business name, and includes a note from the eggz team if they wrote one. Want a look first? [Try eggz without an account](/help/guides/try-eggz).
 </Info>
 
 ## Prerequisites
@@ -20,61 +71,140 @@ Sign-up is open. Go to [app.eggz.ai](https://app.eggz.ai) and choose to sign up 
 
 ## Sign up and create your workspace
 
+Before you start, have an email address or a Google account ready.
+
 <Steps>
   <Step title="Create your account">
-    Go to [app.eggz.ai](https://app.eggz.ai) and choose to sign up. eggz uses secure authentication powered by WorkOS, and you can sign up with your email or an existing Google account.
+    Go to [app.eggz.ai](https://app.eggz.ai) and choose to sign up. You can sign up with your email or an existing Google account.
+  </Step>
+
+  <Step title="Tell eggz your name">
+    This screen appears only when your sign-in gave eggz no first name. It has the heading **What should we call you?**
+
+    1. Type your **First name**.
+    2. Type your **Last name (optional)**, or leave it empty.
+    3. Click **Save and continue**. eggz saves your name and opens the next screen.
+
+    To change your name later, open the user menu, click **My Profile**, change **First Name** or **Last Name**, and click **Save Changes**.
   </Step>
 
   <Step title="Create your workspace">
-    After signing in for the first time, you will be asked to **Set up your workspace**. eggz pre-fills your workspace name and company domain from your email address.
+    Next, eggz shows **Set up your workspace** with both boxes filled in already:
 
-    - **Workspace name**: Your company or team name
-    - **Company domain**: Extracted from your email (e.g. `acme.com`)
+    - **Workspace name**: Needs between 3 and 80 characters. It does not have to be your legal business name. You can change it later in **Settings > General**.
+    - **Company domain**: Taken from your email address. If you use a well-known public email service, eggz fills in a made-up domain that you can keep or replace with your business domain. You can only change it on this screen, before you click **Create workspace**. No page in **Settings** can change it later. To add teammates later, an admin invites them in **Settings > Users**.
 
-    Click **Create workspace** to continue.
+    1. Check **Workspace name** and **Company domain**.
+    2. Change either box if needed.
+    3. Click **Create workspace**. eggz creates your workspace and opens the welcome.
 
-    <Tip>Each workspace is a separate organisation. If you work with multiple businesses, you can create a workspace for each one.</Tip>
+    If a message appears under **Workspace name** (if it is empty, has fewer than 3 characters, or uses characters eggz does not allow) or under **Company domain** (if it is empty), fix the highlighted box and click **Create workspace** again.
+
+    A message below **Create workspace** can have several causes, including a refused **Company domain** (domain refusals appear below the button, not under the **Company domain** box). Clicking **Create workspace** again without changing anything only helps for a temporary fault, such as when eggz could not save your workspace.
+
+    - **Domain already used by another workspace**: Another workspace already uses that domain. This is normal if someone from your company already created a workspace, because eggz fills in the domain from your email address. Clicking again with the same domain gets the same refusal. Ask a teammate to invite you, or enter a different domain and click **Create workspace**.
+    - **Domain not valid or personal email service**: eggz refuses public email services, full web addresses, email addresses, and text with no dot. Clicking again with the same domain gets the same refusal. Enter a business domain with nothing before or after it (for example, `yourcompany.com`) and click **Create workspace**.
+    - **Workspace name longer than 80 characters**: Enter a shorter name (between 3 and 80 characters) and click **Create workspace**.
+    - **Account already has a workspace**: Every click is refused because your account already belongs to a workspace. Go to [app.eggz.ai](https://app.eggz.ai) to open it.
+    - **Temporary fault**: If eggz could not save your workspace right now, click **Create workspace** again.
+
+    For the fix for each error message, see the **Troubleshooting** section on this page.
+
+    If you added a document in [Try eggz without an account](/help/guides/try-eggz) and then signed up, you do not see **Set up your workspace**. eggz makes the workspace for you and opens the welcome. The **What should we call you?** screen can still come first. You can change your workspace name later in **Settings > General**.
   </Step>
 </Steps>
 
-If you were invited, your account and workspace are already set up. Sign in with the **same email address your invite was sent to**, using any of the sign-in options on the screen.
+### Start from eggz Tab Manager & Bill Capture
+
+Before you start, install **eggz Tab Manager & Bill Capture** (our Chrome extension) and have an email address or a Google account ready.
+
+1. In the extension, click **Get started**. The **Connect your eggz account** screen opens.
+2. Click **Sign in to eggz**. A browser tab opens with the eggz sign-in page.
+3. Click **Sign up** under the email field. The sign-up page opens.
+4. Sign up with your email or Google account.
+5. If **What should we call you?** appears, type your **First name**, add **Last name (optional)** if you want, and click **Save and continue**.
+6. On **Set up your workspace**, check or change **Workspace name** and **Company domain**, then click **Create workspace**. The browser tab shows **You're signed in** and closes by itself (if it stays open, you can close it).
+7. Continue in the eggz side panel in Chrome.
+
+If you clicked **Skip for now** on **Connect your eggz account**, or you are signed out in the extension, you can still create an account:
+
+- Click **Sign in to eggz** on the card in the extension chat, then click **Sign up** under the email field on the sign-in page.
+- Or, when you use **Bookmark** or pick a way to group tabs that needs eggz, click **Create a free account** on the sign-in sheet that opens. This opens the sign-up page directly.
+
+Once you are on the sign-up page, follow steps 4 to 7 above.
+
+When you visit [app.eggz.ai](https://app.eggz.ai), the welcome opens automatically only while your workspace has no documents yet. If you saved a document with the extension first, the welcome does not open by itself; everything the welcome sets up is also in **Settings**.
+
+### Start from a personal invite
+
+Before you start, have the personal invite email from the eggz team and the email address it was sent to. The link in the invite email works for 14 days.
+
+1. Open the link in your invite email.
+2. Sign in with the email address the invite was sent to.
+3. If **What should we call you?** appears, type your **First name**, add **Last name (optional)** if you want, and click **Save and continue**.
+4. eggz adds you to the workspace it already made for you and opens the welcome straight away. You do not see **Set up your workspace**.
+
+Do not go straight to [app.eggz.ai](https://app.eggz.ai) without the invite link. If you sign in there instead, you are not added to that workspace; **Set up your workspace** appears, and creating a workspace there makes a second workspace without your business name or the note from the eggz team.
+
+If your invite link is older than 14 days and no longer works, contact support for a new invite.
+
+If you were invited to someone else's workspace, open the link in the invitation email and use the same email address that the invitation went to.
 
 ## Your first ten minutes: the welcome
 
-Every new workspace opens on the same welcome. A bar along the top shows five stops: **Welcome**, **Accounting method**, **Connect**, **Reveal** and **Done**.
+Every new workspace opens on the same welcome. A bar along the top shows five dots with no step names for the five steps.
+
+Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC, up to 25 MB) and your Xero sign-in details.
 
 <Steps>
   <Step title="Add your first receipt">
-    The welcome greets you with "G'day" and your first name. If you were invited, it also shows your business name and a personal note from the eggz team. Drop in a receipt (a PDF or a photo) and eggz starts reading it straight away. You can drop up to 3 documents. If you drop more, eggz takes the first 3 and tells you.
+    If you came through a personal invite, the welcome greets you with **G'day** and your first name, shows your business name, and shows a note from the eggz team if they wrote one. Everyone else sees **G'day there**.
+
+    1. Drop in a receipt (PDF, JPG, PNG, WebP, GIF or HEIC, up to 25 MB). You can drop up to 3 documents; if you drop more, eggz takes the first 3 and tells you.
+    2. eggz starts reading your receipt straight away and moves to the next step.
   </Step>
 
   <Step title="Pick your accounting method">
-    While eggz reads your receipt, the welcome asks one question about your books: **Which accounting method does your business use?**
+    While eggz reads your receipt, it asks **Which accounting method does your business use?**
 
     - **Cash:** a sale shows up when you're paid, a bill when you pay it.
     - **Accrual:** a sale shows up on its invoice date, a bill on its bill date.
 
-    Cash is already picked, so **Continue** keeps it, and so does skipping setup. Once you've answered, the welcome doesn't ask again. You can change it any time under **Accounting method** in **Settings > General**.
+    1. Keep **Cash** (already picked) or select **Accrual**.
+    2. Click **Continue**. eggz saves your choice and moves on.
+
+    Once you answer, the welcome does not ask again. Skipping setup keeps **Cash**. You can change this any time under **Accounting method** in **Settings > General**.
   </Step>
 
   <Step title="Connect Xero">
-    The **Now connect Xero** screen has one button, **Connect Xero**. Sign in to Xero, authorise eggz, and pick your organisation if you have more than one.
+    1. On **Now connect Xero**, click **Connect Xero**.
+    2. Sign in to Xero and authorise eggz.
+    3. If your Xero account has access to more than one organisation, eggz returns you to **Select a Xero organisation**. Click the organisation you want, then click **Connect** (or click **Cancel** to go back without connecting).
+
+    You can disconnect Xero any time in **Settings > Integrations**.
   </Step>
 
   <Step title="Review and publish">
-    By the time Xero is connected, your receipt is usually ready, with merchant, total, and line items extracted. Check the details, then click **Approve & publish to Xero**. A box opens right there where you confirm what goes into Xero.
+    When Xero is connected, eggz shows **Done while you connected Xero** with your receipt's merchant, total, and line items extracted. If eggz is still reading it, the screen updates automatically when it is ready. If you added two or three documents, each appears in its own row and publishing any one finishes setup.
 
-    If eggz couldn't read a receipt with confidence, you see **This one needs your review** instead. Click **Review & publish to Xero** and the receipt opens in a new tab so you can check it yourself. Nothing is lost.
+    1. Click **Approve & publish to Xero**. The **Publish to Xero** box opens in the welcome, showing the contact, date, amount, and number of line items.
+    2. Choose an account under **Expense account (optional)**. Even though the label says optional, a new workspace has no account mappings yet, so leaving it blank is refused and nothing goes to Xero. You can leave it blank only after you set up account mappings in **Settings > Integrations** (on the Xero card, open **Xero settings**, then **Account mappings**).
+    3. If the receipt goes to Xero as already paid, choose a **Bank account (paid from)**. The **Publish to Xero** button stays off until you choose one. If it goes to Xero as an unpaid bill, there is no bank account to choose.
+    4. Click **Publish to Xero** (or click **Cancel** to close without publishing).
 
-    <Note>**Nothing is written to Xero without your approval.** eggz extracts and prepares your documents, but you always review and approve before anything is published to your books.</Note>
+    - **Bill still to be paid:** If eggz sees that a document is a bill still to be paid, the button is **Record it**. Click **Record it** to open the document in a new tab, where you say whether it is a bill or already paid.
+    - **Needs your review:** If eggz couldn't read a receipt with confidence and you added one document, you see **This one needs your review** and click **Review & publish to Xero**. With two or three documents, that document's row says **Needs your review** and has a **Review** button. Either button opens the receipt in a new tab so you can check the details and publish it yourself. Nothing is lost.
+    - With one ready receipt, you can also click **or open the full receipt** under **Approve & publish to Xero** to view it in a new tab.
+
+    <Note>**Nothing is written to Xero until you click Publish to Xero in the box.** eggz extracts and prepares your documents, and you review and approve before anything goes to your books.</Note>
   </Step>
 
   <Step title="See your pipeline">
-    The last screen says **Your pipeline is live**. It lists three ways to send eggz the rest of your paperwork:
+    The last screen says **Your pipeline is live** and lists three ways to send eggz the rest of your paperwork:
 
-    - **Chrome extension:** grab receipts and bills straight from your inbox and supplier portals. See the [Chrome extension](/help/unscrambled-tabs/index).
+    - **eggz Tab Manager & Bill Capture:** our Chrome extension for grabbing receipts and bills straight from your inbox and supplier portals. See [eggz Tab Manager & Bill Capture](/help/unscrambled-tabs/index).
     - **Drag & drop:** anything on your desktop, right into eggz.
-    - **Email-in:** forward receipts to your eggz inbox. Pick your address with **Claim address**. See [Email-in](/help/guides/email-in).
+    - **Email integration:** forward receipts to your eggz inbox. See **Set up an email address for receipts** below, or [Email-in](/help/guides/email-in).
 
     If you dropped more than one receipt, the screen also tells you where the others are. They are saved in eggz, and you can publish them any time from your receipts list.
 
@@ -82,15 +212,41 @@ Every new workspace opens on the same welcome. A bar along the top shows five st
   </Step>
 </Steps>
 
+### Set up an email address for receipts
+
+Before you start, you must be a workspace admin (the person who creates a workspace is an admin).
+
+On the **Your pipeline is live** screen, you can claim your eggz email address right away.
+
+1. Under **Email integration**, click **Set up email integration**.
+2. In **Choose your eggz email address**, type only the first part of the address. Use 3 to 30 characters with lowercase letters, numbers, and hyphens, and no hyphen at the start or the end. Do not type a whole email address.
+3. Check the full address preview below the box; eggz adds the rest of the address for you.
+4. Click **Claim address**. When setup finishes, your full address appears so you can copy it and forward receipts to it.
+
+To change the address later (admin only), go to **Settings > Integrations**, open the menu on the **Email-in** card, and click **Change address**. The old address stops working at once, and mail sent to it goes back to the sender.
+
 ### Claim a founding place
 
-The last screen can also show a card headed **Become a founding member and get 50% off for life**. Founding members get annual plans from \$90, normally \$190. Click **Add a card**. Your card claims one of the 100 places, and you pay nothing now. When it works you see **Founding place claimed.** and you get the founding price on any annual plan. Click **Not now** to leave it for later.
+Before you start, you must be a workspace admin.
 
-If you skipped setup or clicked **Not now**, you can still claim from **Settings > Billing** while places last. See [Claim a founding place](/help/guides/settings#claim-a-founding-place).
+The **Your pipeline is live** screen can show a card headed **Become a founding member and get 50% off for life** while any of the 100 places remain. Founding members get annual plans from \$90, normally \$190.
 
-Only an admin can add a card. Everyone else is told to ask an admin to claim the place. See [Settings](/help/guides/settings) for plans and billing.
+1. On the card, click **Add a card**.
+2. If eggz has no card on file, a card window opens. Enter your card details and submit. You return to the welcome and eggz claims your place. No money is taken.
+3. If eggz already has a card on file, eggz claims your place at once. No money is taken.
 
-<Tip>Need to get to your dashboard before you've finished? Use the **Skip setup for now — go to dashboard** link. It shows on every step before the last. Connect Xero any time from **Settings > Integrations**, and upload receipts from the dashboard.</Tip>
+When it works, you see **Founding place claimed.** and you get the founding price on any annual plan.
+
+To leave it for later, click **Not now**. If you click **Not now** or skip the welcome, you can still claim from **Settings > Billing** while places last. See [Claim a founding place](/help/guides/settings#claim-a-founding-place) and [Settings](/help/guides/settings) for plans and billing.
+
+### Leave the welcome before the end
+
+You can leave the welcome from any step before the last.
+
+1. Click **Skip setup for now and go to the dashboard** at the bottom of the screen.
+2. eggz opens your dashboard.
+
+Everything the welcome sets up is also in Settings. Connect Xero any time from **Settings > Integrations**, change your accounting method in **Settings > General**, and upload receipts from the dashboard.
 
 Gmail is not part of the welcome. To add it, go to **Settings > Integrations**. It works through the [eggz Nest label](/help/guides/gmail-eggz-nest): eggz reads only the emails you put under that label. Plan changes live in **Settings > Billing**.
 
@@ -104,7 +260,7 @@ Once you reach the dashboard, eggz begins working immediately:
   </Card>
 
   <Card title="Sync from Xero" icon="arrows-rotate" href="/help/guides/xero-sync">
-    Your invoices, bills, quotes, and contacts sync automatically from Xero.
+    When you connect Xero, eggz reads your contacts, invoices, bills, and quotes. After that, only contacts sync automatically (every 8 hours). To bring in new or changed invoices, bills, and quotes, open Xero settings on the Xero card in Settings &gt; Integrations and click Refresh.
   </Card>
 
   <Card title="Explore the dashboard" icon="chart-line" href="/help/guides/dashboard">
@@ -115,7 +271,7 @@ Once you reach the dashboard, eggz begins working immediately:
     Adjust your timezone, reporting currency, integrations, team members, and billing plan.
   </Card>
 
-  <Card title="Add the Chrome extension" icon="chrome" href="https://chromewebstore.google.com/detail/eggz-tab-manager-bill-cap/gfjdjhpcemmakhoaggnihfcohkmfcfcc">
+  <Card title="Add eggz Tab Manager & Bill Capture" icon="chrome" href="https://chromewebstore.google.com/detail/eggz-tab-manager-bill-cap/gfjdjhpcemmakhoaggnihfcohkmfcfcc">
     Get eggz Tab Manager & Bill Capture, our free Chrome extension, to capture bills from any page, take a whole billing page in one run, and organise your browser into a workspace per client. It is part of eggz.ai.
   </Card>
 </CardGroup>
@@ -123,15 +279,86 @@ Once you reach the dashboard, eggz begins working immediately:
 ## Troubleshooting
 
 <AccordionGroup>
+  <Accordion title="My name didn't save">
+    - "Enter your first name to continue." means the **First name** box is empty. Type your first name and click **Save and continue** again.
+    - "Oops... something went wrong. Our eggheadz have been notified and are working on a fix now. Contact support if this is urgent." on the **What should we call you?** screen means eggz could not save your name. Click **Save and continue** again. If it fails again, contact support.
+  </Accordion>
+
+  <Accordion title="My workspace name isn't accepted">
+    - "Workspace name is required" means the **Workspace name** box is empty. Type a name and click **Create workspace** again.
+    - "Use letters, numbers, spaces and these marks: & , . - / ' ( ) # : ! +" means your **Workspace name** has a character that is not allowed. Remove every other mark and click **Create workspace** again.
+    - "Workspace name must be at least 3 characters" or "Organisation name must be between 3 and 80 characters." means your **Workspace name** is shorter than 3 characters or longer than 80. Change its length and click **Create workspace** again.
+  </Accordion>
+
+  <Accordion title="My company domain isn't accepted">
+    - "Company domain is required" means the **Company domain** box is empty. Type a domain and click **Create workspace** again.
+    - "Please enter a business email domain (personal domains are not allowed)." shows for a public email service, a full web address, an email address, or text with no dot. Type only your business domain, with nothing before or after it, and click **Create workspace** again.
+    - "We were not able to verify that domain. Double-check it and try again." means the domain was not accepted. Check the spelling, or type a different domain, and click **Create workspace** again.
+    - "An organisation with that domain already exists. Please join the existing team or use a different domain." means another workspace already uses that domain. Ask a teammate for an invitation, or type a different domain and click **Create workspace** again.
+    - If you do not have a business domain and you typed over the domain that eggz filled in, reload the page to get a new one. Reloading also puts **Workspace name** back to what eggz filled in first.
+  </Accordion>
+
+  <Accordion title="My workspace didn't save">
+    "Your workspace didn't save. The eggheadz have been notified and are onto it. Try again, or contact support if you're stuck." or "Unable to create your organisation right now. Try again shortly." means eggz could not save your workspace. Wait a short time and click **Create workspace** again. If it fails again, contact support.
+  </Accordion>
+
+  <Accordion title="My receipt won't upload">
+    - "[file name] is over 25 MB. Shrink it or split it, then drop it in again." means the file is over the 25 MB limit. Make a smaller file or split it into parts, then add it again.
+    - "[file name] isn't a file type eggz reads yet. PDF, JPG, PNG, WebP, GIF or HEIC work." or "[file name] is an Excel file, which eggz doesn't read. Save it as CSV, then drop that in." means eggz cannot read that file format as a receipt. eggz reads PDF, JPG, PNG, WebP, GIF, and HEIC files. Save the document as a PDF or a photo and add it again.
+    - "[file name] is already in eggz." means the file is already saved in your workspace. Nothing is lost and there is nothing to do.
+    - "Looks like you've run out of documents. Use the button below to upgrade your plan and get back to crushing it!" means your plan has no documents left. Go to **Settings > Billing** to upgrade your plan.
+    - "Your eggz session has expired. Sign in again and we'll pick this up." means your session ended. Sign in again and add the file.
+    - "That's a lot of files at once. Give it a minute, then send the rest." means too many files were uploaded at once. Wait a minute and send the rest.
+    - "Hmm, [file name] didn't make it through. The eggheadz have been told and are looking; contact support if it's urgent." means the upload failed and the eggz team has already been notified. Add the file again, or contact support if it is urgent.
+  </Accordion>
+
   <Accordion title="I can't connect to Xero">
-    Make sure you are signed in to the correct Xero account. If you have multiple Xero organisations, you will be asked to choose which one to connect. If the connection fails, try disconnecting and reconnecting from **Settings > Integrations**.
+    - Make sure you are signed in to the correct Xero account. If you have multiple Xero organisations, you are asked to choose which one to connect.
+    - "That Xero connection didn't complete. Give it another go." means the Xero connection did not finish. Click **Connect Xero** again.
+    - On the Xero organisation list, "No pending Xero connection found. Please try connecting again.", "Failed to load Xero organisations.", or "Failed to connect. Please try again." means eggz could not finish connecting to your organisation. Click **Connect Xero** under the message to start the Xero connection again.
+    - In **Settings > Integrations**, check the Xero card. If Xero is not connected, click **Connect**. If the connection expired ("Connection expired. Reconnect to keep syncing.") or stopped answering ("Xero stopped answering. Reconnect to keep syncing."), click **Reconnect**. The **Disconnect Xero** option appears only while Xero is connected, so it cannot be used for a failed connection.
+  </Accordion>
+
+  <Accordion title="My receipt won't publish to Xero">
+    - "Add a date before publishing to Xero — Xero would otherwise stamp today's date.", or **Date** showing "Today's date will be used", means the receipt has no date. eggz does not publish a receipt without a date. Open the receipt from **Expenses > Receipts**, add the date on the receipt page, and publish from there.
+    - "This receipt has no GST amount recorded, so there is no way to tell whether its lines carry GST. Set the GST amount (enter 0 if the document has none), then publish again." means no tax amount is saved on the receipt. Open the receipt from **Expenses > Receipts**, set the tax amount on the receipt page (enter `0` if the document has none), and publish from there.
+    - "No tax rate in Xero matches this receipt's [tax] (\$[amount]). Check the [tax], then publish again." or "The [tax] on this receipt (\$[amount]) doesn't match [rate]% of its line items (\$[amount]). Check the [tax], then publish again." means the receipt has a tax amount, but it does not agree with the line items or with a tax rate in Xero. Open the receipt from **Expenses > Receipts**, correct the tax amount on the receipt page, and publish from there.
+    - A message starting with "No expense account is set for..." means no account was chosen and your workspace has no account mapping for the receipt, so nothing went to Xero. Choose an account under **Expense account (optional)** and click **Publish to Xero** again, or set a default account in **Settings > Integrations** (on the Xero card, open **Xero settings**, then **Account mappings**) and publish again.
+    - A message starting with "This receipt's figures don't add up:" means the line items, tax, and total do not match. Open the receipt from **Expenses > Receipts**, fix the total and line items (see [Editing amounts](/help/guides/editing-amounts)) or fix the tax amount on the receipt page, and publish again.
+    - "This receipt's [tax] fits two tax rates in Xero. Add it in Xero yourself." or a message starting with "Xero works out [tax] line by line" means eggz cannot publish that receipt to Xero. Add it in Xero by hand instead.
+    - "No active bank accounts found in Xero. Sync your Xero accounts, then try again." means eggz has no active Xero bank account to pay the expense from. Go to **Settings > Integrations**, open **Xero settings** on the Xero card, find the **Chart of accounts** row, and click **Refresh**. After it refreshes, publish the receipt again.
+    - "Publishing to Xero failed." means the publish did not go through. Your receipt stays in eggz. Publish it again from **Expenses > Receipts**, or contact support if it fails again.
+  </Accordion>
+
+  <Accordion title="My email address won't set up">
+    - "This is taking longer than expected. The address may not have finished setting up." means setup is still pending. The **Try again** button under this message does not restart setup. Finish the welcome and check the address later in **Settings > Integrations**.
+    - "We couldn't finish setting up your email address." means setup did not complete. Click **Try again** to bring back the box, type the first part of the address, and click **Claim address** again.
+    - If eggz says the name you chose is reserved, type a different name and click **Claim address** again.
+    - If eggz says the address was taken a moment ago, click **Claim address** again and eggz makes a new address.
+    - "Your address didn't get set up. The eggheadz have been notified and are on it. Contact support if this is urgent." means setup failed. Click **Claim address** again, or contact support if it is urgent.
+  </Accordion>
+
+  <Accordion title="I can't claim a founding place">
+    - "We couldn't find your card, so no place was claimed. Add it again to claim yours." means no card was saved. Click **Add a card** and add your card again.
+    - "We couldn't open the card window. The eggheadz have been notified. Try again in a moment." means the card window did not open. Wait a moment and click **Add a card** again.
+    - "All 100 founding places are taken." means all places have been claimed. There is no way to claim a founding place after that.
+    - "Claiming couldn't reach eggz. Check your connection, then try again. Contact support if this is urgent." means eggz could not be reached. Check your connection and click **Add a card** again. You can also claim later in **Settings > Billing** while places last.
+  </Accordion>
+
+  <Accordion title="An error appears during the welcome">
+    - "Your choice didn't save this time. Our eggheadz are on it. Contact support if this is urgent." means eggz could not save your accounting method. Click **Continue** again. If it fails again, contact support.
+    - "Hmm, that didn't get through. Our eggheadz are on it. Contact support if this is urgent." means eggz could not record that you left the welcome. Click the same button or link again. If it fails again, contact support.
+  </Accordion>
+
+  <Accordion title="You are already part of an organisation">
+    "You are already part of an organisation." means your account already has a workspace. Open [app.eggz.ai](https://app.eggz.ai).
   </Accordion>
 
   <Accordion title="I skipped the welcome. How do I go back?">
-    Everything the welcome sets up is in Settings. Change your accounting method under **Accounting method** in **Settings > General**. Connect Xero, claim your Email-in address or add Gmail in **Settings > Integrations**. To publish a receipt, open it from your receipts list.
+    Everything the welcome sets up is in Settings. Change your accounting method under **Accounting method** in **Settings > General**. Connect Xero, claim your Email-in address, or add Gmail in **Settings > Integrations**. Claim a founding place while places last in **Settings > Billing**. To publish a receipt, open it from **Expenses > Receipts**.
   </Accordion>
 
   <Accordion title="My workspace name is wrong">
-    Go to **Settings > General** to update your **Organisation Name**, timezone, reporting currency, and industry.
+    Go to **Settings > General** to update your **Organisation name**, timezone, reporting currency, and industry.
   </Accordion>
 </AccordionGroup>

@@ -1,0 +1,42 @@
+{
+  "covers": {
+    "helpingwithtech/eggzWebApp:app/(organization)/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/page.tsx": "d4124958ae87b74bc4cf98c6a44f5213314dae6460c6e151d01dde62d5279d76"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/receipt/[id]/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/receipt/[id]/page.tsx": "d8411dd287c07ed7e3f72398e764b90a17599aabb40f7ebd767ca2598f941171"
+    },
+    "helpingwithtech/eggzWebApp:app/api/try/start/route.ts": {
+      "helpingwithtech/eggzWebApp:app/api/try/start/route.ts": "271e7fc3366e5af7e57bf6487fe55a60c38dcf238164cfcb3b5e46e6e2246905"
+    },
+    "helpingwithtech/eggzWebApp:app/sign-up/route.ts": {
+      "helpingwithtech/eggzWebApp:app/sign-up/route.ts": "0a19666f770e0eaa5e9f8ea7188452aff983aaf72d2e8cb34e3a0fdff4d4a356"
+    },
+    "helpingwithtech/eggzWebApp:app/try/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/try/page.tsx": "7dca165e06d0a179e20cd8ba32ba68aab01926cbb08bbf5523c3a891e0abad58"
+    },
+    "helpingwithtech/eggzWebApp:components/try/ReceiptPreview.tsx": {
+      "helpingwithtech/eggzWebApp:components/try/ReceiptPreview.tsx": "2e53c19a9e7eb7e4ceb6bd697caee80ebb8a1723d55ce35b98d23aa2b4022cf5"
+    },
+    "helpingwithtech/eggzWebApp:components/try/TryHeader.tsx": {
+      "helpingwithtech/eggzWebApp:components/try/TryHeader.tsx": "0c6e5601766dd7ab2f6f21214b08b34a410d4489033ac7f045a2fd95a6997966"
+    },
+    "helpingwithtech/eggzWebApp:components/try/TryScreen.tsx": {
+      "helpingwithtech/eggzWebApp:components/try/TryScreen.tsx": "f21c9b90b3cc64db2a4a3a5d2667994da3600bdef3fbb1e11b857a75b130c562"
+    },
+    "helpingwithtech/eggzWebApp:convex/demoParses.ts": {
+      "helpingwithtech/eggzWebApp:convex/demoParses.ts": "48d553ccb9061657903bc380e5c3daddab44eded78a9caf93670c816b9cc8d68"
+    },
+    "helpingwithtech/eggzWebApp:lib/demoParse/claim.ts": {
+      "helpingwithtech/eggzWebApp:lib/demoParse/claim.ts": "0e61732a2a5dd9c70c1f42bf33e5d59c7c8f1f66e7a7fce8ad44426054471864"
+    },
+    "helpingwithtech/eggzWebApp:lib/demoParse/runner.ts": {
+      "helpingwithtech/eggzWebApp:lib/demoParse/runner.ts": "6e7ba57e98f4f3fdbb191673927840d8523ff3b1cdd161db54aa1ff97b4c45a4"
+    },
+    "helpingwithtech/eggzWebApp:lib/taxRowName.ts": {
+      "helpingwithtech/eggzWebApp:lib/taxRowName.ts": "68aa32ce8744f6c8c28ffb914f3cf2136c9ebafa41a07d0ed063012d125c3bd3"
+    }
+  },
+  "doc": "68bfb7e7b8481675f4a2820ce56ba5444d194074ebb6da098f2e094b2b50b5f8",
+  "reason": "New guide. Docs review round 3 of help pull request 224 checked every statement on the page against the code of eggzWebApp pull request 2763 and the front page of eggz.ai. The 6 facts that were wrong in round 2 are right now, and no other statement is wrong."
+}

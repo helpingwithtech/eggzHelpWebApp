@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "aaa6d172e8d6f29b75be13470a64000c364222e5c6895715090ae9e3936425f8"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0d4e0ec241d7a59fb3de133cfa462c900099b44738184f7a8f7b69d6b071972"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
@@ -13,7 +13,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "35a293486f97e9e53e2fc3843abe0670f0d37fc94d126bc371e18708b9a15eb5"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "528f911629aaad89e874d3e3ae553dc0b866ef377f2c792290810fa8178bc42f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "c109eab19d1eb93679f527c51c484fe118ce25bd28e0be3d50a983dbfa812b87"
@@ -24,6 +24,9 @@
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
     },
+    "helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx": "1c0e07964708ae3581481615b266730b8927bb9316d451c86f304200cebc2e4d"
+    },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
     },
@@ -31,13 +34,40 @@
       "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": "bfee9d88036667ac49c1949391ce27807ac0cf8b9ff7a91d23d51304f222b5f8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": "65dc2a72c451dad483edf06ceb11c43143ec0e41d124d2936454832bac22f6c8"
+      "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": "39f4933aad52aba2347e68e985cb7317023577947f4ef8c7c14e9e8d27d75190"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
     },
+    "helpingwithtech/eggzChromeExtension:src/components/WorkspacePickMenu.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/WorkspacePickMenu.jsx": "a5e10920a83f3405c469b05aa66034b84b7e5d19025dfa7d4b30ec347859a1ee"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "3b5c1e906913bd78ffa66e2556bdbff4eb52fd03a9cd0783be119430c38fa13d"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ask/AskDropHint.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskDropHint.jsx": "37f8d95f488437e643daaa5d0a07d8476c4671681ff8662d8ac1d4bfcc3b5aba"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ask/useAskAbout.js": {
+      "helpingwithtech/eggzChromeExtension:src/components/ask/useAskAbout.js": "7a0e8d4f0e4c75e2d279699c810b2bb11981f2f46ffd9f992d2dcde0fdcfb44f"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ask/useAskDropZone.js": {
+      "helpingwithtech/eggzChromeExtension:src/components/ask/useAskDropZone.js": "fc869795f6f86dce8fc50f0b1362b0b84d9104aaf5171352b602a48b0aa3f34e"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AskSubjectChip.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AskSubjectChip.jsx": "3a953f500ff520dbd640fc22c15f0dcb7e912cd8b67718d134e341debaa67a36"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/eggheadz/TabPlanCard.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/eggheadz/TabPlanCard.jsx": "aac346f7d60b3a40af4b03af7113c4371145838e3829c3a53396c0bdf9e0f87f"
+    },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "371b8281d5495fc8079ded455376a0d97bfc0057bcdea1036898d0f22470339f"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "40380948b4728599bc00208389ef39f11bdd61bab541995d6eff77d5c04d3081"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/ai/useChosenPageReads.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/ai/useChosenPageReads.js": "9bd39d9d0c7e4bd5590b9d3afbd90f4dd7519b9fdaa359fa0c603e673dab4847"
+    },
+    "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/askSubject.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/askSubject.js": "12d3a563cab194d6a4ac4c4c01d076c68a21851d720ebb71b1cf46b2b25e534f"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/openTabs.js": "a19cd421c881476730f4aa35fd8fc944149177bb4939543bbfb090d0f84bc2b0"
@@ -45,13 +75,16 @@
     "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/organisePlan.js": "4582eb9014f322b362b7c98d16b01e83219999159d3d225e84a90f2bb17284e9"
     },
+    "helpingwithtech/eggzChromeExtension:src/lib/tabPlan.js": {
+      "helpingwithtech/eggzChromeExtension:src/lib/tabPlan.js": "4e29a4c538c8d7ac21ff7545e17189bd7fd4911234415165f3dd18318f38f0d8"
+    },
     "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "614683fd44938b1413868f871ad9b3cf3b3a9b1c3b7b95d4ced4ca8ba56599e4"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "8d54323a94d5599678214452f0a76a532ba002f1def35c69967575a7d9bf2417"
     }
   },
-  "doc": "5f56ad7672c780d22ca30ca87f272422f6cc5f17f4caf0f76ea89bd8e7061624",
-  "reason": "Read against eggzChromeExtension PR 1086 at d8a7b47b: the list, the tab group menu, the three icons for selected tabs, Organise, dragging and closing work as before, and the chat still knows the same open tabs. No screen lets a person choose tabs for a question before issue 868."
+  "doc": "94366ffca22151f45c4aeeeef7f8477b58af5e09dd3e69baa013c0b04f21cb20",
+  "reason": "Right for eggzChromeExtension PR 1087. The chosen tabs are kept only in the memory of the side panel or dashboard page, so the label goes when that page closes or reloads, when another chat opens, on the cross, and when the last chosen tab closes. The chat itself comes back. The three ways to choose, the limit of 20 and the plan card with its Undo are as the guide says."
 }

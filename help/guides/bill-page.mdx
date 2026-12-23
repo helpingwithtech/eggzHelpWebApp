@@ -1,6 +1,6 @@
 ---
 title: Check and approve a bill
-version: 11
+version: 13
 created: 2026-12-23
 updated: 2026-12-24
 covers:
@@ -60,7 +60,7 @@ To go back to the list, click **Back to Bills**.
 
 Before you start: Open the bill you want to check.
 
-On a computer, the place of the document is on the left and shows **No document attached**, and the details sit on the right. On a phone, there are two tabs, **Details** and **View document** (which shows **No document attached**), and the main button of the page sits in a bar at the bottom of the screen.
+On a computer, the document sits on the left and the details sit on the right. On a phone, there are two tabs, **Details** and **View document**, and the main button of the page sits in a bar at the bottom of the screen. A bill made from a receipt (recorded from the receipt page, or published to Xero from a receipt) shows that receipt's file; a bill with no document shows **No document attached** in that same place (see **See the document behind a bill** below).
 
 1. Check the **Bill Details** card for **Contact**, **Bill Number**, **Reference**, **Date**, and **Due Date**. Any detail eggz does not have shows two short dashes (--).
 2. Check the **Line Items** card for **Description**, **Qty**, **Unit Price**, and **Amount**. A bill with no lines in eggz does not show this card. A bill that first came to eggz from Xero has no lines in eggz, so click **Open in Xero** to see its lines. A bill recorded from a receipt in eggz and then published to Xero keeps its lines and shows both **Line Items** and **Open in Xero** until it is voided or deleted in Xero. After the next sync, eggz removes its lines and **Line Items** disappears; click **Open in Xero** to see them in Xero, or **Evidence receipt** to open the receipt.
@@ -72,11 +72,19 @@ When eggz knows the supplier, click the **Supplier** card to open that supplier'
 
 ## See the document behind a bill
 
-Before you start: Open the bill. Every bill page shows **No document attached**, so you cannot view or download a file directly on this page.
+Before you start: Open the bill.
+
+A bill that eggz made from a receipt — either recorded from the receipt page, or published to Xero from a receipt — shows that receipt's file on the bill page itself, even after the bill is voided. Every other bill (from **New Bill**, from ChatGPT or Claude, drafted by an automation, from Xero with no receipt published as it, or with a receipt only attached to it) shows **No document attached** and has no **Download** button. Admins and accountants can open every receipt in the organisation; members and people with the Expenses role can open only receipts they created, so anyone who cannot open the receipt sees **No document attached** on the bill made from it.
+
+If the bill page shows a document:
+
+1. On a computer, read the file on the left of the page. On a phone, tap **View document** to see the file.
+2. To get the original file, click **Download** at the top of the page (or in the bar at the bottom on a phone). A PDF or image can open in the same tab in place of the bill; save it with your browser's save button or menu, and use your browser's Back button to return to the bill. A file your browser cannot show is saved to your device.
+3. To open the file in a new browser tab, click **Open in new tab** in the document viewer. The file opens in a new tab; switch back to the eggz tab to return to the bill.
 
 A bill from **New Bill**, or from ChatGPT or Claude, has no document in eggz unless a receipt is attached to it.
 
-If a receipt is linked to the bill (recorded as this bill from the receipt page, attached to this bill, or published to Xero as this bill):
+Each receipt linked to the bill (recorded as this bill from the receipt page, attached to this bill, or published to Xero as this bill) shows an **Evidence receipt** card. When only an attached receipt has the document, use this card to open it (voiding a bill in eggz removes the link and hides the card, though a bill made from a receipt still shows its file on the bill page). To open a linked receipt:
 
 1. Find the **Evidence receipt** card on the bill page.
 2. Click **Evidence receipt**. The receipt page opens with the document.
@@ -267,8 +275,8 @@ To ask about something else, click the **×** on the chip to remove the bill.
 
 ### The page shows **No document attached**, or **Line Items** is missing
 
-- **No document attached**: Bill pages do not hold files today.
-  - If a receipt is linked to the bill (recorded as this bill from the receipt page, attached to this bill, or published to Xero as this bill), click **Evidence receipt** to see the document on the receipt.
+- **No document attached**: Only a bill made from a receipt (recorded from the receipt page, or published to Xero from a receipt) shows a file and a **Download** button on this page. Every other bill shows **No document attached** and has no **Download** button — including a bill from Xero that no receipt was published as. A bill made from a receipt also shows **No document attached** if that receipt was deleted from eggz, or if you cannot open the receipt (admins and accountants can open every receipt in the organisation; members and people with the Expenses role can open only receipts they created, so ask an admin or accountant to open the bill and see the document).
+  - If a receipt is only attached to the bill, click **Evidence receipt** to open that receipt and see its document.
   - If an automation drafted the bill from a receipt, there is no **Evidence receipt** card on this page until a receipt is attached to it. Until then, click **Back to Bills**, click the **Receipts** tab, and open the receipt with the same supplier and total.
   - If the bill came from **New Bill** or from ChatGPT or Claude, it has no document in eggz unless a receipt is attached to it.
   - If the bill is from Xero, click **Open in Xero**.

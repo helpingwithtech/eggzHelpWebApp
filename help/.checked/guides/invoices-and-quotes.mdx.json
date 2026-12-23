@@ -55,7 +55,7 @@
       "helpingwithtech/eggzWebApp:components/forms/EditInvoiceForm.tsx": "d08978579f7d6b3827049cb8327faa6c0db1e922b6af6179e36560b784776ec9"
     },
     "helpingwithtech/eggzWebApp:components/forms/LineItems.tsx": {
-      "helpingwithtech/eggzWebApp:components/forms/LineItems.tsx": "cc7b0084c9c4b0b8e464bcd6784f54ed904bce6fefe678bcf74387bd414e7d7b"
+      "helpingwithtech/eggzWebApp:components/forms/LineItems.tsx": "2dec641447881db7950bf477a751cca16500fcf97e2e4a90754929199b0added"
     },
     "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": {
       "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": "edcdd75384550d69cf3dcc12d6a8007808303c22d3e16e174acf42ac27554cef"
@@ -98,5 +98,5 @@
     }
   },
   "doc": "98c4fb0f7acfbb7c1f881971d88de63c471ecc4aa56dfe84379ff1fe26bfbdea",
-  "reason": "Read against the web code of eggzWebApp pull request 2806 at 2be7885c6: the New Invoice, New Quote, Edit invoice and Edit quote forms now ask before typed text is lost. Cancel still leaves the invoice as it was, Save changes still goes back to the invoice with the same message, and the fields, line items and refusals on these forms are not changed, so the guide's parts on these forms are still true."
+  "reason": "Read against the web code of eggzWebApp pull request 2835 at 5fbfbb1bb: on a narrow page, Edit invoice now puts a line's Disc box below Quantity and Unit Price, so each box shows its whole figure. The boxes, their names, the steps and the saves on New Invoice, New Quote, Edit invoice and Edit quote are not changed, and the guide says nothing of where the boxes sit, so its parts on line items are still true."
 }

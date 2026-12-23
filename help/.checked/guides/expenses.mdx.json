@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": {
-      "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": "c145bbe7641a30fbd48e1ca927b6d47e01d12f7c90994ceb529ab5aa714b574b"
+      "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": "4d1dba747bca0c2ab209ef91444cd4fffe2fbc81688c31204c5f30a5e0296f79"
     },
     "helpingwithtech/eggzWebApp:app/(organization)/expenses/expenses-client.tsx": {
       "helpingwithtech/eggzWebApp:app/(organization)/expenses/expenses-client.tsx": "beae93cee8edb4160fe99f15a908b9b067eb0dc50fe43c7814d470aa435a9e04"
@@ -53,5 +53,5 @@
     }
   },
   "doc": "79fa527479e008a2b80cce955f0b6a093b8458be0345781fee06f937fc7b3e8c",
-  "reason": "Version 5 is right, its changed sentences read against eggzWebApp pull request 2788 at c4a8f9e73 (#2662), and it says the same as bill-page.mdx. Every bill eggz captures starts as a DRAFT. Before approval only the draft of This is actually a bill holds a paid receipt's payment, which counts on Cash from its payment date; an automation's draft holds none and its paid receipt stays its own expense. After approval a bill still owed is AUTHORISED and counts on Accrual, and on Cash only from a recorded payment; a paid receipt's bill is PAID until its payment is removed. A bill eggz makes has no file, so no Download, and an Evidence receipt card shows for each receipt linked to the bill."
+  "reason": "Still right for eggzWebApp pull request 2831 at a099516fd (helpingwithtech/eggzWebApp#2747). The change in the bill page only passes approvedBillStatus to the approval box, which picks its words. The guide quotes neither text. Its sentences stay true: the box shows the bill number and amount, a bill still owed becomes AUTHORISED and is in Bills you need to pay, and a bill made from a paid receipt becomes PAID and is not."
 }

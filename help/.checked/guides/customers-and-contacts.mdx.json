@@ -143,11 +143,8 @@
     },
     "helpingwithtech/eggzWebApp:convex/xero/customerEditActions.ts": {
       "helpingwithtech/eggzWebApp:convex/xero/customerEditActions.ts": "8c109b129b32c6e157462583701f0477010552f9180888e79ced7ca52596ff92"
-    },
-    "helpingwithtech/eggzWebApp:lib/copy.ts": {
-      "helpingwithtech/eggzWebApp:lib/copy.ts": "db4fa174f50df05b7e1c04cea4dec12ff3ee34f3b6f3d3c93fd4b0ad2bba6c77"
     }
   },
-  "doc": "33967e118bb61f3bdb88f768bec8b47df0622ff0343f3192aff916a74f3e7075",
-  "reason": "eggzWebApp PR 2764 changed only the query byWebsiteHosts in convex/accounts.ts. Only the suggestions route calls it, for the rows about chosen tabs, and this page does not describe those rows. No other code in the file changed, so every sentence that rests on it is still true."
+  "doc": "b439e0fea80d91f8b2a019939528bd5e2dcb1bded634553c883f296cbe566ef5",
+  "reason": "eggzHelpWebApp PR 229 took only lib/copy.ts of eggzWebApp off the covers list. No word of the guide changed. The 48 files still on the list are on eggzWebApp main the same as at the last stamp, and each sentence the guide takes from lib/copy.ts is still the same there, so every statement is still true."
 }

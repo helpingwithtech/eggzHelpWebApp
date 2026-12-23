@@ -1,6 +1,6 @@
 ---
 title: "Customers and Contacts"
-version: 9
+version: 12
 created: 2026-03-13
 updated: 2026-12-23
 covers:
@@ -52,6 +52,8 @@ covers:
   - helpingwithtech/eggzWebApp:convex/xero/contactResolution.ts
   - helpingwithtech/eggzWebApp:components/copilot/ThreadHistoryMenu.tsx
   - helpingwithtech/eggzWebApp:convex/accountLinks.ts
+  - helpingwithtech/eggzWebApp:components/data-grid/useRowOpens.ts
+  - helpingwithtech/eggzWebApp:components/forms/useAskBeforeLeaving.tsx
 description: "Find, add, change, export, and delete customers and contacts in eggz, read their details and related documents, and check money owed."
 icon: "users"
 ---
@@ -168,7 +170,7 @@ To undo: delete the saved CSV file from your computer if you do not need it.
 
 ## Add a customer or supplier
 
-Before you start: sign in to eggz. Check **Currency**, **Website**, and **Notes** carefully before you save, because you can type them only in this window and cannot change them afterwards. This window has no **Email** or **Phone** box. Add them in the **Customers** list after saving.
+Before you start: sign in to eggz.
 
 Adding a customer in eggz does not add it in Xero.
 
@@ -176,12 +178,14 @@ Adding a customer in eggz does not add it in Xero.
 2. Click **New Customer** (on a phone, tap **New Customer**). The **New Customer** window opens.
 3. Type the name in **Name**. **Name** and **Status** are required.
 4. Keep **Status** as **Active**, or choose **At Risk**, **Pending**, or **Closed**.
-5. Optionally enter **Industry**, **Owner**, and **Website**. **Website** takes a full address starting with `https://` or `http://`.
-6. Optionally click **More Details** to enter **Region** and **Segment**. Keep **More Details** open until you save, because closing it drops what you typed there.
+5. Optionally enter **Email**, **Phone**, **Industry**, **Owner**, and **Website**. **Website** takes a full address starting with `https://` or `http://`. If **Email** is not a valid email address, the customer is not saved and your browser shows why.
+6. Optionally click **More Details** to enter **Region** and **Segment**.
 7. Optionally enter **Annual Value**, **Currency**, **Renewal Date**, and **Notes**.
 8. Click **Create Customer**. You see **Customer created successfully.** with the link **View Customer**.
 
-You can also add a customer or supplier while making a document. In **New Bill**, open **Vendor / Supplier** and click **+ Add New Supplier** at the end of the list. That window opens as **New Supplier** with the button **Create Supplier**. In **New Invoice** and **New Quote**, open the customer list and click **+ Add New Customer**. After saving, the new record is picked on the document.
+You can change any of these fields after saving with **Edit** on the customer's page (see **Change a customer**).
+
+You can also add a customer or supplier while making a document. In **New Bill**, open **Vendor / Supplier** and click **+ Add New Supplier** at the end of the list. That window opens as **New Supplier** with the same fields and the button **Create Supplier**. In **New Invoice** and **New Quote**, open the customer list and click **+ Add New Customer**. After saving, the new record is picked on the document.
 
 eggz adds a supplier by itself when it saves a captured bill from a supplier it does not know.
 
@@ -189,7 +193,7 @@ To undo: before saving, click **Cancel** to close the window. After saving, dele
 
 ## Change a customer
 
-Before you start: open the **Customers** list. All changes happen in the list, because a customer's page has no editable fields.
+Before you start: open the **Customers** list, or open the customer's page. You can change a customer in either place. **Currency**, **Website**, and **Notes** are not in the list, so use **Edit** on the customer's page to change them.
 
 Anyone who sees a customer can change **Region**, **Segment**, **Owner**, **Annual Value**, **Industry**, and **Renewal Date**. For a customer not linked to Xero, the same person can change all ten columns. For a customer linked to Xero, changing **Customer Name**, **Email**, or **Phone** needs an admin or an accountant who also has the publish permission, which a workspace admin manages. For a customer linked to Xero that is not also a supplier, every change to **Status** needs the same person. Anyone else sees the status and cannot change it. For a customer linked to Xero that is also a supplier, anyone who sees the customer can change **Status**, with one exception: moving it off **Closed** when its contact is archived in Xero needs the same person.
 
@@ -211,6 +215,22 @@ Choosing **Closed** takes the customer off the list, the same as a delete.
 For a customer linked to Xero, a change to **Customer Name**, **Email**, or **Phone** goes to Xero first, and eggz saves it when Xero accepts it. Each sync from Xero puts Xero's name, email, and phone over the ones in eggz. **Region**, **Segment**, **Owner**, **Annual Value**, **Industry**, and **Renewal Date** stay in eggz only, and a sync from Xero leaves them as they are. **At Risk** and **Pending** are not sent to Xero, and a sync keeps them while the contact is active in Xero. When someone archives the contact in Xero, the next sync changes the customer to **Closed** and it leaves the list. When someone restores the contact in Xero, the next sync brings it back as **Active**.
 
 To undo: press **Escape** while the field is open to put the old value back. After saving, click the value again and enter the old value, or choose the old status in **Status**.
+
+### Change a customer on its page
+
+Before you start: open the customer's page. Everyone who sees a customer can open **Edit**.
+
+1. Click **Edit** at the top right of the page (on a phone, tap **Edit** in the bar at the bottom of the screen). The **Edit customer** window opens with the customer's current values in the same form as **New Customer**.
+2. Change the fields you want to update. Click **More Details** to reach **Region** and **Segment**. To remove **Annual Value**, empty the box (unlike the list, where an empty value keeps the old one).
+3. Click **Save changes**. Only the fields you changed are saved, the window closes, and the page shows the new values.
+
+The same permission rules apply in **Edit customer**: **Currency** follows the same rule as **Name**, **Email**, and **Phone**, and **Website** and **Notes** follow the same rule as **Region**. Fields you may not change are greyed out, and you can still change and save the other fields.
+
+For a customer linked to Xero, a change to **Currency** also goes to Xero first, and each sync from Xero puts Xero's currency over the one in eggz. A sync leaves **Notes** as they are, and leaves a filled-in **Website** as it is.
+
+If a save does not go through, the window stays open with what you typed and shows the reason. Check the reason, then try **Save changes** again or click **Cancel**.
+
+To undo: before saving, click **Cancel**. If you changed something, eggz asks **Leave without saving?** — click **Leave**. After saving, click **Edit** again, put the old value back, and click **Save changes**.
 
 ## Delete a customer
 
@@ -268,6 +288,7 @@ You can also open the page by clicking the **Supplier** card on a bill, the **Cu
 The page shows:
 
 - The top shows the name, industry, status, and money owed (see [Money owed each way](#money-owed-each-way)). Below it are **Status**, **Annual Value**, **Industry**, **Owner**, and **Renewal Date**.
+- **Edit** is at the top right of the page on a computer, and in the bar at the bottom of the screen on a phone. It opens the **Edit customer** window, where you change the customer and save it (see [Change a customer on its page](#change-a-customer-on-its-page)).
 - **Account Details** holds **Region**, **Segment**, **Currency**, **Website**, **Tax Number**, and **Notes**.
 - **Contact Information** holds **Email**, **Phone**, and **Name**.
 - **External Integration** shows for a customer that came from Xero, with **Source**, **Last Synced**, and **Type**. Any field with no value shows two hyphens.
@@ -327,7 +348,7 @@ To undo: press **Escape** while the field is open to put the old value back. Aft
 
 Before you start: open a customer's page or a contact's page.
 
-There is one chat with eggheadz across eggz, with no Ask button in the header. eggheadz cannot change a customer. Make changes in the **Customers** list.
+There is one chat with eggheadz across eggz, with no Ask button in the header. eggheadz cannot change a customer. Make changes in the **Customers** list or with **Edit** on the customer's page.
 
 1. Open the chat with eggheadz. The chat opens with a chip above the message box showing the kind of record and its name, with no colon between them.
    - On a customer's page, click **Ask eggheadz about this customer** under the title.
@@ -340,19 +361,19 @@ To undo: click **×** on the chip above the message box to take the record off y
 ## Get past an error
 
 **Please provide a customer name.**
-**Name** holds only spaces. Type a name in **Name** and click **Create Customer** again. When adding a supplier from a bill, the message reads **Please provide a supplier name.**
+**Name** holds only spaces. Type a name in **Name** and click **Create Customer** (or **Save changes** in **Edit customer**) again. When adding a supplier from a bill, the message reads **Please provide a supplier name.**
 
 **That one didn't go through. The eggheadz know about it and are on the fix. Try again, or contact support if it's urgent.**
 eggz could not create the customer in the **New Customer** window. Click **Create Customer** again, or contact support if it is urgent.
 
 **Xero didn't accept that**
-This message is followed by a colon and the reason Xero gave when it refused a change or a delete. The old value or the customer stays in eggz. Fix what the reason names and try again.
+This message is followed by a colon and the reason Xero gave when it refused a change or a delete. The old value or the customer stays in eggz. In **Edit customer**, it shows at the top of the form and the window stays open with what you typed. Fix what the reason names and try again.
 
 **Xero couldn't be reached, so that didn't go through. Try again shortly.**
-eggz got no answer from Xero. The old value or the customer stays in eggz. Wait a few minutes and try again.
+eggz got no answer from Xero. The old value or the customer stays in eggz. In **Edit customer**, it shows at the top of the form and the window stays open with what you typed. Wait a few minutes and try again.
 
 **Oops... something went wrong. Our eggheadz have been notified and are working on a fix now. Contact support if this is urgent.**
-A change in the **Customers** list or on a contact's page failed for another reason. The old value stays. Try again later, or contact support if it is urgent.
+A change in the **Customers** list, in **Edit customer**, or on a contact's page failed for another reason. The old value stays. In **Edit customer**, the window stays open with what you typed. Try again later, or contact support if it is urgent.
 
 **Failed to delete the customer. Please try again.**
 Deleting failed on the customer's page, and the customer is still there. Click **OK**, then click **More actions**, **Delete customer**, and **OK** again.
@@ -372,7 +393,7 @@ Your role does not let you see that customer or contact. Ask an admin of your wo
 **Delete selected does not show**
 One of the ticked customers is linked to Xero and your role may not delete it. Take the tick off that customer, or ask an admin or an accountant with the publish permission.
 
-**A value does not open for a change**
+**A value does not open for a change, or a box is greyed out in Edit customer**
 The customer is linked to Xero, and changing that field needs an admin or an accountant with the publish permission. Ask an admin or an accountant with that permission to make the change.
 
 **A customer is missing from the list**

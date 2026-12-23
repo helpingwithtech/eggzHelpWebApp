@@ -115,7 +115,7 @@
       "helpingwithtech/eggzWebApp:components/providers/CreateDialogProvider.tsx": "9deb0c300355ab407ade411fbc607b23caf33bbad2c09f988dea78eb17e2c491"
     },
     "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": {
-      "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": "f72ba201d37a2b0c78beca3399c01071920af4406a057c8625c9bda48baa099f"
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": "2d5895849bf9a1e05fa489357b5a05a673091f2229f0e0ff591d127e916087d3"
     },
     "helpingwithtech/eggzWebApp:convex/accountLinks.ts": {
       "helpingwithtech/eggzWebApp:convex/accountLinks.ts": "3a44a8d1debd80cf815c228dd6b42c8c11c217b094096f2bc072680c86d27faa"
@@ -149,5 +149,5 @@
     }
   },
   "doc": "f0f0005049452f65bee70653aa431178c51d425273a169ad35443a0cc99d03a8",
-  "reason": "Still right, read against eggzWebApp pull request 2788 merged with main at 96983f845 (#2662). In EntityTimeline.tsx it adds the labels Voided and Draft deleted for bills only, and the Activity on a customer's page lists only questions to eggheadz. In CreateBillForm.tsx it takes Voided out of the choices for a new bill's status, and this guide does not name those choices."
+  "reason": "ReceiptResolutionPanel.tsx only gained the label Recorded as a bill for a document that eggz made a bill from. The guide uses that panel for the supplier name on a receipt, which still opens the supplier's page, and it names no receipt stage."
 }

@@ -1,0 +1,84 @@
+{
+  "covers": {
+    "helpingwithtech/eggzWebApp:app/(organization)/analytics/categories/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/analytics/categories/page.tsx": "6ff4e1233527ecbdd0e9c18306ff4ffa40c7c44744ae7bac07654a77de8adfdd"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/analytics/transactions/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/analytics/transactions/page.tsx": "69ff625abd1e1be641250b8c4e9daff1e7a260121a3265a07f6e50465a3db1f9"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/BasisContext.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/BasisContext.tsx": "ba8c6200f0647c2ea229115e217babbb63ab0ea7476a23c9d55c239dfe9d4d76"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/BasisToggle.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/BasisToggle.tsx": "57f8c0ebf4169bf8996e21cabc8c895797de585c05a473f3df0a24cfcf2622a4"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/CategoryDrilldownTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/CategoryDrilldownTable.tsx": "007ffe0232c7480c4e12c043d194d140c8cc2ebfa97a5341f6a2f9813d7b0d6a"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/CategoryWidget.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/CategoryWidget.tsx": "58d3641d70bf6e5f150560da7f238c5e3a89fe0f0d8f4c8e2fccd7e3efa0ef2a"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/LedgerDrilldownTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/LedgerDrilldownTable.tsx": "9530eb7c944075f4abd28239c6ec3e0a0bf83287b9a41910cd02ce93902b8ab4"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/MoneyColumns.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/MoneyColumns.tsx": "0fde37b0ed6597960f7700c66654f638360f89146bb1233f5625abeb569557db"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx": "2c7fbf99d713716a70e35606cbef34b8260070d117dcfa2a074aa0becfc46a1f"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/PaymentsDrilldownTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/PaymentsDrilldownTable.tsx": "db0f15950ba3f3a128857c88d960da5d6faa0dce5fea3612a21163ab0936e792"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/PipelineWidget.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/PipelineWidget.tsx": "4feb1a05aeadaa8cbb5f1af320393f3420857c28ea16904b560bd212114e4de9"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/RevenueWidget.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/RevenueWidget.tsx": "634bae2df5ddd9f59fb6b06a488349b3749d9be7e51a056485cc4ec39cd3418f"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/SpendWidget.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/SpendWidget.tsx": "d7fa7af3fbbed6f147af6f7d82a542a1e977a661efafa41299ea9ed55700fac8"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/tables/LineItemTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/tables/LineItemTable.tsx": "a2b0f7cf348ecdb798faee7658474f56eff717a97f0a5e960868ed03f09ba9cc"
+    },
+    "helpingwithtech/eggzWebApp:components/settings/GeneralSettingsForm.tsx": {
+      "helpingwithtech/eggzWebApp:components/settings/GeneralSettingsForm.tsx": "e6f3a77634c3207513bc1e0347cd069e1e99485dff21b866981e7972bdcea858"
+    },
+    "helpingwithtech/eggzWebApp:convex/analyticsQueries.ts": {
+      "helpingwithtech/eggzWebApp:convex/analyticsQueries.ts": "7746fcebc83362b8ca5ba7a63f22f47a236f3098a1be7849ffdb99b7f3b5e4a3"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/agingBuckets.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/agingBuckets.ts": "62e53a1187c11f3c80070c1b5cbe64a0d3b57729f17bd2853fd0badd9c362796"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/analytics.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/analytics.ts": "f350cba4820399e7d6fbd991ece80c22fce88fd16b4202a1ee22d1a5709c0d25"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/monthLedger.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/monthLedger.ts": "087597de97034ed9338e325ece397f0a1fad0806753df33f37500407c7894395"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/outstanding.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/outstanding.ts": "eee52a0fb1c8caf4b5129632f12af25e388f6ba7930dd4d58e85f76d5d6007f7"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/outstandingPredicate.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/outstandingPredicate.ts": "0fcb54b99902d0fe624f74b83f23ce4669c4e3d9a24290362771ffad65e2c158"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/periodLedger.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/periodLedger.ts": "44c8e2c524a1c7da03e5ddbde9fb367754773afca78b5399af40b4f6c2bfe775"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/pipelineQuotes.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/pipelineQuotes.ts": "00981a49b37c5553d10fcbf83fb49b3b49f4ca9b9812091c51f7dc6d19cea437"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/reportingBasis.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/reportingBasis.ts": "80124d992c90461a4ef8637a67795f6711386fb23359b3c8a916108274471cd9"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/spendByCategory.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/spendByCategory.ts": "083a7912df4605127357e39d997563ba8f1b5a997d17837a9f3b514b213ce4a9"
+    },
+    "helpingwithtech/eggzWebApp:lib/reporting/basisLabels.ts": {
+      "helpingwithtech/eggzWebApp:lib/reporting/basisLabels.ts": "0d1ee4f46361fa5bb7903d3df865a028f290910218c47f7d9d6232ae898fc672"
+    }
+  },
+  "doc": "7a7af6e48a0f3d6ebd23ffccc6db8ac1866ccdc3102b939382bdd702a7b09644",
+  "reason": "Read against eggzWebApp pull request 2821, which holds pull request 2823, merged with main at 8394ce847. The Quote Pipeline card takes no reporting view and shows the total of every open quote (getPipelineSummary, openQuoteRows). Outstanding leaves every receipt out (isOutstandingPayable), so it holds invoices and bills only."
+}

@@ -1,6 +1,6 @@
 ---
 title: "Customers and Contacts"
-version: 9
+version: 10
 created: 2026-03-13
 updated: 2026-12-23
 covers:
@@ -68,6 +68,8 @@ Admins and accountants see every customer in the workspace. Members and people w
 ## Find a customer
 
 Before you start: sign in to your eggz workspace. To open the **Customers** list on a computer, click **Customers** in the menu. On a phone, open the menu, tap **Customers**, then tap **View Customers**.
+
+The **Customers** list shows contacts that Xero marks as customers, contacts added with **New Customer**, and contacts that have an engagement, an invoice, or a quote in eggz. A contact with only bills or receipts is a supplier and does not show in this list until it gets an engagement, an invoice, or a quote. To open a supplier's page, click the **Supplier** card on one of its bills, or click the supplier's name on a receipt. A supplier from Xero is in the **Contacts** list (see [Find and change a contact](#find-and-change-a-contact)).
 
 Customers that are deleted or changed to **Closed** do not show in the list. See [Bring a deleted or closed customer back](#bring-a-deleted-or-closed-customer-back) to find them.
 
@@ -168,7 +170,7 @@ To undo: delete the saved CSV file from your computer if you do not need it.
 
 ## Add a customer or supplier
 
-Before you start: sign in to eggz. Check **Currency**, **Website**, and **Notes** carefully before you save, because you can type them only in this window and cannot change them afterwards. This window has no **Email** or **Phone** box. Add them in the **Customers** list after saving.
+Before you start: sign in to eggz. Check **Currency**, **Website**, and **Notes** carefully before you save, because you can type them only in this window and cannot change them afterwards. This window has no **Email** or **Phone** box. For a customer, add them in the **Customers** list after saving. A new supplier is not in the **Customers** list, so you cannot add its **Email** or **Phone** there until it gets an engagement, an invoice, or a quote.
 
 Adding a customer in eggz does not add it in Xero.
 
@@ -183,9 +185,9 @@ Adding a customer in eggz does not add it in Xero.
 
 You can also add a customer or supplier while making a document. In **New Bill**, open **Vendor / Supplier** and click **+ Add New Supplier** at the end of the list. That window opens as **New Supplier** with the button **Create Supplier**. In **New Invoice** and **New Quote**, open the customer list and click **+ Add New Customer**. After saving, the new record is picked on the document.
 
-eggz adds a supplier by itself when it saves a captured bill from a supplier it does not know.
+eggz adds a supplier by itself when it saves a captured bill from a supplier it does not know. A supplier added from **New Bill** or from a captured bill does not show in the **Customers** list until it gets an engagement, an invoice, or a quote. Open its page from the **Supplier** card on the bill.
 
-To undo: before saving, click **Cancel** to close the window. After saving, delete the customer from the **Customers** list or from its page.
+To undo: before saving, click **Cancel** to close the window. After saving, delete the customer from the **Customers** list or from its page. A supplier that is not in the **Customers** list can be deleted only from its page.
 
 ## Change a customer
 
@@ -245,6 +247,8 @@ To undo: before confirming, click **Cancel**. After deleting, follow [Bring a de
 ## Bring a deleted or closed customer back
 
 Before you start: open the **Customers** list. This works for a customer deleted in eggz or set to **Closed**. If its contact is archived in Xero, this needs an admin or an accountant who also has the publish permission.
+
+These steps need the row in the **Customers** list. A supplier with only bills or receipts is not in that list, even when filtered to **Closed**, so these steps do not work for it until it gets an engagement, an invoice, or a quote. A deleted supplier still works for bills: only its status changes to **Closed**, it stays in **Vendor / Supplier** in **New Bill**, and eggz still links captured bills to it, so do not add it again.
 
 1. Click **Filter** above the list.
 2. Click **Add filter**.
@@ -376,7 +380,7 @@ One of the ticked customers is linked to Xero and your role may not delete it. T
 The customer is linked to Xero, and changing that field needs an admin or an accountant with the publish permission. Ask an admin or an accountant with that permission to make the change.
 
 **A customer is missing from the list**
-The customer is deleted or closed in eggz, archived or merged in Xero, or held under another person's name. First click **Filter**, click **Add filter**, choose **Status**, and type **Closed** in **Value...** to check for deleted, closed, and archived customers. A customer merged into another in Xero does not show there, and its documents sit on the customer Xero kept. If it is still missing, ask an admin.
+The customer is deleted or closed in eggz, archived or merged in Xero, or held under another person's name. First click **Filter**, click **Add filter**, choose **Status**, and type **Closed** in **Value...** to check for deleted, closed, and archived customers. A customer merged into another in Xero does not show there, and its documents sit on the customer Xero kept. A supplier with only bills or receipts also does not show in the **Customers** list until it gets an engagement, an invoice, or a quote. Open its page from the **Supplier** card on one of its bills, or by clicking the supplier's name on a receipt. If it is still missing, ask an admin.
 
 **No customers found. Try syncing your Xero account to get started!**
 There are no customers in the list yet. [Connect Xero](/help/guides/xero-sync#connect-xero) and [sync your workspace](/help/guides/xero-sync#what-syncs-from-xero), or add a customer in **New Customer**. If you are not a workspace admin, ask an admin to connect Xero and refresh the data.

@@ -2,9 +2,9 @@
 title: "Expenses, Receipts, and Bills"
 description: "Manage business expenses in eggz by reviewing uploaded receipts, reconciling Xero-synced bills, and tracking payment status in one place."
 icon: "receipt"
-version: 1
+version: 2
 created: 2026-03-13
-updated: 2026-12-23
+updated: 2026-12-24
 covers:
   - helpingwithtech/eggzWebApp:app/(organization)/expenses/page.tsx
   - helpingwithtech/eggzWebApp:app/(organization)/expenses/expenses-client.tsx
@@ -19,9 +19,11 @@ covers:
   - helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx
   - helpingwithtech/eggzWebApp:convex/lib/billVoidDelete.ts
 ---
-Updated 23 Dec 2026.
+Updated 24 Dec 2026.
 
 ## Expenses overview
+
+If you look after receipts and bills in eggz, use this guide to upload new receipts, check and correct receipts, search, filter and export lists, choose list columns, publish receipts to Xero, and approve bills captured in eggz.
 
 The Expenses page brings together two types of outbound transactions:
 
@@ -87,7 +89,7 @@ Past those, the **Process** panel on the receipt names the stage, from **Needs a
 
 Above every list, **Search** looks across the rows. **Filters** adds a filter on a column, and **Clear all** removes them. **Group by** gathers rows under a column's values. **Columns** picks what shows, see [Customise your table columns](#customise-your-table-columns).
 
-Tick the box beside rows to act on them. **Export all** becomes **Export N** for the rows you ticked, and **Delete selected (N)** asks you to confirm in **Delete Records**. Each row also has **View details** and **Delete**. On the Bills list, tick boxes are only for export, and **Delete selected (N)** and **Delete** are only for receipts, so you can't delete more than one bill at a time. If your role can approve bills, a bill held only in eggz has **Delete draft** at the end of its row when it is a draft, or **Void** when it is submitted, authorised or paid. Bills in Xero have neither.
+Tick the box beside rows to act on them. **Export all** becomes **Export N** for the rows you ticked, and **Delete selected (N)** asks you to confirm in **Delete Records**. Each row also has **View details** and **Delete**. On the Bills list, tick boxes are only for export, and **Delete selected (N)** and **Delete** are only for receipts, so you can't delete more than one bill at a time. If your role can approve bills, a bill held only in eggz has **Delete draft** at the end of its row when it is a draft, or **Void** when it is submitted, authorised or paid, plus **Record payment** when it is authorised and money is still due. Bills in Xero have none of the three.
 
 In a narrow window the table scrolls sideways. The tick box and **File name** stay pinned on the left, and the row actions on the right. Sorting, grouping and hiding a column never move the other columns.
 
@@ -172,7 +174,7 @@ The subtotal, tax and amount paid are on the bill's detail page. Admins and acco
 
 ### Approve a captured bill
 
-Like Xero, a bill is included once it's approved. Every bill eggz captures for you (in ChatGPT or Claude, from email, or with **This is actually a bill**) arrives as a **DRAFT**. A draft, or a bill awaiting approval (**SUBMITTED**), isn't included anywhere yet: not in **Bills you need to pay**, not in your spending, and not in the totals on the supplier's page.
+Like Xero, a bill is included once it's approved. Every bill eggz captures for you (in ChatGPT or Claude, from email, or with **This is actually a bill**) arrives as a **DRAFT**. A draft, or a bill awaiting approval (**SUBMITTED**), isn't included anywhere yet — not in **Bills you need to pay**, not in your spending, and not in the totals on the supplier's page — except a draft made from a paid receipt. That draft holds the receipt's payment: when the dashboard is set to **Cash**, that payment is included in spending from its payment date before approval, while on **Accrual** the bill is included only after approval.
 
 <Steps>
   <Step title="Open the bill">
@@ -186,13 +188,13 @@ Like Xero, a bill is included once it's approved. Every bill eggz captures for y
   </Step>
 </Steps>
 
-You'll know it worked when the status reads **AUTHORISED** and the bill shows in **Bills you need to pay** on your dashboard, in your spending for its month, and on the supplier's page.
+For a bill that's still owed, you'll know it worked when the status reads **AUTHORISED** and the bill shows in **Bills you need to pay** on your dashboard, in your spending for its month, and on the supplier's page. A bill made from a paid receipt becomes **PAID** instead and is never in **Bills you need to pay**, though it shows in your spending and on the supplier's page like any other approved bill.
 
 <Note>A bill **synced from Xero** is approved in Xero, so its page shows **Open in Xero** instead of **Approve**. The next sync brings the approval into eggz. Approve isn't offered on a bill that's voided, paid or already approved, or to someone whose role can't approve bills. Don't see it on a draft? Ask an admin in your organisation to approve it.</Note>
 
 ### Bill detail page
 
-Click any bill to view full details, including the PDF attachment where one exists. **Download** saves it, and a bill from Xero has **Open in Xero**.
+Click any bill to view full details. Bills in eggz don't carry a file, so the document area shows **No document attached** with no **Download** button. If a receipt is attached — including for a bill made from a receipt — click its **Evidence receipt** card to open that receipt's page and view the document there. A bill from Xero has **Open in Xero**.
 
 <Note>A bill **synced from Xero** is managed in Xero: edit it there, then pull the latest: in **Settings > Integrations**, click **Xero settings** on the **Xero** card, then **Refresh** next to **Bills**. Bills captured in eggz (the **Manually captured** source) live in eggz.</Note>
 

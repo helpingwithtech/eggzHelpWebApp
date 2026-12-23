@@ -49,7 +49,7 @@
       "helpingwithtech/eggzWebApp:components/forms/CreateInvoiceForm.tsx": "ed4369a9392d0a41d3f9df8a159d3df394f62b633d99b6d054eeb78e92148ead"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": {
-      "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": "43eeabaaae6a005bd840b2a9b8fb62cb5bf2a2fcd1ed77b97d481aaa015ae9da"
+      "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": "6be5de1c250d6b0250c9d769a82c59a82823f9f1bc8f5a2fbdde57914d504bad"
     },
     "helpingwithtech/eggzWebApp:components/forms/EditInvoiceForm.tsx": {
       "helpingwithtech/eggzWebApp:components/forms/EditInvoiceForm.tsx": "b797d71c3ea838aa234dd83f19edd32a4bd0056b0f31984ccd9743f82a22b6c5"
@@ -100,6 +100,6 @@
       "helpingwithtech/eggzWebApp:lib/reporting/owedInvoicesView.ts": "b4b282d90a91fb613481b8173c1ed25a304fad6d573b289c7266b7dbc9d2cfbc"
     }
   },
-  "doc": "3388d48b2abd850a2f7270ee0643e44f2585c31eee52021853e098e648faf19d",
-  "reason": "Read against eggzWebApp pull request 2825 at 2ac60a1b6. On Edit invoice, a line item with no tax rate is taxed at one rate that the form works out from the invoice as it was saved (openedTaxPercent in EditInvoiceForm, taxOnLinesWithoutRate in lineCoding, openingTaxPercent). That rate reads only the opening lines, so a line item added, or a tax rate picked or changed on another line item, does not move it. A new quantity, unit price or Disc is taxed at that same rate, and invoices.update saves the same figures."
+  "doc": "9ce1b8ca75b35aacceeb8992c34e6f08bb8739cd8b2596939125f35438390e68",
+  "reason": "Read against eggzWebApp pull request 2836 at f9ff83f8e. Edit quote on a quote not in Xero shows the tax and total it was saved with (keepsStoredTotal in CreateQuoteForm) until a line item is added or removed, or a quantity, unit price or tax rate changes. Line items have a Tax rate box only when an accounting system is connected and the business is registered for GST (lineCodesFrom in lineCoding). A line item with no tax rate at opening is one stored without one, because useLineCoding leaves the lines as stored when the defaults would change the tax. Picking an Account fills in that account's tax rate when the line item has none (applyLineItemUpdate in LineItems). Cancel saves nothing."
 }

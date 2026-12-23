@@ -85,10 +85,10 @@
       "helpingwithtech/eggzWebApp:components/forms/CreateAccountForm.tsx": "73698b05f371ed5d052c8b271b88e7fc9763ec1af71711e4652624da0a98ce57"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": {
-      "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": "a0c1577639166d4bb9bb5451d6dd25e2caef04a38590ab7ebd0862a93e5c1c61"
+      "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": "0c5c98b65f03ba93d3096eaaf6a14104fce7ab65b56a571e75c97d550a618bd2"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": {
-      "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": "6a68a29c4acdf383cd8be6bbc0eb1048e2cfd073e9725988308ab7c7acf3ee53"
+      "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": "050cd09c8d3e1e1d07db730f35a20aad93d630bc7b89b65f732e08ca09803101"
     },
     "helpingwithtech/eggzWebApp:components/forms/formBlocks.tsx": {
       "helpingwithtech/eggzWebApp:components/forms/formBlocks.tsx": "5fbd92166c30e04158fa00819fa7442c51cbf3c0b87fb2473eaa61ff2f8bb982"
@@ -146,5 +146,5 @@
     }
   },
   "doc": "b439e0fea80d91f8b2a019939528bd5e2dcb1bded634553c883f296cbe566ef5",
-  "reason": "eggzWebApp pull request 2686 makes New Bill send its typed lines and limits a description to 2,000 characters, and changes only a comment in convex/lib/analytics.ts. The supplier steps in New Bill and the totals on a customer's page stay as the guide says."
+  "reason": "eggzWebApp PR 2785 changes two of the covered files, components/forms/CreateBillForm.tsx and components/forms/CreateQuoteForm.tsx. Each one only gains a refusal of a save whose total is below zero. This guide uses the two forms only to say how a person adds a supplier or a customer while making a document, and those steps, buttons and window titles did not change, so every statement is still true."
 }

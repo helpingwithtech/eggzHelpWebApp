@@ -1,0 +1,153 @@
+{
+  "covers": {
+    "helpingwithtech/eggzWebApp:app/(organization)/account/[id]/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/account/[id]/page.tsx": "b81e8d4dbdae5b49a4546cb3b83c7a9dd5d1361605b7ce6f27a711160ec902a7"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/accounts/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/accounts/page.tsx": "903099062e00cd0200747ecf61928a7323f4e4ec1b656f267e3b494a311522aa"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/contact/[id]/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/contact/[id]/page.tsx": "90e4e64bf266ba1415f98c1fbbff4699834e89214b1faa773b79e9f392e38259"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/contacts/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/contacts/page.tsx": "b7043f8b6a429e74e60932829f0adbcad68061956312b71ad753ad5623705d1b"
+    },
+    "helpingwithtech/eggzWebApp:components/copilot/ThreadHistoryMenu.tsx": {
+      "helpingwithtech/eggzWebApp:components/copilot/ThreadHistoryMenu.tsx": "d9892b45623308a4d47da6d8c1e5bfef0a5aefbe67e72f2e64df663645262e6b"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/ColumnPickerPopover.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/ColumnPickerPopover.tsx": "0e4e80755e918898ad0b6eb3984eae9b0ef6e8b9ba1a0c666680937711f968b8"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": "6331b2e7359e987c18703c3a6a8623bff16d4c1c7544a30b013990cc26cc1bd8"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/DateRangeFilterInput.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/DateRangeFilterInput.tsx": "beaba534653514ef86f523691e8e5ae137822d02c9475d34c579c7005c4883c6"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/FilterPopover.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/FilterPopover.tsx": "6a90b607123abfb118607ea491bb59a9f3a4ff477a7f51cee72666991b3ef0f9"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/GroupByPopover.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/GroupByPopover.tsx": "cd3a736adefdff50114b412781ccdd022347022cbd497ed1beefed9586e50cdd"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/ResourceHeadlessTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/ResourceHeadlessTable.tsx": "d36e1a0bc0483ab0558c3c5a4de86a6c297e7746ae0b7c99f63c8c9b869f9ee9"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/TableToolbar.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/TableToolbar.tsx": "679769925fa45d0e844ca6a79231c25c7c779ad365eb4aa499b13c719062cc18"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/columns/account-columns.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/account-columns.tsx": "08c294661eea465a1cadf4d8eeb8e5ba13b169ca067440937dd89088fb44ed09"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/columns/contact-columns.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/contact-columns.tsx": "b7f8fde0d2813c60f8d4db245a8783976eeedb6c2e3494186b5b47b5f0fa499a"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/tables/AccountTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/tables/AccountTable.tsx": "a071d4e72f4d3a87c6afbea82a3033d26964e0f6a7655e8b63004e60f13123cf"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/tables/ContactTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/tables/ContactTable.tsx": "ffa415fbe7d09e1ad9b2f7ab242e911e2c810a9a2272d86683dbf0ba3d51ab5d"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/AccountRelatedCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/AccountRelatedCard.tsx": "bb72c3313f2a7e46e4526a7de99d159d3030290b080e23a44c970bdc328745aa"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/ActivityFeed.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/ActivityFeed.tsx": "7bcae4baefa342208e41cd11fc22c3ab1278fd972f25145f8b0f2520a11976fe"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": "5914a628b6dc655c2adb11d677a3ad0e592cb8b7f9e25f2273cd59a7fe1d343b"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": "69e6c3d4923da21b9e2c1d952ca20158de215012b99381f25394fed95d0b0f06"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/EditableText.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/EditableText.tsx": "15e2ddf1e31d20e92a94fdc09fef295f56bbe4cd841b359cdf490a4ef4834a69"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a670e3484f173717e340ccfeda3af7dad048c42baef5b3a2ce4018070e1655a9"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/RelatedDocuments.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/RelatedDocuments.tsx": "114c28d98176c2c0320af76e1ca9e06144a25a64f90bdc6421e935c019b4845f"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/SavedLinks.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/SavedLinks.tsx": "62fbb49d31dff75dc2a59cd19caeacccee5b8bc756b0486a6b1374a7ae809b9e"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/accountHeaderAmount.ts": {
+      "helpingwithtech/eggzWebApp:components/detail/accountHeaderAmount.ts": "38af969f72d380ec4430f618c6529cb4e53b5cd52cfb2ea6056c492b4164e857"
+    },
+    "helpingwithtech/eggzWebApp:components/eggheadz/EggheadzLedge.tsx": {
+      "helpingwithtech/eggzWebApp:components/eggheadz/EggheadzLedge.tsx": "f66fb2d1159a55cbbe5a878e0c31ffc835c9f30c6557357642acd2bc2b07da25"
+    },
+    "helpingwithtech/eggzWebApp:components/errors/BrandedErrorScreen.tsx": {
+      "helpingwithtech/eggzWebApp:components/errors/BrandedErrorScreen.tsx": "b7ee628205eb704aef5fc69d3bcd13fad3e9ae9f9354162b161d22518952b61c"
+    },
+    "helpingwithtech/eggzWebApp:components/forms/CreateAccountForm.tsx": {
+      "helpingwithtech/eggzWebApp:components/forms/CreateAccountForm.tsx": "73698b05f371ed5d052c8b271b88e7fc9763ec1af71711e4652624da0a98ce57"
+    },
+    "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": {
+      "helpingwithtech/eggzWebApp:components/forms/CreateBillForm.tsx": "06b5d2b7cb4373d8971831d05e175afda683a81434c2297004c8cff07d2c6d0a"
+    },
+    "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": {
+      "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": "6a68a29c4acdf383cd8be6bbc0eb1048e2cfd073e9725988308ab7c7acf3ee53"
+    },
+    "helpingwithtech/eggzWebApp:components/forms/formBlocks.tsx": {
+      "helpingwithtech/eggzWebApp:components/forms/formBlocks.tsx": "5fbd92166c30e04158fa00819fa7442c51cbf3c0b87fb2473eaa61ff2f8bb982"
+    },
+    "helpingwithtech/eggzWebApp:components/navigation/AppBottomDock.tsx": {
+      "helpingwithtech/eggzWebApp:components/navigation/AppBottomDock.tsx": "d1fa2f6f3edccc82702730127933cf9262a8ab8d52358a268aae529b8569f633"
+    },
+    "helpingwithtech/eggzWebApp:components/navigation/DesktopMenu.tsx": {
+      "helpingwithtech/eggzWebApp:components/navigation/DesktopMenu.tsx": "ffe60b16217a9627548258d16c3de39d59bc962a751595f279fb891412130bad"
+    },
+    "helpingwithtech/eggzWebApp:components/navigation/MobMenu.tsx": {
+      "helpingwithtech/eggzWebApp:components/navigation/MobMenu.tsx": "310becabb6cb78fa46bb0201827d9e17cc6de1e544f364ad99a80acf1a9dd75d"
+    },
+    "helpingwithtech/eggzWebApp:components/navigation/menu-types.ts": {
+      "helpingwithtech/eggzWebApp:components/navigation/menu-types.ts": "f2c2413b49467df7944c9b5e0e02cc62c01911054534dec1d8dc8eca2aebace5"
+    },
+    "helpingwithtech/eggzWebApp:components/navigation/nav-data.ts": {
+      "helpingwithtech/eggzWebApp:components/navigation/nav-data.ts": "4472576b618e22ea19053fb0077acd760ef79e0578eb80f9cbb9e9ac89dd8395"
+    },
+    "helpingwithtech/eggzWebApp:components/providers/CreateDialogProvider.tsx": {
+      "helpingwithtech/eggzWebApp:components/providers/CreateDialogProvider.tsx": "aa50b46bc9b334d746b3bbe263768a86d492fc64d52f467ffd30722f015beb96"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": "f72ba201d37a2b0c78beca3399c01071920af4406a057c8625c9bda48baa099f"
+    },
+    "helpingwithtech/eggzWebApp:convex/accountLinks.ts": {
+      "helpingwithtech/eggzWebApp:convex/accountLinks.ts": "3a44a8d1debd80cf815c228dd6b42c8c11c217b094096f2bc072680c86d27faa"
+    },
+    "helpingwithtech/eggzWebApp:convex/accounts.ts": {
+      "helpingwithtech/eggzWebApp:convex/accounts.ts": "4f1d7bbb9eb6bd3a43bc5fe1322cc3f049c120c46a0bcc4e3b0a078bf944d282"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/analytics.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/analytics.ts": "896ae9a3253fde6ba19f359c647df8e80e4a032979e0711c91f850e346c53950"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/customerEdits.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/customerEdits.ts": "5cd4cdceba119e9a1fef956e6354e2055c499eea325d5f618e38681e3f063217"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/partiesSync.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/partiesSync.ts": "585dfc78821334e9c9cb09503365506d1a010a5a399e80843e8d066bc5e4b8b9"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": "7f1591669c723d6e4a10efe8498c992f50690b094c1f98da06559d80ba9036ba"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/roles.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/roles.ts": "30f8332ee0c8caf58a979e6ea1041a8960e368c9c2213c762f6c25f67f30c3c0"
+    },
+    "helpingwithtech/eggzWebApp:convex/xero/contactResolution.ts": {
+      "helpingwithtech/eggzWebApp:convex/xero/contactResolution.ts": "24146d2efae152b7ee543ea78b49e779d2f15a317b3047f9a7afa18f6932bf44"
+    },
+    "helpingwithtech/eggzWebApp:convex/xero/contacts.ts": {
+      "helpingwithtech/eggzWebApp:convex/xero/contacts.ts": "3c7335271bada9392ece42bd65691cb7f2571c361b51a696ad9b027b60df9d57"
+    },
+    "helpingwithtech/eggzWebApp:convex/xero/customerEditActions.ts": {
+      "helpingwithtech/eggzWebApp:convex/xero/customerEditActions.ts": "8c109b129b32c6e157462583701f0477010552f9180888e79ced7ca52596ff92"
+    },
+    "helpingwithtech/eggzWebApp:lib/copy.ts": {
+      "helpingwithtech/eggzWebApp:lib/copy.ts": "db4fa174f50df05b7e1c04cea4dec12ff3ee34f3b6f3d3c93fd4b0ad2bba6c77"
+    }
+  },
+  "doc": "33967e118bb61f3bdb88f768bec8b47df0622ff0343f3192aff916a74f3e7075",
+  "reason": "Fourth review, against eggzWebApp PR 2584 at c86e73b62: who may change a customer's Status is true of convex/lib/customerEdits.ts and convex/lib/partiesSync.ts, no other part of the page says something else, and covers names components/copilot/ThreadHistoryMenu.tsx and convex/accountLinks.ts, which the page describes."
+}

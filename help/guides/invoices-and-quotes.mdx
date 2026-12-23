@@ -2,7 +2,7 @@
 title: "Invoices and Quotes"
 description: "View sales invoices and quotes synced from Xero in eggz, track payment status, filter by customer, and monitor your sales pipeline at a glance."
 icon: "file-invoice-dollar"
-version: 14
+version: 15
 created: 2026-03-13
 updated: 2026-12-24
 covers:
@@ -161,7 +161,7 @@ Click **New Invoice** in the **Sales** menu to draft one in eggz. The form has *
 
 ### Line items
 
-With an accounting system connected, each line item on **New Invoice**, **New Quote** and **Edit invoice** has an **Account** and a **Tax rate**. On a new invoice or quote, they start on your defaults under [Account mappings](/help/guides/xero-sync#account-mapping), and you can pick a different one on any line item. For each line item with a tax rate, GST is worked out from that rate. On **Edit invoice**, a line item on an invoice that isn't in your accounting system can have no tax rate picked (see [Edit an invoice](#edit-an-invoice)). It's taxed at the rate the invoice was saved at — or, when other line items have a tax rate of their own, the rate left for the line items without one once the tax on the others is taken off the saved tax. Its tax stays as it was saved while you don't change that line item. Changing its quantity, unit price or **Disc** works out its tax again at that same rate, so its tax and the invoice total change. Adding a line item doesn't change the tax on the other line items. There's no **GST Rate (%)** box when an accounting system is connected, even when a line item has no tax rate. If your business isn't registered for GST, line items on a new invoice or quote, or on an invoice that isn't in your accounting system, have an **Account** only.
+With an accounting system connected, each line item on **New Invoice**, **New Quote** and **Edit invoice** has an **Account** and a **Tax rate**. On a new invoice or quote, they start on your defaults under [Account mappings](/help/guides/xero-sync#account-mapping), and you can pick a different one on any line item. For each line item with a tax rate, GST is worked out from that rate. On **Edit invoice**, a line item on an invoice that isn't in your accounting system can have no tax rate picked (see [Edit an invoice](#edit-an-invoice)). It's taxed at a rate set once from the invoice as it was saved. While you don't change that line item, its tax stays as it was saved. Changing its quantity, unit price or **Disc** taxes it at that same rate, so its tax and the invoice total change. Adding a line item, or picking or changing a tax rate on another line item, doesn't change that rate or that line item's tax. There's no **GST Rate (%)** box when an accounting system is connected, even when a line item has no tax rate. If your business isn't registered for GST, line items on a new invoice or quote, or on an invoice that isn't in your accounting system, have an **Account** only.
 
 A line item's description can run over several lines, such as a bulleted list. Press Enter to start a new line. The invoice or quote page, and your accounting system, show the description with its line breaks.
 

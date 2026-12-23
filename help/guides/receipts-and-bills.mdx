@@ -2,7 +2,7 @@
 title: "How Xero receipts become expenses"
 description: "eggz turns each Xero receipt into an expense, or keeps it as proof of payment on a bill, so the same purchase is never included twice."
 icon: "link"
-version: 12
+version: 14
 created: 2026-07-08
 updated: 2026-12-24
 covers:
@@ -34,6 +34,19 @@ covers:
   - helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx
   - helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx
   - helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx
+  - helpingwithtech/eggzWebApp:convex/bills.ts
+  - helpingwithtech/eggzWebApp:convex/lib/teamReceiptApproval.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billLifecycle.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billPayments.ts
+  - helpingwithtech/eggzWebApp:components/receipts/reconcile-helpers.ts
+  - helpingwithtech/eggzWebApp:lib/billing/billingPermission.ts
+  - helpingwithtech/eggzWebApp:app/(organization)/settings/(admin)/layout.tsx
+  - helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts
+  - helpingwithtech/eggzWebApp:convex/lib/accounting/purchaseTax.ts
+  - helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts
+  - helpingwithtech/eggzWebApp:convex/lib/lineReconciliation.ts
+  - helpingwithtech/eggzWebApp:lib/money/reconcile.ts
+  - helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts
 ---
 Updated 24 Dec 2026.
 
@@ -204,6 +217,10 @@ To change the date later, edit the **Transaction date** column of the Receipts l
 3. If **Reconcile line items** opens, correct the amounts until **Remaining** shows zero and press **Save** (or press **Cancel** to save nothing).
 
 - **Invalid amount:** If you enter a value that isn't an amount, eggz refuses it with *"Enter a valid amount, like 47.99."* Type a valid amount and press **Enter** again.
+- **Total is less than the saved GST:** On a receipt with no items, or one whose items already add up to the new total, if the total you type is less than the GST already saved on the receipt, eggz refuses it and saves nothing. A message on the Receipts list shows the GST and total figures, says that the total already includes the GST and that one of the two is wrong, and asks you to check both on the document.
+  - If the total you typed is wrong, type the correct total in the same cell and press **Enter**.
+  - If the GST is wrong and the receipt already has a total, correct the GST on the receipt page with **Edit GST** (see [Set or change the GST](#set-or-change-the-gst) on this page), and then type the new total again.
+  - If the GST is wrong and the receipt has no total yet, eggz does not save a new GST on an expense before the receipt has a total. For a receipt with no items, first type a total that is as high as the saved GST or higher and press **Enter**, then correct the GST on the receipt page with **Edit GST**, and then type the correct total and press **Enter**.
 
 To correct a total you entered wrong, or to change the total later, follow the same steps again. When a receipt already has a total and eggz changes its one item to match a new total, the message includes an **Undo** button, which brings the earlier figures back only when the earlier total was readable and the earlier figures added up. Changes made in **Reconcile line items** have no **Undo** button. See [editing amounts](/help/guides/editing-amounts) for more.
 
@@ -410,7 +427,7 @@ eggz classifies every document for you, but its classification is a starting poi
 
 - A receipt with no readable total can't become a bill until you enter its printed total.
 - A statement can never become a bill, because it lists invoices and payments that would be included twice. Send eggz each invoice on it instead.
-- A receipt that was sent to Xero as a bill, combined with another document as its supporting document, is still being read by eggz, or failed reading has no buttons in **Change how this is recorded** or **Record it**. A receipt sent to Xero as a Spend money transaction still shows **This is actually a bill** — do not press it, because it makes a draft bill in eggz and changes nothing in Xero, which would record the purchase twice once the bill is approved. If you pressed it by mistake, use the Undo button while the bill is still a draft.
+- A receipt that was sent to Xero as a bill, combined with another document as its supporting document, is still being read by eggz, or failed reading has no buttons in **Change how this is recorded** or **Record it**. A receipt sent to Xero as a Spend money transaction still shows **This is actually a bill**, which makes a draft bill in eggz. Xero keeps the Spend money transaction and gets no bill, and the receipt cannot be sent to Xero again. After the bill is approved, eggz includes the purchase once. While the bill is a draft, the Undo button takes the change back.
 - A receipt that is proof of payment on a bill has no buttons in **Change how this is recorded** until you take it off that bill with **Separate from bill**.
 - A document in **Recorded as a bill** shows only the Undo button in **Change how this is recorded**, and only while the bill eggz made from it is a draft or voided and the document is still on that bill. After the bill is approved, there is no button there until you take the document off the bill with **Separate from bill** in the More actions menu.
 - A receipt with no currency (shown by the **No currency** chip) can't become a bill yet. **Record as a bill** and **This is actually a bill** still show on it, but pressing either makes no bill — the message says only that the bill was not made and that the eggheadz have been notified, without naming the currency. Pick the currency in the **Currency** list in the **Process** panel on the receipt page, then press the button again.

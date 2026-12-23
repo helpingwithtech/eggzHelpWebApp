@@ -61,9 +61,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "58f2bb90fd5cd6ecc25cfaae142ac99a45b1bf3c75472da4f63c1e78ba9f056b"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "614683fd44938b1413868f871ad9b3cf3b3a9b1c3b7b95d4ced4ca8ba56599e4"
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against eggzChromeExtension PR 1007 at 5f762e94: the PR does not touch renaming, moving, saving for later, duplicates, suspending or the pinned eggz tab. No screen lets a person choose tabs for a question before issue 868."
+  "reason": "Read against eggzChromeExtension PR 1086 at d8a7b47b: the PR does not touch renaming, moving, saving for later, duplicates, suspending or the pinned eggz tab. No screen lets a person choose tabs for a question before issue 868."
 }

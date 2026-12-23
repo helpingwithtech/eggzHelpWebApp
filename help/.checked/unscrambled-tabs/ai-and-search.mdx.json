@@ -7,7 +7,7 @@
       "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "aaa6d172e8d6f29b75be13470a64000c364222e5c6895715090ae9e3936425f8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "f1d9fb3735ed58e5e6dbd5a2cd1de7d46df1607500b90575598aad3b9b5c57b5"
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "bf3ea277283ebe89c79233199642a3fa5548429e8901f62b080e08522f104637"
     },
     "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
@@ -70,7 +70,7 @@
       "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestionSelectors.js": "ddcacacd74bf192cfbad06410a64d7f92dd78ee53497ef3667bbb8b49b5ba82b"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestions.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestions.js": "61274aeccfa0d7fb9541560300458fa030daa735ff4076f5374b25ce7d787359"
+      "helpingwithtech/eggzChromeExtension:src/lib/eggheadz/suggestions.js": "5848eb9e8629b9b9f49d286edaa8e6b0b1323caae7218a54534bee16fef3c2ac"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/pageExtract.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/pageExtract.js": "477e7da31919e252a4d7ca816e9acc3c9ce09aa5e3d06f2f71583067250ad9fb"
@@ -86,5 +86,5 @@
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against eggzChromeExtension PR 1007 at 5f762e94: no screen lets a person choose tabs for a question before issue 868, so the chat still shows the permission card each time it wants to read a page, sees only names and web addresses before that, and shows the same grey words in its box. The PR makes no line false."
+  "reason": "Read against eggzChromeExtension PR 1086 at d8a7b47b: no screen lets a person choose tabs for a question before issue 868. So a new chat still shows up to four questions under Needs you and Try asking, an answer still offers up to two more, and eggz still gets only the titles and web addresses of the open tabs, at the same moments as before. The PR makes no line false."
 }

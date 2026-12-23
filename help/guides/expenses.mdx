@@ -2,7 +2,24 @@
 title: "Expenses, Receipts, and Bills"
 description: "Manage business expenses in eggz by reviewing uploaded receipts, reconciling Xero-synced bills, and tracking payment status in one place."
 icon: "receipt"
+version: 1
+created: 2026-03-13
+updated: 2026-12-23
+covers:
+  - helpingwithtech/eggzWebApp:app/(organization)/expenses/page.tsx
+  - helpingwithtech/eggzWebApp:app/(organization)/expenses/expenses-client.tsx
+  - helpingwithtech/eggzWebApp:app/(organization)/receipt/[id]/page.tsx
+  - helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/tables/BillTable.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/ColumnPickerPopover.tsx
+  - helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx
+  - helpingwithtech/eggzWebApp:convex/lib/billVoidDelete.ts
 ---
+Updated 23 Dec 2026.
 
 ## Expenses overview
 
@@ -70,7 +87,7 @@ Past those, the **Process** panel on the receipt names the stage, from **Needs a
 
 Above every list, **Search** looks across the rows. **Filters** adds a filter on a column, and **Clear all** removes them. **Group by** gathers rows under a column's values. **Columns** picks what shows, see [Customise your table columns](#customise-your-table-columns).
 
-Tick the box beside rows to act on them. **Export all** becomes **Export N** for the rows you ticked, and **Delete selected (N)** asks you to confirm in **Delete Records**. Each row also has **View details** and **Delete**. Bills can't be deleted from the list.
+Tick the box beside rows to act on them. **Export all** becomes **Export N** for the rows you ticked, and **Delete selected (N)** asks you to confirm in **Delete Records**. Each row also has **View details** and **Delete**. On the Bills list, tick boxes are only for export, and **Delete selected (N)** and **Delete** are only for receipts, so you can't delete more than one bill at a time. If your role can approve bills, a bill held only in eggz has **Delete draft** at the end of its row when it is a draft, or **Void** when it is submitted, authorised or paid. Bills in Xero have neither.
 
 In a narrow window the table scrolls sideways. The tick box and **File name** stay pinned on the left, and the row actions on the right. Sorting, grouping and hiding a column never move the other columns.
 

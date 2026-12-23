@@ -1,11 +1,8 @@
 ---
 title: "Ask eggheadz & search"
-description: "One chat that knows your tabs, your workspaces and your eggz books, plus search for your tabs, records and tasks, and a command bar that runs actions by name"
-icon: "sparkles"
-keywords: ['eggheadz', 'AI assistant', 'chat', 'ask bar', 'command bar', 'search', 'organize tabs']
-version: 1
+version: 2
 created: 2026-05-09
-updated: 2026-12-20
+updated: 2026-12-23
 covers:
   - helpingwithtech/eggzChromeExtension:public/manifest.json
   - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
@@ -35,8 +32,11 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/lib/searchWords.js
   - helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js
   - helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx
+description: "One chat that knows your tabs, your workspaces and your eggz books, plus search for your tabs, records and tasks, and a command bar that runs actions by name"
+icon: "sparkles"
+keywords: ['eggheadz', 'AI assistant', 'chat', 'ask bar', 'command bar', 'search', 'organize tabs']
 ---
-Updated 20 Dec 2026.
+Updated 23 Dec 2026.
 
 You have forty tabs open and a question that spans two of them: which of these have I not saved anywhere yet? Answering it by hand means reading the whole strip.
 
@@ -68,7 +68,7 @@ Under an answer, eggheadz offers up to two questions that follow from it. Click 
 
 ### The ask bar
 
-The ask bar sits at the foot of the side panel and along the bottom of the new-tab dashboard, and it works the same in both. The grey words in an empty ask bar are about you. They read **Try:** and the first question or row the open chat would show, such as *Try: File the bill on this page*. With no question to show, they read **Search, or ask eggheadz**. Inside the open chat, the box reads **Ask eggheadz anything or @ to mention**, or **Ask a question about this** when a page is attached.
+The ask bar sits at the foot of the side panel and along the bottom of the new-tab dashboard, and it works the same in both. The grey words in an empty ask bar are about you. They read **Try:** and the first question or row the open chat would show, such as *Try: File the bill on this page*. With no question to show, they read **Search, or ask eggheadz**. Inside the open chat, the box reads **Ask eggheadz anything or @ to mention**, or **Ask a question about this** when a page is attached. When you have chosen tabs, it reads **Ask about these tabs, or tell eggheadz what to do with them**.
 
 Click into the empty ask bar and **Recent** appears, with up to four rows. Your last conversation is at the top, named by the first question in it and captioned **Chat** with when it was. Click it to pick up where you left off. **New chat** sits at the right of the **Recent** heading and opens a new, empty chat with its questions. Both work from the keyboard with the arrow keys and Enter.
 
@@ -86,17 +86,17 @@ It also knows the names of things in your saved library: your workspaces, folder
 Sleeping tabs stay asleep. The chat sees the name and address of a sleeping tab, but it will not wake it up to look, because that would spend the memory you were trying to save.
 </Tip>
 
-## It asks before it reads a page {#it-asks-before-it-reads-a-page}
+## eggheadz asks before it reads a page you did not choose {#it-asks-before-it-reads-a-page}
 
-Names and addresses are one thing. Reading what is written on a page is another, so the chat asks first. When it wants to read the contents of a page, or look at one of your records, a permission card appears. It reads *eggheadz want to read this page*, shows the page's site and title, and carries a one-word label, **Reads** or **Acts**, that says whether the request only looks or also does something. Choose **Approve** to let it read this page for this request only, or **Deny** to refuse.
+Chosen pages are read with no permission card. For every other page, and before looking at a record, eggheadz asks first. To [choose pages](/help/unscrambled-tabs/open-tabs#eggheadz-knows-about-these-tabs-too), select tabs in **Open Tabs** and click **Ask**, choose **Ask about this group** in a tab group menu, or drag tabs or a group onto the ask bar. eggheadz reads up to 20 chosen pages, only after you send a question. Choosing tabs never moves, closes or changes them.
 
-It asks every time it wants to read a page, so you are never handing over a blanket pass. The permission card appears right in the chat, at the moment it is needed.
+The permission card appears in the chat when needed. It reads *eggheadz want to read this page*, shows the site and title, and has a **Reads** or **Acts** label for looking or acting. Click **Approve** for this request only, or click **Deny** to refuse. It asks every time.
 
 <Note>
-Nothing on a page leaves your browser until you say yes. Until you approve, the chat only ever sees names and web addresses, never the actual words on the page.
+Words on a page leave your browser only if you chose it and sent a question, or approved its permission card. Otherwise, the chat sees only names and web addresses.
 </Note>
 
-When you do say yes, the extension reads the page cleanly. It pulls out the real article or content and skips the menus, ads and clutter. And when the assistant writes back, any images in its reply are shown as plain text rather than loaded, so a dodgy page cannot use them to phone home.
+The extension reads chosen or approved pages cleanly. It pulls out the real article or content and skips the menus, ads and clutter. And when the assistant writes back, any images in its reply are shown as plain text rather than loaded, so a dodgy page cannot use them to phone home.
 
 ### Approvals {#the-approvals-inbox}
 

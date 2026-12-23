@@ -3,9 +3,9 @@ title: "Keyboard shortcuts"
 description: "Every eggz Tab Manager & Bill Capture keyboard shortcut in one place: search, eggheadz, the workspace quick switcher, saving tabs, and how to change any of them"
 icon: "keyboard"
 keywords: ['shortcuts', 'hotkeys', 'keyboard', 'quick switcher', 'command bar', 'undo']
-version: 15
+version: 17
 created: 2026-07-30
-updated: 2026-12-21
+updated: 2026-12-23
 covers:
   - helpingwithtech/eggzChromeExtension:public/manifest.json
   - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
@@ -43,8 +43,9 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx
   - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
   - helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx
+  - helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx
 ---
-Updated 21 Dec 2026.
+Updated 23 Dec 2026.
 
 Once you are bouncing between Birdsong Pottery and Marchmont Cafe a dozen times a day, reaching for the mouse starts to grate. This page lists every shortcut, tells you what each one actually opens, and shows you how to change them.
 
@@ -121,7 +122,7 @@ These work inside the side panel, the card and the dashboard once the thing they
 | **Open Tabs**, a row | ⌘-click (Ctrl-click) | Select one more tab |
 | **Open Tabs**, a row | **Shift**-click | Select each tab between the last one and this one |
 | **Open Tabs** | **Esc** | Clear the selection |
-| **Open Tabs**, the icons above the ask box | ← / →, **Home**, **End** | Move between **Group tabs**, **Free memory** and **Close** |
+| **Open Tabs**, the icons above the ask bar | ← / →, **Home**, **End** | Move between **Ask**, **Group tabs**, **Free memory** and **Close** |
 | Dashboard, open workspace **Tabs** list | ⌘-click (Ctrl-click), **Shift**-click, **Esc** | Select one more tab, select each tab between the last one and this one, clear the selection |
 | Dashboard sidebar, ticked workspaces | **Esc** | Clear the ticks |
 | Dragging a tab | Hold ⌥ **Option** (**Alt**) as you let go | Copy the tab instead of moving it. With **Keep the original tab open when dragging to a workspace** turned on, move an open tab instead of copying it. |

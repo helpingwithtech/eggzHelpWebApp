@@ -3,9 +3,9 @@ title: "Settings & privacy"
 description: "Every eggz Tab Manager & Bill Capture setting explained: the main list, what sits behind Advanced, how to get back, plus how your data is handled, plainly"
 icon: "shield-halved"
 keywords: ['settings', 'privacy', 'advanced', 'protected domains', 'open as', 'auto-save', 'wipe data']
-version: 2
+version: 3
 created: 2026-05-09
-updated: 2026-12-20
+updated: 2026-12-23
 covers:
   - helpingwithtech/eggzChromeExtension:public/manifest.json
   - helpingwithtech/eggzChromeExtension:src/background/service-worker.js
@@ -29,7 +29,7 @@ covers:
   - helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx
   - helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js
 ---
-Updated 20 Dec 2026.
+Updated 23 Dec 2026.
 
 You want the panel docked instead of floating over the page, and you want your webmail left alone when the extension starts freeing memory. Both are in Settings, a few rows apart.
 
@@ -161,7 +161,7 @@ The theme toggle lives in the header of the card, the side panel and the dashboa
 
 Your tabs, workspaces, snapshots and settings live locally in your browser. Core tab and workspace features need no account and no internet.
 
-The eggheadz and the other eggz features are optional. When you use them, only names and web addresses are shared by default: your open tabs' titles and addresses, and your workspace, folder and saved-link names. A page's actual content is sent only after you approve the permission card, each time. See [It asks before it reads a page](/help/unscrambled-tabs/ai-and-search#it-asks-before-it-reads-a-page).
+The eggheadz and the other eggz features are optional. When you use them, only names and web addresses are shared by default: your open tabs' titles and addresses, and your workspace, folder and saved-link names. A page's actual content is sent in two cases only: when you choose that page to ask eggheadz about and send a question, or when you approve the permission card for that page. The permission card asks each time. See [how eggheadz reads pages](/help/unscrambled-tabs/ai-and-search#it-asks-before-it-reads-a-page).
 
 Signing in, uploads and bill capture use your eggz account and follow the web app's data handling. The extension never stores passwords. Your session is the same secure browser cookie the web app uses.
 

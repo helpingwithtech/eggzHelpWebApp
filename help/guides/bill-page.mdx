@@ -1,8 +1,8 @@
 ---
 title: Check and approve a bill
-version: 7
+version: 10
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 covers:
   - helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx
   - helpingwithtech/eggzWebApp:components/bills/ApproveBillAction.tsx
@@ -23,13 +23,28 @@ covers:
   - helpingwithtech/eggzWebApp:convex/lib/billLines.ts
   - helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts
   - helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts
-description: "Check a bill's details, approve it, see what's paid and owed, set an exchange rate on an approved or paid bill, and fix problems."
+  - helpingwithtech/eggzWebApp:components/invoices/RecordPaymentDialog.tsx
+  - helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx
+  - helpingwithtech/eggzWebApp:components/bills/DeleteDraftBillDialog.tsx
+  - helpingwithtech/eggzWebApp:components/bills/RemoveBillPaymentAction.tsx
+  - helpingwithtech/eggzWebApp:components/bills/ConfirmBillAction.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/tables/BillTable.tsx
+  - helpingwithtech/eggzWebApp:lib/billWords.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billPayments.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billVoidDelete.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billLifecycle.ts
+  - helpingwithtech/eggzWebApp:convex/lib/documentLifecycle.ts
+  - helpingwithtech/eggzWebApp:convex/lib/recordPayment.ts
+  - helpingwithtech/eggzWebApp:convex/lib/payments.ts
+  - helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts
+description: "Check a bill's details, approve it, record or remove a payment, void it, delete a draft, see what's paid and owed, set an exchange rate on an approved or paid bill, and fix problems."
 ---
-Updated 23 Dec 2026.
+Updated 24 Dec 2026.
 
-This guide is for anyone who looks after bills in eggz. Use it to open a bill, check its details and lines, see the document behind it, approve it, see what is paid and owed, set an exchange rate on an approved or paid bill, or get past a problem on the bill page.
+This guide is for anyone who looks after bills in eggz. Use it to open a bill, check its details and lines, see the document behind it, approve it, record or remove a payment on it, void it, delete a draft, see what is paid and owed, set an exchange rate on an approved or paid bill, or get past a problem on the bill page.
 
-A bill page shows one bill's details, its payments, and links to its supplier and any evidence receipt. Bills reach eggz in five ways: from Xero, from **New Bill** (see [Expenses](/help/guides/expenses)), from a receipt recorded as a bill (see [How receipts become expenses and bills](/help/guides/receipts-and-bills)), from eggz inside ChatGPT or Claude (see [ChatGPT and Claude](/help/guides/ai-bill-capture)), or from an automation that drafts a bill from a receipt. A bill recorded from a receipt, made inside ChatGPT or Claude, or drafted by an automation starts as a **DRAFT**. A bill from **New Bill** starts as a **DRAFT** too, unless you pick another status. Any bill eggz made that is still a **DRAFT** needs **Approve**. This page has no button to change, void, or delete a bill, or to record a payment on it.
+A bill page shows one bill's details, its payments, and links to its supplier and any evidence receipt. Bills reach eggz in five ways: from Xero, from **New Bill** (see [Expenses](/help/guides/expenses)), from a receipt recorded as a bill (see [How receipts become expenses and bills](/help/guides/receipts-and-bills)), from eggz inside ChatGPT or Claude (see [ChatGPT and Claude](/help/guides/ai-bill-capture)), or from an automation that drafts a bill from a receipt. A bill recorded from a receipt, made inside ChatGPT or Claude, or drafted by an automation starts as a **DRAFT**. A bill from **New Bill** starts as a **DRAFT** too, unless you pick another status. Any bill eggz made that is still a **DRAFT** needs **Approve**. For a bill that eggz holds, this page also has **Record payment**, **Remove payment**, **Void**, and **Delete draft**. It still has no button to change a bill.
 
 ## Open a bill
 
@@ -50,7 +65,8 @@ On a computer, the place of the document is on the left and shows **No document 
 1. Check the **Bill Details** card for **Contact**, **Bill Number**, **Reference**, **Date**, and **Due Date**. Any detail eggz does not have shows two short dashes (--).
 2. Check the **Line Items** card for **Description**, **Qty**, **Unit Price**, and **Amount**. A bill with no lines in eggz does not show this card. A bill that first came to eggz from Xero has no lines in eggz, so click **Open in Xero** to see its lines. A bill recorded from a receipt in eggz and then published to Xero keeps its lines and shows both **Line Items** and **Open in Xero** until it is voided or deleted in Xero. After the next sync, eggz removes its lines and **Line Items** disappears; click **Open in Xero** to see them in Xero, or **Evidence receipt** to open the receipt.
 3. Check the **Financial** card for **Sub Total**, **Tax**, **Total**, **Amount Due**, and **Amount Paid**. Any figure eggz does not have shows two short dashes (--).
-4. Scroll to the end of the details to see whether the bill is in Xero. A bill that is in Xero (either it first came to eggz from Xero, or it was recorded from a receipt in eggz and then published to Xero) shows **Sync Information** with **Last Updated (Xero)** and has the **Open in Xero** button. A bill that is not in Xero shows **Source** with **Manually captured** and has no **Open in Xero** button.
+4. If the bill was voided in eggz, check the **Voided** card for **Voided on** (the date and time) and **Reason**. With no reason typed, **Reason** shows two short dashes (--).
+5. Scroll to the end of the details to see whether the bill is in Xero. A bill that is in Xero (either it first came to eggz from Xero, or it was recorded from a receipt in eggz and then published to Xero) shows **Sync Information** with **Last Updated (Xero)** and has the **Open in Xero** button. A bill that is not in Xero shows **Source** with **Manually captured** and has no **Open in Xero** button.
 
 When eggz knows the supplier, click the **Supplier** card to open that supplier's page. The **Activity** card lists what happened to the bill, newest first, once something has happened.
 
@@ -67,7 +83,7 @@ If a receipt is linked to the bill (recorded as this bill from the receipt page,
 
 To return to the bill, use your browser's Back button.
 
-If an automation drafted the bill from a receipt, the bill page has no **Evidence receipt** card and no link to the receipt. Find the receipt on the **Receipts** tab instead:
+If an automation drafted the bill from a receipt, the bill page has no **Evidence receipt** card and no link to the receipt until a receipt is attached to it. Find the receipt on the **Receipts** tab instead:
 
 1. Click **Back to Bills**. The **Bills** tab on the expenses page opens.
 2. Click the **Receipts** tab. Your list of receipts appears.
@@ -87,12 +103,95 @@ Before you start:
 - The bill must have the status **DRAFT** or **SUBMITTED**, it must not be from Xero, and your role must be able to approve bills.
 - An approval cannot be taken back on this page. Check the supplier, the amount, and the dates first.
 
-Until a bill is approved, eggz does not count it. It is not in **Bills you need to pay** on the dashboard, in spending, or in totals on the supplier's page. After approval, it counts in spending (including **Monthly Spend** when the dashboard is set to **Accrual**) and on its supplier's page. A bill that is still owed also moves into **Bills you need to pay** on the dashboard. A bill made from a paid receipt becomes **PAID**, so it is not in **Bills you need to pay**.
+Until a bill is approved, eggz does not count it in **Bills you need to pay** on the dashboard, in spending, or in totals on the supplier's page — with one exception. A draft made from a paid receipt with **This is actually a bill** holds that receipt's payment. When the dashboard is set to **Cash**, that payment counts in spending from its payment date, before anyone approves the bill. When the dashboard is set to **Accrual**, the bill counts only after approval. A draft an automation makes from a receipt holds no payment, even when the receipt is paid. Before approval, it is not counted on **Cash** or **Accrual**, and its paid receipt stays in spending as its own expense. After approval, a bill counts on its supplier's page and, on **Accrual**, in spending (including **Monthly Spend**). A bill that is still owed also moves into **Bills you need to pay** on the dashboard. A bill made from a paid receipt — with **This is actually a bill** or by an automation — becomes **PAID** and is not in **Bills you need to pay**. If you later use **Remove payment** on a bill recorded with **This is actually a bill**, it becomes **AUTHORISED** again with money due and moves into **Bills you need to pay** (see [Remove a payment from a bill](#remove-a-payment-from-a-bill)).
 
 1. Click **Approve** at the top of the page (or at the bottom on a phone). The **Approve this bill?** box opens and shows the bill number and amount.
 2. Click **Approve bill**. The message **Bill approved. It's now in Bills you need to pay.** shows for both unpaid and paid bills. The status changes to **AUTHORISED**, or to **PAID** for a bill made from a paid receipt.
 
 To leave the bill as it is, click **Leave unapproved** in the box. The box closes and nothing changes.
+
+## Record a payment on a bill
+
+Before you start:
+- Open the bill you want to pay, or find it in the **Bills** list.
+- The bill must be held by eggz (not in Xero), its status must be **AUTHORISED** with money still owed, and your role must be able to approve bills. A **DRAFT** or **SUBMITTED** bill must be approved first.
+- eggz sends nothing to Xero or to the supplier when you record a payment.
+- A receipt recorded as a bill cannot be published to Xero while a payment you recorded is on that bill. If you plan to publish the receipt, remove that payment first.
+
+1. Click **Record payment** at the top of the bill page (or at the bottom on a phone), or click the small **Record payment** button at the end of the bill's row in the **Bills** list. The **Record payment** box opens showing **Remaining balance**, with **Amount** filled in with all that is owed and **Payment date** set to today.
+2. Check **Amount**, or type a smaller amount for a partial payment. For the full amount, the box tells you that saving marks the bill as Paid; for a smaller amount, it shows how much will remain owing.
+3. Check **Payment date**, or choose the day you paid (today or earlier).
+4. If you want to note how you paid, open **Method (optional)** and pick **Bank transfer**, **Cash**, **Card**, **Cheque**, or **Other**.
+5. If you want to add a note such as a transaction ID or cheque number, type it in **Reference (optional)**.
+6. Click **Record payment**.
+   - With the full amount, the box closes, the message **Payment recorded. Bill marked Paid.** shows, and the status changes to **PAID**.
+   - With a smaller amount, the box closes, a message shows that the payment is recorded and how much is remaining, and the status stays **AUTHORISED**.
+   - The payment appears as a row in the **Settlement** card and counts in **Cash** on its payment date.
+
+Before recording, eggz checks for a Spend Money payment that Xero already brought, with the same amount and currency, within 7 days of the payment date. If eggz finds one, the box asks **Is this the same payment?** and shows the payment from Xero, because that purchase is already counted once in **Cash**:
+- If it is the same money, click **Don't record**. The box closes without recording the payment; void the bill instead so it no longer shows as owed.
+- If it is a different payment, click **Record different payment**. The payment is recorded.
+
+To close the box without saving, click **Cancel**.
+
+To undo a payment after saving it, remove it using **Remove payment** (see **Remove a payment from a bill** below).
+
+## Remove a payment from a bill
+
+Before you start:
+- Open the bill page. **Remove payment** is only on the bill page, not in the **Bills** list.
+- The bill must be held by eggz (not in Xero), its status must be **AUTHORISED** or **PAID**, and your role must be able to approve bills.
+- The payment must have been recorded in eggz. A payment that came from Xero has no **Remove payment** button.
+- eggz sends nothing to Xero or to the supplier when you remove a payment.
+- If the bill was recorded from a receipt and you remove the receipt's own payment from it, that receipt can no longer be published to Xero.
+
+1. Go to the **Settlement** card and click the row of the payment you want to remove. The **Payment** panel opens.
+2. Click **Remove payment** at the end of the panel. The **Remove payment from this bill?** box opens and shows the payment amount and date.
+3. Click **Remove payment**. The box and panel close, and a message shows that the payment is removed from this bill and **Cash** and how much is now due. A **PAID** bill changes back to **AUTHORISED**. The row stays in the **Settlement** card with a line through it and says **Removed manually**.
+
+To leave the payment on the bill, click **Keep payment** in the box. The box closes and nothing changes.
+
+To undo removing a payment, record the payment again using **Record payment** (see **Record a payment on a bill** above).
+
+## Void a bill
+
+Before you start:
+- Open the bill you want to void, or find it in the **Bills** list.
+- The bill must be held by eggz (not in Xero), its status must be **SUBMITTED**, **AUTHORISED**, or **PAID**, and your role must be able to approve bills. A **DRAFT** bill is deleted instead.
+- Only void a bill that is a mistake. Once voided, eggz does not show that you owe the supplier for it, even when money is still owed. eggz sends nothing to Xero or to the supplier, and cannot record supplier credit notes.
+- Voiding cannot be undone.
+
+1. On the bill page, click the three-dots menu button at the top of the page. The menu opens.
+2. Click **Void**. The **Void** box opens. (In the **Bills** list, you can click the small **Void** button at the end of the bill's row to open the same box.)
+3. If you want to note why, type a reason in **Reason (optional)**.
+4. Click **Void**.
+   - If no payments are on the bill, the box closes, the message **Bill voided.** shows, and the status changes to **VOIDED**.
+   - If payments are on the bill, the box stays open and shows how many payments are on the bill and their total.
+5. If the box shows payments on the bill, click **Void** again. The box closes, a message shows **Bill voided.** and how many payments were unlinked, and the status changes to **VOIDED**.
+
+A voided bill stays in eggz as a record, and is removed from your reports and from what you owe. Any payments that were on it stay in **Cash**, because the money left the bank. They move to **Uncategorised** in category reports and cannot be linked to another bill. If a receipt is attached to the bill, it waits for a decision and does not count in reports until someone makes that decision on the receipt page.
+
+To close the box without voiding the bill, click **Cancel**.
+
+A void cannot be undone. To put the bill back, add it again with **New Bill** (see [Expenses](/help/guides/expenses)). For a bill recorded from a receipt, open the receipt page and record it as a bill again, which makes a new draft.
+
+## Delete a draft bill
+
+Before you start:
+- Open the draft bill you want to delete, or find it in the **Bills** list.
+- The bill must be held by eggz (not in Xero), its status must be **DRAFT**, and your role must be able to approve bills. A bill past **DRAFT** has **Void** instead, and a bill never has both.
+- eggz sends nothing to Xero or to the supplier when you delete a draft.
+- Deleting a draft cannot be undone.
+
+1. On the bill page, click the three-dots menu button at the top of the page. The menu opens.
+2. Click **Delete draft**. A box opens asking **Delete this draft bill?** and, when a receipt is attached, telling you what happens to it. (In the **Bills** list, you can click the small **Delete draft** button at the end of the bill's row to open the same box.)
+3. Click **Delete draft**. The box closes, the **Bills** list opens, and the draft is gone. No message shows.
+
+If the draft was recorded from a paid receipt, that receipt becomes its own expense again and counts in your reports. Any other receipt attached to the draft waits for a decision and does not count until then.
+
+To keep the draft, click **Cancel** in the box. The box closes and nothing changes.
+
+A deleted draft cannot be brought back. To replace it, add the bill again with **New Bill** (see [Expenses](/help/guides/expenses)), or open its receipt and record it as a bill again.
 
 ## Open a bill from Xero in Xero
 
@@ -120,7 +219,7 @@ The **Settlement** card shows **Total**, **Paid**, and **Amount due**. Under the
 2. Click a payment row. A **Payment** panel opens with **Date**, **Amount**, **Method**, **Reference**, **Contact**, and **Source**. Rows for a credit note, overpayment, or prepayment do not open.
 3. Close the panel when you finish to return to the bill page.
 
-A payment that no longer counts stays in the list with a line through it, and the row says why.
+A payment that no longer counts stays in the list with a line through it. A payment that a person removed says **Removed manually**, and a payment taken off because the bill was voided says **Taken off because the bill was voided.** Every other one (such as the payment of a receipt after Xero's own payment took its place) says only **Unapplied**, with no reason.
 
 ## Set the exchange rate of an approved bill in another currency
 
@@ -170,7 +269,7 @@ To ask about something else, click the **×** on the chip to remove the bill.
 
 - **No document attached**: Bill pages do not hold files today.
   - If a receipt is linked to the bill (recorded as this bill from the receipt page, attached to this bill, or published to Xero as this bill), click **Evidence receipt** to see the document on the receipt.
-  - If an automation drafted the bill from a receipt, there is no **Evidence receipt** card on this page. Click **Back to Bills**, click the **Receipts** tab, and open the receipt with the same supplier and total.
+  - If an automation drafted the bill from a receipt, there is no **Evidence receipt** card on this page until a receipt is attached to it. Until then, click **Back to Bills**, click the **Receipts** tab, and open the receipt with the same supplier and total.
   - If the bill came from **New Bill** or from ChatGPT or Claude, it has no document in eggz unless a receipt is attached to it.
   - If the bill is from Xero, click **Open in Xero**.
 - **No Line Items card**: A bill with no lines in eggz does not show **Line Items**.
@@ -201,3 +300,31 @@ The number in **Set exchange rate** is zero or below zero, so **Save rate** stay
 ### **This document has no positive amount to apply a manual rate to.**
 
 The bill has a total of zero or below zero, so no exchange rate can be set for it. Click **Cancel** to close the box.
+
+### There is no **Record payment**, **Remove payment**, **Void**, or **Delete draft** button
+
+- **The status is not the right one**: **Record payment** shows only when the status is **AUTHORISED** and money is still owed (approve a **DRAFT** or **SUBMITTED** bill first). **Remove payment** shows only when the status is **AUTHORISED** or **PAID**. **Void** shows only when the status is **SUBMITTED**, **AUTHORISED**, or **PAID**. **Delete draft** shows only when the status is **DRAFT**.
+- **The bill is in Xero**: Bills in Xero have none of these buttons. Click **Open in Xero** to pay or void the bill in Xero, and the next sync brings the change into eggz. A payment that came from Xero also has no **Remove payment** button.
+- **Your role cannot approve bills**: Ask an admin of your organisation.
+- **You are looking for Remove payment in the Bills list**: **Remove payment** is only on the bill page. Open the bill and click the payment row in the **Settlement** card.
+
+### **Enter an amount greater than 0.** or **Amount can't exceed the remaining balance...**
+
+The amount in **Record payment** is zero or less, or more than what is owed, so **Record payment** stays grey. Type an amount above zero that is no more than **Remaining balance**, then click **Record payment**.
+
+### **Payments can't be recorded for a date after today.**
+
+You chose a payment date later than today. Choose the day you paid in **Payment date** and click **Record payment**, or click **Cancel** and record the payment on the day you pay it.
+
+### **Is this the same payment?**
+
+Xero already brought a Spend Money payment with the same amount and currency within 7 days of the payment date, so the purchase is already counted once in **Cash**. If it is the same money, click **Don't record** and void the bill instead. If it is a different payment, click **Record different payment**.
+
+### **Oops... something went wrong. Our eggheadz have been notified and are working on a fix now. Contact support if this is urgent.**
+
+- **In Record payment, Remove payment, Void, or Delete draft**: The bill changed after the box opened, because another person paid, voided, or deleted it. Nothing was saved. Close the box, look at the bill again, and try again if the button still shows.
+- **When publishing a receipt recorded as a bill to Xero**: A receipt recorded as a bill cannot be published to Xero while a payment you recorded is on that bill, or after you removed the receipt's own payment from it. If a payment you recorded is on the bill, remove that payment first and publish again.
+
+### **The payment didn't record. The eggheadz have been notified and are on it. Contact support if this is urgent.**
+
+The payment failed for a reason eggz did not expect, and nothing was saved. Click **Record payment** again, or contact support if this is urgent.

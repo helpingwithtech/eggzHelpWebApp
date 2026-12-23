@@ -1,13 +1,25 @@
 {
   "covers": {
     "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": {
-      "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": "a97255f9fec490e58919613e0f377b66a4929ca153f5ee61015104ff334bf66b"
+      "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": "c145bbe7641a30fbd48e1ca927b6d47e01d12f7c90994ceb529ab5aa714b574b"
     },
     "helpingwithtech/eggzWebApp:components/bills/ApproveBillAction.tsx": {
       "helpingwithtech/eggzWebApp:components/bills/ApproveBillAction.tsx": "9fecbce067bc40327b61497955a767c3dd02c5c209f85201bebc8d9a502d0ec2"
     },
     "helpingwithtech/eggzWebApp:components/bills/BillEvidenceReceipts.tsx": {
       "helpingwithtech/eggzWebApp:components/bills/BillEvidenceReceipts.tsx": "01ede0ff10e0fb97c357b20035e31f208dfc52a1857cc74de9d21a2ab5ffe4a2"
+    },
+    "helpingwithtech/eggzWebApp:components/bills/ConfirmBillAction.tsx": {
+      "helpingwithtech/eggzWebApp:components/bills/ConfirmBillAction.tsx": "89cc77d210c2dac5b63345bfdbbe7f3eb2669d04069fc83e767c258970cde69a"
+    },
+    "helpingwithtech/eggzWebApp:components/bills/DeleteDraftBillDialog.tsx": {
+      "helpingwithtech/eggzWebApp:components/bills/DeleteDraftBillDialog.tsx": "423ca6079ce0da6926af5e0e6d24eaa9a0f5745c22f80d21c0339f4e4b3146d7"
+    },
+    "helpingwithtech/eggzWebApp:components/bills/RemoveBillPaymentAction.tsx": {
+      "helpingwithtech/eggzWebApp:components/bills/RemoveBillPaymentAction.tsx": "ae1c556bd85d71afb36ea2b7c7d767f89c40664525f5760c5ad8b024362c90d8"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/tables/BillTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/tables/BillTable.tsx": "754ffbbff3e5a1e7b844c593d84a8e5d2116287942381ac2c4c8eb3646da020a"
     },
     "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": "5914a628b6dc655c2adb11d677a3ad0e592cb8b7f9e25f2273cd59a7fe1d343b"
@@ -22,7 +34,7 @@
       "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "0fbaefe2f1f236d06e911bb0312023edf1f7c0c036eb64a849312c4119367ffb"
     },
     "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a670e3484f173717e340ccfeda3af7dad048c42baef5b3a2ce4018070e1655a9"
+      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a895758eb84e0c2649b3cb82e7456c21902c1de00b7ec9dc8d1edc4f2690263f"
     },
     "helpingwithtech/eggzWebApp:components/detail/FieldSection.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/FieldSection.tsx": "d4e848383a358594a821474afd1b91ccb9e163d310c2a0ab6ca69a69aa7554fc"
@@ -34,16 +46,40 @@
       "helpingwithtech/eggzWebApp:components/detail/RateOverrideControl.tsx": "586dcea68c1a765869305dacecbbd07e3e5004a37ae3081e122f329a73b98fa6"
     },
     "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": "22a3f6648290541820524960f8b8db18203dae592c4c9daff71ca44c50bb3f8f"
+      "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": "e6054ecda7ca0722838e0e203b7c076c26a573a6c6a54d6e80ff22c3d325571b"
+    },
+    "helpingwithtech/eggzWebApp:components/invoices/RecordPaymentDialog.tsx": {
+      "helpingwithtech/eggzWebApp:components/invoices/RecordPaymentDialog.tsx": "51a4ec66df8286af5942e3f4fdd162df41c70f7d2695d43ac9adb74632d7ef37"
+    },
+    "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": {
+      "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": "92f55fb268f4b4e94b733715aff409c4402d27bb53f9b971b4ca5aae1c76cb76"
     },
     "helpingwithtech/eggzWebApp:convex/bills.ts": {
-      "helpingwithtech/eggzWebApp:convex/bills.ts": "0401efff60fbd82a87438bf0b8e054baabd1c836d8efd056b15e81894f302814"
+      "helpingwithtech/eggzWebApp:convex/bills.ts": "f76c77bca935f14d2779315749d5ca662089263a5f13b4b61fe1a1d6707cea12"
     },
     "helpingwithtech/eggzWebApp:convex/lib/billApprove.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/billApprove.ts": "3366b8eab26d0747ec316578579cde44e46463d3d6e3306998f358d2b20675c8"
     },
+    "helpingwithtech/eggzWebApp:convex/lib/billLifecycle.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billLifecycle.ts": "9db6e42eac4406a6053cd18642b2ba53ee998b0e106e662d0d38b579bb32f815"
+    },
     "helpingwithtech/eggzWebApp:convex/lib/billLines.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/billLines.ts": "f259e5082a86e20269d45bc0aad32b7ad791081f7938ff6485a48789d779d367"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": "0c6aaf165e465c14346c3f991b5128d8c5353d6b9088be67f7a50de2ad0a32f4"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billPayments.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billPayments.ts": "079c966e9cd4ae161a1fc569911ff5c51db676952baaccf469e39d2ef4f09ce6"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billVoidDelete.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billVoidDelete.ts": "2bc4c367edb905b6ddb2ff593a38e38db2e2c029c404470d1f9add6280cbd821"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/documentLifecycle.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/documentLifecycle.ts": "29abe8e3636e632daee7e02a7f245a9c5d7b3492bae41e7af77a6f700e0733b4"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/payments.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/payments.ts": "5b53f4793c170ad8c5867d81b6edce12cfcf87ab48f6543b52323c501fe30e87"
     },
     "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": "7f1591669c723d6e4a10efe8498c992f50690b094c1f98da06559d80ba9036ba"
@@ -51,13 +87,22 @@
     "helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts": "c934d34331d5708512825bd221448504fc3ba9f53d761428abb84663855c6620"
     },
+    "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "bb2dde32a39ed33526f7b81f3a75ff9973fd2a2579fad33d804a54ff50af31ac"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/recordPayment.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/recordPayment.ts": "842e0b2969fe649227d7883a3576d4ade0aa8552f99711c5789d563c3e99e530"
+    },
     "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": {
-      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "e83e8d0e0d7d0def34485a8b0d5b6405bc60fef9c73d0ccd8b33c350134005b8"
+      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "7c47d460d9f826306fb7372516a9415df128ed9e51751a4be69bcfb77fbc6fe8"
+    },
+    "helpingwithtech/eggzWebApp:lib/billWords.ts": {
+      "helpingwithtech/eggzWebApp:lib/billWords.ts": "18e4034ff3274efe9bf7acb3ed6c0473b79302e34bf223c37b847aaaa12bfd06"
     },
     "helpingwithtech/eggzWebApp:lib/money/rateOverride.ts": {
       "helpingwithtech/eggzWebApp:lib/money/rateOverride.ts": "b4ae33bd50d81ad881ae8e29d58fb3f2a703b0e7a820105bdc9474f169c8236e"
     }
   },
-  "doc": "fb7b9621ad3ff63f3eacbfa7d3710ea51ac19eb3192b679538c25573a51ffa8d",
-  "reason": "eggzWebApp PR 2785 changes one of the covered files, convex/xero/syncMutations.ts. The only change there is that getPublishContext, which reads an invoice or a quote before it is published to Xero, no longer returns one field about discount lines. This guide is about bills only. The sync of bills from Xero, the lines of a bill and its payments did not change, so every statement is still true."
+  "doc": "23efa3a92a8a1b76531aa2454df32dd95b68e3d6e56cff4fc31cefd184cc347b",
+  "reason": "Version 10 is right, its changed sentences read against eggzWebApp pull request 2788 at c4a8f9e73 (#2662). A draft an automation makes (draftBillFromReceiptLogic in persistBills.ts) writes no payment and links no receipt, so it shows no Evidence receipt card until a receipt is attached, counts on neither Cash nor Accrual before approval, and leaves its paid receipt as its own expense. Only This is actually a bill (reclassifyReceiptToBillLogic in receiptParties.ts) moves a paid receipt's payment to the bill. An approved bill with nothing due is PAID (approvedBillStatus in billApprove.ts), and Remove payment makes it AUTHORISED with money due (billPayments.ts)."
 }

@@ -37,13 +37,13 @@
       "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": "69e6c3d4923da21b9e2c1d952ca20158de215012b99381f25394fed95d0b0f06"
     },
     "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a670e3484f173717e340ccfeda3af7dad048c42baef5b3a2ce4018070e1655a9"
+      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a895758eb84e0c2649b3cb82e7456c21902c1de00b7ec9dc8d1edc4f2690263f"
     },
     "helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx": "8010a10a5413cb943c3fa547ee28c24251ba84be744e359be0ec7c1577cd64ef"
     },
     "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": "22a3f6648290541820524960f8b8db18203dae592c4c9daff71ca44c50bb3f8f"
+      "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": "e6054ecda7ca0722838e0e203b7c076c26a573a6c6a54d6e80ff22c3d325571b"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateInvoiceForm.tsx": {
       "helpingwithtech/eggzWebApp:components/forms/CreateInvoiceForm.tsx": "ed4369a9392d0a41d3f9df8a159d3df394f62b633d99b6d054eeb78e92148ead"
@@ -61,7 +61,7 @@
       "helpingwithtech/eggzWebApp:components/forms/lineCoding.ts": "b49ee9cf32343a6c975d07de8748ec4f046629c376ea9d5fc3341f72b8e0e6b2"
     },
     "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": {
-      "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": "edcdd75384550d69cf3dcc12d6a8007808303c22d3e16e174acf42ac27554cef"
+      "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": "92f55fb268f4b4e94b733715aff409c4402d27bb53f9b971b4ca5aae1c76cb76"
     },
     "helpingwithtech/eggzWebApp:components/quotes/ConvertQuoteDialog.tsx": {
       "helpingwithtech/eggzWebApp:components/quotes/ConvertQuoteDialog.tsx": "0d3e1292a676d174e6b70ba6227106ef7c67de49eb819d5812508a44e9736e6a"
@@ -70,7 +70,7 @@
       "helpingwithtech/eggzWebApp:convex/analyticsQueries.ts": "7746fcebc83362b8ca5ba7a63f22f47a236f3098a1be7849ffdb99b7f3b5e4a3"
     },
     "helpingwithtech/eggzWebApp:convex/lib/invoiceLifecycle.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/invoiceLifecycle.ts": "1f50798799a5716df3df5932d2569153a305bf4a0933b80fee70acc8bbbc93da"
+      "helpingwithtech/eggzWebApp:convex/lib/invoiceLifecycle.ts": "0a2ec9a52d8b870ca87108ab42c8c01c37919b2281bff449c71b8520f06620d2"
     },
     "helpingwithtech/eggzWebApp:convex/lib/invoiceXeroDraftDelete.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/invoiceXeroDraftDelete.ts": "bc13f2eb933827e8a277f509c055f111b498da348c129c3e5a9aa6a4d872a95d"
@@ -101,5 +101,5 @@
     }
   },
   "doc": "9ce1b8ca75b35aacceeb8992c34e6f08bb8739cd8b2596939125f35438390e68",
-  "reason": "Read against eggzWebApp pull request 2836 at f9ff83f8e. Edit quote on a quote not in Xero shows the tax and total it was saved with (keepsStoredTotal in CreateQuoteForm) until a line item is added or removed, or a quantity, unit price or tax rate changes. Line items have a Tax rate box only when an accounting system is connected and the business is registered for GST (lineCodesFrom in lineCoding). A line item with no tax rate at opening is one stored without one, because useLineCoding leaves the lines as stored when the defaults would change the tax. Picking an Account fills in that account's tax rate when the line item has none (applyLineItemUpdate in LineItems). Cancel saves nothing."
+  "reason": "Version 17 is still right, read against eggzWebApp pull request 2788 merged with main at 96983f845 (#2662). Voiding an invoice moved to code that a bill shares, with the same steps, the same button to unapply payments and void, and the same note on an unapplied payment. The new action and notes in the Settlement card and the new Activity labels are for bills only. The invoice and quote forms are not changed by that pull request."
 }

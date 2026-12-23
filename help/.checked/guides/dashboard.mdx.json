@@ -109,18 +109,18 @@
       "helpingwithtech/eggzWebApp:convex/lib/quoteUpdate.ts": "c1b822d4c567764b5d511b723d08fa0b99570d113bdbcccdc71527284bd1b4de"
     },
     "helpingwithtech/eggzWebApp:convex/lib/spendByCategory.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/spendByCategory.ts": "083a7912df4605127357e39d997563ba8f1b5a997d17837a9f3b514b213ce4a9"
+      "helpingwithtech/eggzWebApp:convex/lib/spendByCategory.ts": "f946eb7653730464e46588d86d63c36fa057aedd6f8efb2f53804a8250d17107"
     },
     "helpingwithtech/eggzWebApp:convex/quotes.ts": {
       "helpingwithtech/eggzWebApp:convex/quotes.ts": "adec42b4bf6f5011a9781c36344cd08ff9888dd9022b917d827aad421070bd7e"
     },
     "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": {
-      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "e83e8d0e0d7d0def34485a8b0d5b6405bc60fef9c73d0ccd8b33c350134005b8"
+      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "7c47d460d9f826306fb7372516a9415df128ed9e51751a4be69bcfb77fbc6fe8"
     },
     "helpingwithtech/eggzWebApp:lib/reporting/showAllDetails.ts": {
       "helpingwithtech/eggzWebApp:lib/reporting/showAllDetails.ts": "d71adaaf2c3e30efdc52edaf927927a1f761af170ee60f4eb40feb2f550baf0a"
     }
   },
   "doc": "752336737fb28e66d0ff41c56d7224f89211ada55bb218cfc860b40556f3749d",
-  "reason": "Still right for eggzWebApp pull request 2742, read against its commit e8357aaf63b06c00eba5180de18407c968afbb43. In ReceiptTable.tsx that pull request changes only the words a person sees when a changed total, or the undo of one, is refused because the tax is above the total. This guide does not speak of a change to an amount in the receipt table. What it says of the table does not change: its place under the upload card and Recent Activity, its eight columns, the choice of which ones show, and a click on a row that opens the receipt."
+  "reason": "Version 5 is still right, read against eggzWebApp pull request 2788 merged with main at 404d0d7f7 (#2662). In spendByCategory.ts that pull request only changes which record a payment with no known month is named by; in syncMutations.ts it changes the payments on a bill recorded from a receipt. The four cards, where each takes its amount from, and the lists stay as the guide says."
 }

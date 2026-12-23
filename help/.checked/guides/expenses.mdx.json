@@ -1,0 +1,57 @@
+{
+  "covers": {
+    "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": "c145bbe7641a30fbd48e1ca927b6d47e01d12f7c90994ceb529ab5aa714b574b"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/expenses/expenses-client.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/expenses/expenses-client.tsx": "beae93cee8edb4160fe99f15a908b9b067eb0dc50fe43c7814d470aa435a9e04"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/expenses/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/expenses/page.tsx": "dbed7957d63f652b157a04cd47195220910701c08f7139422d1755bd82d98b31"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/receipt/[id]/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/receipt/[id]/page.tsx": "d8411dd287c07ed7e3f72398e764b90a17599aabb40f7ebd767ca2598f941171"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/ColumnPickerPopover.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/ColumnPickerPopover.tsx": "0e4e80755e918898ad0b6eb3984eae9b0ef6e8b9ba1a0c666680937711f968b8"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": "6331b2e7359e987c18703c3a6a8623bff16d4c1c7544a30b013990cc26cc1bd8"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx": "1317f854bdf5f59d1672445078d3547c984ee2a6a39e816200f57a7e8096cadc"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": "d27f13ecfd2545dfaf9df73e43db9490e5515d84856a97e4310be61dcf84850e"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/tables/BillTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/tables/BillTable.tsx": "754ffbbff3e5a1e7b844c593d84a8e5d2116287942381ac2c4c8eb3646da020a"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": "f2b7a038bccb410763b7b204898f87f385798534ab4ace0a70136c85ca12e9e2"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "0fbaefe2f1f236d06e911bb0312023edf1f7c0c036eb64a849312c4119367ffb"
+    },
+    "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": "9ee3b5384e1a63e51afaa529bbb43e805c719b9fe402e5e768c3e301196f52c2"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billApprove.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billApprove.ts": "3366b8eab26d0747ec316578579cde44e46463d3d6e3306998f358d2b20675c8"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": "0c6aaf165e465c14346c3f991b5128d8c5353d6b9088be67f7a50de2ad0a32f4"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billVoidDelete.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billVoidDelete.ts": "2bc4c367edb905b6ddb2ff593a38e38db2e2c029c404470d1f9add6280cbd821"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": "7f1591669c723d6e4a10efe8498c992f50690b094c1f98da06559d80ba9036ba"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "bb2dde32a39ed33526f7b81f3a75ff9973fd2a2579fad33d804a54ff50af31ac"
+    }
+  },
+  "doc": "79fa527479e008a2b80cce955f0b6a093b8458be0345781fee06f937fc7b3e8c",
+  "reason": "Version 5 is right, its changed sentences read against eggzWebApp pull request 2788 at c4a8f9e73 (#2662), and it says the same as bill-page.mdx. Every bill eggz captures starts as a DRAFT. Before approval only the draft of This is actually a bill holds a paid receipt's payment, which counts on Cash from its payment date; an automation's draft holds none and its paid receipt stays its own expense. After approval a bill still owed is AUTHORISED and counts on Accrual, and on Cash only from a recorded payment; a paid receipt's bill is PAID until its payment is removed. A bill eggz makes has no file, so no Download, and an Evidence receipt card shows for each receipt linked to the bill."
+}

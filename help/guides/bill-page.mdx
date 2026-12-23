@@ -1,6 +1,6 @@
 ---
 title: Check and approve a bill
-version: 4
+version: 5
 created: 2026-12-23
 updated: 2026-12-23
 covers:
@@ -48,7 +48,7 @@ On a computer, the place of the document is on the left and shows **No document 
 1. Check the **Bill Details** card for **Contact**, **Bill Number**, **Reference**, **Date**, and **Due Date**. Any detail eggz does not have shows two short dashes (--).
 2. Check the **Line Items** card for **Description**, **Qty**, **Unit Price**, and **Amount**. A bill with no lines in eggz does not show this card. A bill that first came to eggz from Xero has no lines in eggz, so click **Open in Xero** to see its lines. A bill recorded from a receipt in eggz and then published to Xero keeps its lines and shows both **Line Items** and **Open in Xero**.
 3. Check the **Financial** card for **Sub Total**, **Tax**, **Total**, **Amount Due**, and **Amount Paid**. Any figure eggz does not have shows two short dashes (--).
-4. Scroll to the end of the details to see where the bill came from. A bill from Xero shows **Sync Information** with **Last Updated (Xero)**. Any other bill shows **Source** with **Manually captured**.
+4. Scroll to the end of the details to see whether the bill is in Xero. A bill that is in Xero (either it first came to eggz from Xero, or it was recorded from a receipt in eggz and then published to Xero) shows **Sync Information** with **Last Updated (Xero)** and has the **Open in Xero** button. A bill that is not in Xero shows **Source** with **Manually captured** and has no **Open in Xero** button.
 
 When eggz knows the supplier, click the **Supplier** card to open that supplier's page. The **Activity** card lists what happened to the bill, newest first, once something has happened.
 
@@ -94,9 +94,9 @@ To leave the bill as it is, click **Leave unapproved** in the box. The box close
 
 ## Open a bill from Xero in Xero
 
-Before you start: The bill must be from Xero, and you must be signed in to Xero with the organisation that holds the bill.
+Before you start: The bill must be in Xero (either it first came to eggz from Xero, or it was recorded from a receipt in eggz and then published to Xero), and you must be signed in to Xero with the organisation that holds the bill. A bill that is not in Xero has no **Open in Xero** button.
 
-A bill from Xero is approved, changed, and paid in Xero. The next sync brings the change into eggz.
+A bill in Xero is approved, changed, and paid in Xero. The next sync brings the change into eggz.
 
 1. Click **Open in Xero** at the top of the page (or at the bottom on a phone). The bill opens in Xero in a new browser tab.
 2. Approve, change, or pay the bill in Xero.
@@ -171,7 +171,9 @@ To ask about something else, click the **×** on the chip to remove the bill.
   - If an automation drafted the bill from a receipt, there is no **Evidence receipt** card on this page. Click **Back to Bills**, click the **Receipts** tab, and open the receipt with the same supplier and total.
   - If the bill came from **New Bill** or from ChatGPT or Claude, it has no document in eggz unless a receipt is attached to it.
   - If the bill is from Xero, click **Open in Xero**.
-- **No Line Items card**: A bill with no lines in eggz, including a bill that first came to eggz from Xero, does not show **Line Items**. Click **Open in Xero** to see its lines in Xero. (A bill recorded from a receipt in eggz and then published to Xero keeps its lines and shows **Line Items**.)
+- **No Line Items card**: A bill with no lines in eggz does not show **Line Items**.
+  - If the bill first came to eggz from Xero, it has no lines in eggz. Click **Open in Xero** to see its lines in Xero. (A bill recorded from a receipt in eggz and then published to Xero keeps its lines and shows **Line Items**.)
+  - If the bill is not in Xero, it has no **Open in Xero** button. It has no lines when none were typed or read, or when it was saved before eggz kept the lines typed in **New Bill**. You cannot add lines to that bill on its page, and the amounts in the **Financial** card are still right.
 
 ### **This bill is already approved. It's in Bills you need to pay.**
 

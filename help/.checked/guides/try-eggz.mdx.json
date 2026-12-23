@@ -22,7 +22,10 @@
       "helpingwithtech/eggzWebApp:components/try/TryHeader.tsx": "0c6e5601766dd7ab2f6f21214b08b34a410d4489033ac7f045a2fd95a6997966"
     },
     "helpingwithtech/eggzWebApp:components/try/TryScreen.tsx": {
-      "helpingwithtech/eggzWebApp:components/try/TryScreen.tsx": "f21c9b90b3cc64db2a4a3a5d2667994da3600bdef3fbb1e11b857a75b130c562"
+      "helpingwithtech/eggzWebApp:components/try/TryScreen.tsx": "2453fdec4ba293bffd5ef967d824bb5ae0940ee967044e133b48290e95e6eafa"
+    },
+    "helpingwithtech/eggzWebApp:components/try/fitPhotoForUpload.ts": {
+      "helpingwithtech/eggzWebApp:components/try/fitPhotoForUpload.ts": "67c75ff8ce61e8faf385047591d61611a4d69b724777249e79524567b0eb98f4"
     },
     "helpingwithtech/eggzWebApp:convex/demoParses.ts": {
       "helpingwithtech/eggzWebApp:convex/demoParses.ts": "48d553ccb9061657903bc380e5c3daddab44eded78a9caf93670c816b9cc8d68"
@@ -37,6 +40,6 @@
       "helpingwithtech/eggzWebApp:lib/taxRowName.ts": "68aa32ce8744f6c8c28ffb914f3cf2136c9ebafa41a07d0ed063012d125c3bd3"
     }
   },
-  "doc": "68bfb7e7b8481675f4a2820ce56ba5444d194074ebb6da098f2e094b2b50b5f8",
-  "reason": "New guide. Docs review round 3 of help pull request 224 checked every statement on the page against the code of eggzWebApp pull request 2763 and the front page of eggz.ai. The 6 facts that were wrong in round 2 are right now, and no other statement is wrong."
+  "doc": "37b8d36916a439284c7669dac6878f686da126e204be6ec4abce046b825fd04b",
+  "reason": "Docs review round 4 of help pull request 224 checked each line that changed since version 5 against the code of eggzWebApp pull request 2763 with web pull request 1798 in it, and against the front page of eggz.ai. Each changed line is right, and pull request 1798 makes no other line on the page wrong."
 }

@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with eggz"
-version: 11
+version: 12
 created: 2026-03-13
 updated: 2026-12-23
 covers:
@@ -57,7 +57,7 @@ Updated 23 Dec 2026.
 
 ## Welcome to eggz
 
-This guide is for people who are new to eggz and setting up a workspace, so you finish with your first document published to Xero.
+This guide is for people who are new to eggz and setting up a workspace, so you can finish with your first document published to Xero, or with your first receipt read and saved in eggz without Xero.
 
 <Info>
 Sign-up is open. Go to [app.eggz.ai](https://app.eggz.ai) and choose to sign up to create your account and workspace. You don't need an invite. A personal invite is an email from the eggz team that works for the email address it was sent to; your welcome then shows your name and business name, and includes a note from the eggz team if they wrote one. Want a look first? [Try eggz without an account](/help/guides/try-eggz).
@@ -65,8 +65,8 @@ Sign-up is open. Go to [app.eggz.ai](https://app.eggz.ai) and choose to sign up 
 
 ## Prerequisites
 
-- A Xero account (free trial works)
 - A modern web browser (Chrome, Safari, Firefox, or Edge)
+- Optional: a Xero account (free trial works), if you want to publish to Xero. Without one, you can finish the welcome, see your receipt as eggz read it, and connect Xero later from Settings.
 - Optional: a Gmail account, if you want to send bills through the [eggz Nest label](/help/guides/gmail-eggz-nest)
 
 ## Sign up and create your workspace
@@ -154,7 +154,7 @@ If you were invited to someone else's workspace, open the link in the invitation
 
 Every new workspace opens on the same welcome. A bar along the top shows five dots with no step names for the five steps.
 
-Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC, up to 25 MB) and your Xero sign-in details.
+Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC, up to 25 MB). If you want to connect Xero now, also have your Xero sign-in details ready.
 
 <Steps>
   <Step title="Add your first receipt">
@@ -176,16 +176,29 @@ Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC
     Once you answer, the welcome does not ask again. Skipping setup keeps **Cash**. You can change this any time under **Accounting method** in **Settings > General**.
   </Step>
 
-  <Step title="Connect Xero">
+  <Step title="Connect Xero (optional)">
+    Connecting Xero is optional.
+
+    **To connect Xero:**
+
     1. On **Now connect Xero**, click **Connect Xero**.
     2. Sign in to Xero and authorise eggz.
     3. If your Xero account has access to more than one organisation, eggz returns you to **Select a Xero organisation**. Click the organisation you want, then click **Connect** (or click **Cancel** to go back without connecting).
 
-    You can disconnect Xero any time in **Settings > Integrations**.
+    **To go on without Xero:**
+
+    1. Click **Skip and see your receipt** under **Connect Xero** (or under the organisation list on **Select a Xero organisation**).
+    2. eggz moves to the next screen so you can see your receipt.
+
+    To undo going on without Xero while you are still in the welcome, reload the page to return to **Now connect Xero**. After you leave the welcome, you can connect or disconnect Xero any time in **Settings > Integrations**.
   </Step>
 
-  <Step title="Review and publish">
-    When Xero is connected, eggz shows **Done while you connected Xero** with your receipt's merchant, total, and line items extracted. If eggz is still reading it, the screen updates automatically when it is ready. If you added two or three documents, each appears in its own row and publishing any one finishes setup.
+  <Step title="Review your receipt">
+    With or without Xero, eggz shows a box for each receipt with the merchant, the total, and every line item with its category and amount (all line items are shown, however many there are). When the line items plus tax add up to the total, the last row of the box shows the tax using the tax name from your business settings, or the usual name for your country. If eggz is still reading a receipt, the screen updates automatically when it is ready.
+
+    **If you connected Xero:**
+
+    eggz shows **Done while you connected Xero**. If you added two or three documents, each appears in its own box and publishing any one finishes setup.
 
     1. Click **Approve & publish to Xero**. The **Publish to Xero** box opens in the welcome, showing the contact, date, amount, and number of line items.
     2. Choose an account under **Expense account (optional)**. Even though the label says optional, a new workspace has no account mappings yet, so leaving it blank is refused and nothing goes to Xero. You can leave it blank only after you set up account mappings in **Settings > Integrations** (on the Xero card, open **Xero settings**, then **Account mappings**).
@@ -197,26 +210,60 @@ Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC
     - With one ready receipt, you can also click **or open the full receipt** under **Approve & publish to Xero** to view it in a new tab.
 
     <Note>**Nothing is written to Xero until you click Publish to Xero in the box.** eggz extracts and prepares your documents, and you review and approve before anything goes to your books.</Note>
+
+    **If you skipped Xero:**
+
+    eggz shows **Here's your receipt** (or **Here are your receipts** if you added two or three). Nothing is published.
+
+    1. Check the merchant, total, tax, and line items in each box.
+    2. To open a receipt in a new tab, click **Edit receipt** inside its box.
+    3. Click **Continue** to move to the last screen. **Continue** also works while eggz is still reading your receipt.
+
+    - **Bill still to be paid:** If a document looks like a bill still to be paid, the button inside its box is **Record it**. Click **Record it** to open the document in a new tab, where you mark it unpaid or paid. If eggz read no currency, choose the currency first on that page.
+    - **Needs your review:** If eggz couldn't read a receipt with confidence, the receipt is still saved. With one document, you see **This one needs your review**; with two or three, that document's row says **Needs your review**. Click **Review** to open it in a new tab and check the details, or click **Continue** to check it later.
   </Step>
 
   <Step title="See your pipeline">
-    The last screen says **Your pipeline is live** and lists three ways to send eggz the rest of your paperwork:
+    If you connected Xero, the last screen says **Your pipeline is live**. If you dropped more than one receipt, it also tells you that your other receipts are saved in eggz and can be published any time from your receipts list.
+
+    If you skipped Xero, the last screen says **You're set up** and notes that you can connect Xero later from Settings.
+
+    Both screens list three ways to send eggz the rest of your paperwork:
 
     - **eggz Tab Manager & Bill Capture:** our Chrome extension for grabbing receipts and bills straight from your inbox and supplier portals. See [eggz Tab Manager & Bill Capture](/help/unscrambled-tabs/index).
     - **Drag & drop:** anything on your desktop, right into eggz.
     - **Email integration:** forward receipts to your eggz inbox. See **Set up an email address for receipts** below, or [Email-in](/help/guides/email-in).
 
-    If you dropped more than one receipt, the screen also tells you where the others are. They are saved in eggz, and you can publish them any time from your receipts list.
-
     Click **Go to dashboard** to finish.
   </Step>
 </Steps>
+
+### Correct a receipt eggz read wrong
+
+Before you start, wait until eggz finishes reading the receipt.
+
+**To change the tax amount, mark it as a bill, or add a missing date:**
+
+1. Open the receipt in a new tab from the welcome (click **Edit receipt**, **Record it**, **Review**, **Review & publish to Xero**, or **or open the full receipt**). You see the receipt beside its image.
+2. Change the tax amount, mark the document as a bill, or add a date if eggz read no date.
+3. Switch back to the welcome tab. Your correction appears without reloading the page.
+
+You cannot change the merchant, a date that eggz already read, the total, or the line items on the receipt page.
+
+**To change a date that eggz read, the total, or line items:**
+
+1. Go to **Expenses > Receipts** to open the receipts list.
+2. Change the receipt's date or total.
+3. If the new total and two or more line items do not match, eggz opens a box where you correct the line items before it saves.
+4. If the welcome is still open, your correction appears there without reloading the page.
+
+To undo a correction, change the value back in the same place. The merchant cannot be changed.
 
 ### Set up an email address for receipts
 
 Before you start, you must be a workspace admin (the person who creates a workspace is an admin).
 
-On the **Your pipeline is live** screen, you can claim your eggz email address right away.
+On the last screen (**Your pipeline is live** or **You're set up**), you can claim your eggz email address right away.
 
 1. Under **Email integration**, click **Set up email integration**.
 2. In **Choose your eggz email address**, type only the first part of the address. Use 3 to 30 characters with lowercase letters, numbers, and hyphens, and no hyphen at the start or the end. Do not type a whole email address.
@@ -229,7 +276,7 @@ To change the address later (admin only), go to **Settings > Integrations**, ope
 
 Before you start, you must be a workspace admin.
 
-The **Your pipeline is live** screen can show a card headed **Become a founding member and get 50% off for life** while any of the 100 places remain. Founding members get annual plans from \$90, normally \$190.
+The last screen (**Your pipeline is live** or **You're set up**) can show a card headed **Become a founding member and get 50% off for life** while any of the 100 places remain. Founding members get annual plans from \$90, normally \$190.
 
 1. On the card, click **Add a card**.
 2. If eggz has no card on file, a card window opens. Enter your card details and submit. You return to the welcome and eggz claims your place. No money is taken.
@@ -243,12 +290,22 @@ To leave it for later, click **Not now**. If you click **Not now** or skip the w
 
 You can leave the welcome from any step before the last.
 
-1. Click **Skip setup for now and go to the dashboard** at the bottom of the screen.
-2. eggz opens your dashboard.
+1. On the receipt upload, accounting method, or receipt review step, click **Skip setup for now and go to the dashboard** at the bottom of the screen. eggz opens your dashboard.
+2. On **Now connect Xero** (or **Select a Xero organisation**), click **Skip and see your receipt** at the bottom to move to the receipt review screen, then click **Skip setup for now and go to the dashboard**.
 
-Everything the welcome sets up is also in Settings. Connect Xero any time from **Settings > Integrations**, change your accounting method in **Settings > General**, and upload receipts from the dashboard.
+Everything the welcome sets up is also in Settings. Change your accounting method in **Settings > General**, upload receipts from the dashboard, and manage plans in **Settings > Billing**.
 
-Gmail is not part of the welcome. To add it, go to **Settings > Integrations**. It works through the [eggz Nest label](/help/guides/gmail-eggz-nest): eggz reads only the emails you put under that label. Plan changes live in **Settings > Billing**.
+Gmail is not part of the welcome. To add it, go to **Settings > Integrations**. It works through the [eggz Nest label](/help/guides/gmail-eggz-nest): eggz reads only the emails you put under that label.
+
+### Connect Xero later from Settings
+
+Before you start, have your Xero sign-in details ready.
+
+1. Go to **Settings > Integrations**.
+2. On the Xero card, click **Connect**.
+3. Sign in to Xero, authorise eggz, and choose your Xero organisation if asked.
+
+To undo this later, return to **Settings > Integrations** and click **Disconnect Xero** on the Xero card.
 
 ## What happens next
 
@@ -316,6 +373,7 @@ Once you reach the dashboard, eggz begins working immediately:
     - Make sure you are signed in to the correct Xero account. If you have multiple Xero organisations, you are asked to choose which one to connect.
     - "That Xero connection didn't complete. Give it another go." means the Xero connection did not finish. Click **Connect Xero** again.
     - On the Xero organisation list, "No pending Xero connection found. Please try connecting again.", "Failed to load Xero organisations.", or "Failed to connect. Please try again." means eggz could not finish connecting to your organisation. Click **Connect Xero** under the message to start the Xero connection again.
+    - If you want to finish the welcome without Xero for now, click **Skip and see your receipt** at the bottom of the screen.
     - In **Settings > Integrations**, check the Xero card. If Xero is not connected, click **Connect**. If the connection expired ("Connection expired. Reconnect to keep syncing.") or stopped answering ("Xero stopped answering. Reconnect to keep syncing."), click **Reconnect**. The **Disconnect Xero** option appears only while Xero is connected, so it cannot be used for a failed connection.
   </Accordion>
 
@@ -354,8 +412,10 @@ Once you reach the dashboard, eggz begins working immediately:
     "You are already part of an organisation." means your account already has a workspace. Open [app.eggz.ai](https://app.eggz.ai).
   </Accordion>
 
-  <Accordion title="I skipped the welcome. How do I go back?">
-    Everything the welcome sets up is in Settings. Change your accounting method under **Accounting method** in **Settings > General**. Connect Xero, claim your Email-in address, or add Gmail in **Settings > Integrations**. Claim a founding place while places last in **Settings > Billing**. To publish a receipt, open it from **Expenses > Receipts**.
+  <Accordion title="I skipped the welcome or finished without Xero. How do I go back?">
+    Everything the welcome sets up is in Settings, whether you skipped the welcome or finished without Xero. Change your accounting method under **Accounting method** in **Settings > General**. Connect Xero, claim your Email-in address, or add Gmail in **Settings > Integrations**. Claim a founding place while places last in **Settings > Billing**.
+
+    Any receipt you uploaded in the welcome is saved in eggz under **Expenses > Receipts**, where you can open it and change its date or total. To publish a receipt to Xero, first connect Xero in **Settings > Integrations**, then open the receipt from **Expenses > Receipts**.
   </Accordion>
 
   <Accordion title="My workspace name is wrong">

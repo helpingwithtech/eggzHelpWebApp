@@ -1,8 +1,8 @@
 ---
 title: Check and approve a bill
-version: 8
+version: 9
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 covers:
   - helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx
   - helpingwithtech/eggzWebApp:components/bills/ApproveBillAction.tsx
@@ -40,7 +40,7 @@ covers:
   - helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts
 description: "Check a bill's details, approve it, record or remove a payment, void it, delete a draft, see what's paid and owed, set an exchange rate on an approved or paid bill, and fix problems."
 ---
-Updated 23 Dec 2026.
+Updated 24 Dec 2026.
 
 This guide is for anyone who looks after bills in eggz. Use it to open a bill, check its details and lines, see the document behind it, approve it, record or remove a payment on it, void it, delete a draft, see what is paid and owed, set an exchange rate on an approved or paid bill, or get past a problem on the bill page.
 
@@ -103,7 +103,7 @@ Before you start:
 - The bill must have the status **DRAFT** or **SUBMITTED**, it must not be from Xero, and your role must be able to approve bills.
 - An approval cannot be taken back on this page. Check the supplier, the amount, and the dates first.
 
-Until a bill is approved, eggz does not count it, except for a draft bill recorded from a paid receipt. It is not in **Bills you need to pay** on the dashboard, in spending, or in totals on the supplier's page. After approval, it counts in spending (including **Monthly Spend** when the dashboard is set to **Accrual**) and on its supplier's page. A bill that is still owed also moves into **Bills you need to pay** on the dashboard. A draft bill recorded from a paid receipt holds that receipt's payment. When the dashboard is set to **Cash**, that payment counts in spending from its payment date, before anyone approves the bill. When the dashboard is set to **Accrual**, the bill counts only after approval. After approval, a bill made from a paid receipt becomes **PAID**, and it is never in **Bills you need to pay**.
+Until a bill is approved, eggz does not count it in **Bills you need to pay** on the dashboard, in spending, or in totals on the supplier's page — with one exception. A draft made from a paid receipt with **This is actually a bill** holds that receipt's payment. When the dashboard is set to **Cash**, that payment counts in spending from its payment date, before anyone approves the bill. When the dashboard is set to **Accrual**, the bill counts only after approval. A draft an automation makes from a receipt holds no payment, even when the receipt is paid. Before approval, it is not counted on **Cash** or **Accrual**, and its paid receipt stays in spending as its own expense. After approval, a bill counts on its supplier's page and, on **Accrual**, in spending (including **Monthly Spend**). A bill that is still owed also moves into **Bills you need to pay** on the dashboard. A bill made from a paid receipt — with **This is actually a bill** or by an automation — becomes **PAID** and is not in **Bills you need to pay**. If you later use **Remove payment** on a bill recorded with **This is actually a bill**, it becomes **AUTHORISED** again with money due and moves into **Bills you need to pay** (see [Remove a payment from a bill](#remove-a-payment-from-a-bill)).
 
 1. Click **Approve** at the top of the page (or at the bottom on a phone). The **Approve this bill?** box opens and shows the bill number and amount.
 2. Click **Approve bill**. The message **Bill approved. It's now in Bills you need to pay.** shows for both unpaid and paid bills. The status changes to **AUTHORISED**, or to **PAID** for a bill made from a paid receipt.

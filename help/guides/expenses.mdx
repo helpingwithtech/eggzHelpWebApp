@@ -2,7 +2,7 @@
 title: "Expenses, Receipts, and Bills"
 description: "Manage business expenses in eggz by reviewing uploaded receipts, reconciling Xero-synced bills, and tracking payment status in one place."
 icon: "receipt"
-version: 2
+version: 5
 created: 2026-03-13
 updated: 2026-12-24
 covers:
@@ -18,6 +18,11 @@ covers:
   - helpingwithtech/eggzWebApp:components/data-grid/ColumnPickerPopover.tsx
   - helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx
   - helpingwithtech/eggzWebApp:convex/lib/billVoidDelete.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts
+  - helpingwithtech/eggzWebApp:convex/lib/billApprove.ts
+  - helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts
+  - helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx
+  - helpingwithtech/eggzWebApp:convex/lib/persistBills.ts
 ---
 Updated 24 Dec 2026.
 
@@ -157,6 +162,7 @@ A bill can reach eggz several ways:
 - **Created in eggz.** Choose **New Bill** in the **Expenses** menu to capture a bill by hand, with its own supplier, dates, line items, and currency.
 - **Captured in ChatGPT or Claude.** See [Capture bills in ChatGPT & Claude](/help/guides/ai-bill-capture).
 - **Created from a receipt.** If a receipt is really money you still owe, the receipt page's **This is actually a bill** button records it as a bill, with an Undo. See [You always have the final say](/help/guides/receipts-and-bills#you-always-have-the-final-say).
+- **Drafted by an automation.** A rule under **Automations** in **Settings** can draft a bill from a receipt. It stays a **DRAFT** until someone approves it. See [Automations](/help/guides/settings#automations).
 
 The bill's detail page names its origin in the **Source** field, for example **Manually captured** for a bill created in eggz.
 
@@ -174,7 +180,7 @@ The subtotal, tax and amount paid are on the bill's detail page. Admins and acco
 
 ### Approve a captured bill
 
-Like Xero, a bill is included once it's approved. Every bill eggz captures for you (in ChatGPT or Claude, from email, or with **This is actually a bill**) arrives as a **DRAFT**. A draft, or a bill awaiting approval (**SUBMITTED**), isn't included anywhere yet — not in **Bills you need to pay**, not in your spending, and not in the totals on the supplier's page — except a draft made from a paid receipt. That draft holds the receipt's payment: when the dashboard is set to **Cash**, that payment is included in spending from its payment date before approval, while on **Accrual** the bill is included only after approval.
+Like Xero, a bill is included once it's approved. Every bill eggz captures for you (in ChatGPT or Claude, with **This is actually a bill**, or by an automation from a receipt) arrives as a **DRAFT**. A draft, or a bill awaiting approval (**SUBMITTED**), isn't included in **Bills you need to pay**, in your spending, or in totals on the supplier's page — with one exception. A draft made from a paid receipt with **This is actually a bill** holds that receipt's payment. On your dashboard's **Cash** setting, that payment is included in spending from its payment date before approval. On its **Accrual** setting, the bill is included only after approval. A draft an automation makes from a receipt holds no payment, even if the receipt is paid. Before approval, it isn't included on **Cash** or **Accrual**, and its paid receipt stays in spending as its own expense.
 
 <Steps>
   <Step title="Open the bill">
@@ -188,13 +194,13 @@ Like Xero, a bill is included once it's approved. Every bill eggz captures for y
   </Step>
 </Steps>
 
-For a bill that's still owed, you'll know it worked when the status reads **AUTHORISED** and the bill shows in **Bills you need to pay** on your dashboard, in your spending for its month, and on the supplier's page. A bill made from a paid receipt becomes **PAID** instead and is never in **Bills you need to pay**, though it shows in your spending and on the supplier's page like any other approved bill.
+The bill's status on the page shows that the approval worked. A bill that's still owed becomes **AUTHORISED** and shows in **Bills you need to pay** on your dashboard and on the supplier's page. On **Accrual**, it shows in spending for its month. On **Cash**, it shows in spending only once you record a payment on it, from the payment date. A bill made from a paid receipt — with **This is actually a bill** or by an automation — becomes **PAID** and isn't in **Bills you need to pay**. It shows on the supplier's page and, on **Accrual**, in spending for its month. If you later use **Remove payment** on a bill recorded with **This is actually a bill**, it becomes **AUTHORISED** again with money due and moves into **Bills you need to pay**.
 
 <Note>A bill **synced from Xero** is approved in Xero, so its page shows **Open in Xero** instead of **Approve**. The next sync brings the approval into eggz. Approve isn't offered on a bill that's voided, paid or already approved, or to someone whose role can't approve bills. Don't see it on a draft? Ask an admin in your organisation to approve it.</Note>
 
 ### Bill detail page
 
-Click any bill to view full details. Bills in eggz don't carry a file, so the document area shows **No document attached** with no **Download** button. If a receipt is attached — including for a bill made from a receipt — click its **Evidence receipt** card to open that receipt's page and view the document there. A bill from Xero has **Open in Xero**.
+Click any bill to view full details. Bills in eggz don't carry a file, so the document area shows **No document attached** with no **Download** button. If a receipt is attached — including when you record one with **This is actually a bill** — click its **Evidence receipt** card to open that receipt's page and view the document there. A bill drafted by an automation starts with no attached receipt and no **Evidence receipt** card; until you attach one, find its receipt and document on the Receipts tab. A bill from Xero has **Open in Xero**.
 
 <Note>A bill **synced from Xero** is managed in Xero: edit it there, then pull the latest: in **Settings > Integrations**, click **Xero settings** on the **Xero** card, then **Refresh** next to **Bills**. Bills captured in eggz (the **Manually captured** source) live in eggz.</Note>
 
@@ -203,7 +209,7 @@ Bills also show a full **Settlement** history — Total, Paid, and Amount due, p
 The detail page also shows:
 
 - A **Supplier** card linking to that contact's account, when the bill is matched to one
-- One **Evidence receipt** card for every receipt attached as proof of payment — see [How receipts become expenses](/help/guides/receipts-and-bills)
+- One **Evidence receipt** card for every receipt attached to the bill — see [How receipts become expenses](/help/guides/receipts-and-bills)
 - An [Activity](/help/guides/invoices-and-quotes#activity) timeline of what's happened to the bill
 
 On a phone, the same [Details / View document layout](/help/guides/invoices-and-quotes#viewing-on-your-phone) applies here too.

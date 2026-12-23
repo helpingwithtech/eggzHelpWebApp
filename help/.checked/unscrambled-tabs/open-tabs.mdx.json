@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d674a4b327ff6598dabc34a73b2b700b8092848fc233e02bb824d9d3c8aa59bd"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "aaa6d172e8d6f29b75be13470a64000c364222e5c6895715090ae9e3936425f8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
@@ -49,9 +49,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/windowSaveName.js": "3d0e89fcc91a86716e1323b5687e90f22b7180852e5d6f223f51e2bfb1c2c62c"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f81401c7e667162f0186d3951e67c280342356133b00e367d844b3ec72e0478d"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "58f2bb90fd5cd6ecc25cfaae142ac99a45b1bf3c75472da4f63c1e78ba9f056b"
     }
   },
   "doc": "5f56ad7672c780d22ca30ca87f272422f6cc5f17f4caf0f76ea89bd8e7061624",
-  "reason": "Read against eggzChromeExtension PR 1016 at b72ea96e: the tab group heading's file now only shares its arrow-key rule with the chat's plan card. The heading, its menu and the workspace lists work as before, so the PR makes no line on tab groups or on moving tabs false."
+  "reason": "Read against eggzChromeExtension PR 1007 at 5f762e94: the list, the tab group menu, the icons for selected tabs, Organise and dragging work as before. No screen lets a person choose tabs for a question before issue 868."
 }

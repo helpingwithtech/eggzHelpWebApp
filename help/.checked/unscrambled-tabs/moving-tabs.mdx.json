@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d674a4b327ff6598dabc34a73b2b700b8092848fc233e02bb824d9d3c8aa59bd"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "aaa6d172e8d6f29b75be13470a64000c364222e5c6895715090ae9e3936425f8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "313f2e1d639212a4dbd94cfaf7df7e9632862efd91ae2ed370a2ef73b441234c"
@@ -10,7 +10,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": "a202d00a9e5f13bb63b5eb9120942b71f890350ea634b698a0dad06c4766c4df"
+      "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": "5f72b74b384e72e935dd753b3073980bd99d351748c43a104b4a6a5fb4f8d20f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
@@ -40,15 +40,15 @@
       "helpingwithtech/eggzChromeExtension:src/lib/commands.js": "007a1c61bf461124c8d373da29cf0a13ec34487ee2e910ad88e28d63b06c0a3a"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": "260ab641112a66662d8dc8fa4249b725bd6fdbacd824544a77e0eaa49b9eeeea"
+      "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": "f47fe54651a9f1d9ac629b9b4d89132bcaf512e63e80c818a1c678de0eca11e5"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f81401c7e667162f0186d3951e67c280342356133b00e367d844b3ec72e0478d"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "58f2bb90fd5cd6ecc25cfaae142ac99a45b1bf3c75472da4f63c1e78ba9f056b"
     }
   },
   "doc": "50b625402664e1412e97d558e9ba8b44b9c9cf0469e4f62806563e39c85d625a",
-  "reason": "Read against eggzChromeExtension PR 1012 at adc926c7: the lines on moving tabs, the ten-second Undo, how a page comes back and the words Move undone are still right. The PR changes how a whole tab group closes and comes back, and this page does not describe that move."
+  "reason": "Read against eggzChromeExtension PR 1007 at 5f762e94: the places a tab, a group or a saved link can go are the same, and the label that follows the cursor reads as the guide says. Its lower line goes away only over a drop place for the ask bar, and no screen has that drop place yet."
 }

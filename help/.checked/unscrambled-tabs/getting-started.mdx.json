@@ -1,13 +1,13 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d674a4b327ff6598dabc34a73b2b700b8092848fc233e02bb824d9d3c8aa59bd"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "aaa6d172e8d6f29b75be13470a64000c364222e5c6895715090ae9e3936425f8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": "a202d00a9e5f13bb63b5eb9120942b71f890350ea634b698a0dad06c4766c4df"
+      "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": "5f72b74b384e72e935dd753b3073980bd99d351748c43a104b4a6a5fb4f8d20f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
@@ -34,15 +34,15 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceList.jsx": "b7af743a9216c158239f42fc2da1ba22b9ff659aa69704bc08efe2846dea73c2"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": "260ab641112a66662d8dc8fa4249b725bd6fdbacd824544a77e0eaa49b9eeeea"
+      "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": "f47fe54651a9f1d9ac629b9b4d89132bcaf512e63e80c818a1c678de0eca11e5"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f81401c7e667162f0186d3951e67c280342356133b00e367d844b3ec72e0478d"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "58f2bb90fd5cd6ecc25cfaae142ac99a45b1bf3c75472da4f63c1e78ba9f056b"
     }
   },
   "doc": "04b0af3504255b452cd489034e1afa8a8e9bab3eeedf38e6f73db2e3436416b6",
-  "reason": "Read against eggzChromeExtension PR 1012 at adc926c7: the first steps on this page do not use the move of a whole tab group or the tab plan, and the parts of the worker and the store they rest on work as before."
+  "reason": "Read against eggzChromeExtension PR 1007 at 5f762e94: the small card that follows the cursor still says what letting go does. It hides that line only over a drop place for the ask bar, and no screen has that drop place yet. The steps to move, copy and undo work as before."
 }

@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "aaa6d172e8d6f29b75be13470a64000c364222e5c6895715090ae9e3936425f8"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0d4e0ec241d7a59fb3de133cfa462c900099b44738184f7a8f7b69d6b071972"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
@@ -16,7 +16,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "35a293486f97e9e53e2fc3843abe0670f0d37fc94d126bc371e18708b9a15eb5"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "528f911629aaad89e874d3e3ae553dc0b866ef377f2c792290810fa8178bc42f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
@@ -37,7 +37,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "57bf0103b6374142b92279150975340e9ccb0c949417ffe006f92da487dcee47"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "371b8281d5495fc8079ded455376a0d97bfc0057bcdea1036898d0f22470339f"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "40380948b4728599bc00208389ef39f11bdd61bab541995d6eff77d5c04d3081"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "7370418115d8bd9d644b2b2474ab0aa9bf16936fc8816e9933d0474d0a6d3163"
@@ -61,9 +61,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "614683fd44938b1413868f871ad9b3cf3b3a9b1c3b7b95d4ced4ca8ba56599e4"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "8d54323a94d5599678214452f0a76a532ba002f1def35c69967575a7d9bf2417"
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against eggzChromeExtension PR 1086 at d8a7b47b: the PR does not touch renaming, moving, saving for later, duplicates, suspending or the pinned eggz tab. No screen lets a person choose tabs for a question before issue 868."
+  "reason": "Not changed, still right: Group tabs, Free memory with its moon icon, the group menu, the right-click menu and dragging work as written. The code adds Ask beside them, and no sentence here counts the icons."
 }

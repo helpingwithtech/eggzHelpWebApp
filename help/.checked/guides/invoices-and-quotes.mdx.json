@@ -1,0 +1,102 @@
+{
+  "covers": {
+    "helpingwithtech/eggzWebApp:app/(organization)/invoice/[id]/edit/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/invoice/[id]/edit/page.tsx": "9afe03b8feb7e4a1f2a1898aff2393990280165c5b1e806e5defad842346706d"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/invoice/[id]/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/invoice/[id]/page.tsx": "87ffa79384ea098817d3175752f5cb9d7e8ba843747748c7c52019b0d7f422d9"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/invoices/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/invoices/page.tsx": "a5ed1ae7ecdb5d3256fc7193d45f72efd8a2ed5e2edcc5d7fe0873b17310e1c7"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/quote/[id]/edit/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/quote/[id]/edit/page.tsx": "d0ecb848daef722db8b80d078284dc87acd790a9b95e7bc04797a7e47066ee40"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/quote/[id]/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/quote/[id]/page.tsx": "8db168a38720bcc34c7be0802b1ffc4f2986024d671c7f4ad90c1735566c8a8a"
+    },
+    "helpingwithtech/eggzWebApp:components/dashboard/PipelineWidget.tsx": {
+      "helpingwithtech/eggzWebApp:components/dashboard/PipelineWidget.tsx": "b87bbde56b442b08cec70e2fac8f489bea3a7d3b9e2ba80ed8fc38fdf41d64f3"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/columns/invoice-columns.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/invoice-columns.tsx": "c13f42066d4fe2d459e673fceafbc04d42e9d5a1f880d43c8b12d7846fc9f1cb"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/columns/quote-columns.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/quote-columns.tsx": "b9c886e938dfe079fc938fc218083497fefd2214215a152fa68f2c52459a1933"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/tables/InvoiceTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/tables/InvoiceTable.tsx": "519ee500047de67afb58556e2902f27d93739d721b6127ba5cd3ac49b9a01c96"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/tables/QuoteTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/tables/QuoteTable.tsx": "8a9cc6c7a6c35bcc334e5aa2cf27d21dacd03da27a9dff721e26578507f4e90c"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/AccountRelatedCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/AccountRelatedCard.tsx": "bb72c3313f2a7e46e4526a7de99d159d3030290b080e23a44c970bdc328745aa"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": "69e6c3d4923da21b9e2c1d952ca20158de215012b99381f25394fed95d0b0f06"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a670e3484f173717e340ccfeda3af7dad048c42baef5b3a2ce4018070e1655a9"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx": "8010a10a5413cb943c3fa547ee28c24251ba84be744e359be0ec7c1577cd64ef"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": "22a3f6648290541820524960f8b8db18203dae592c4c9daff71ca44c50bb3f8f"
+    },
+    "helpingwithtech/eggzWebApp:components/forms/CreateInvoiceForm.tsx": {
+      "helpingwithtech/eggzWebApp:components/forms/CreateInvoiceForm.tsx": "ed4369a9392d0a41d3f9df8a159d3df394f62b633d99b6d054eeb78e92148ead"
+    },
+    "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": {
+      "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": "43eeabaaae6a005bd840b2a9b8fb62cb5bf2a2fcd1ed77b97d481aaa015ae9da"
+    },
+    "helpingwithtech/eggzWebApp:components/forms/EditInvoiceForm.tsx": {
+      "helpingwithtech/eggzWebApp:components/forms/EditInvoiceForm.tsx": "d08978579f7d6b3827049cb8327faa6c0db1e922b6af6179e36560b784776ec9"
+    },
+    "helpingwithtech/eggzWebApp:components/forms/LineItems.tsx": {
+      "helpingwithtech/eggzWebApp:components/forms/LineItems.tsx": "cc7b0084c9c4b0b8e464bcd6784f54ed904bce6fefe678bcf74387bd414e7d7b"
+    },
+    "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": {
+      "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": "edcdd75384550d69cf3dcc12d6a8007808303c22d3e16e174acf42ac27554cef"
+    },
+    "helpingwithtech/eggzWebApp:components/quotes/ConvertQuoteDialog.tsx": {
+      "helpingwithtech/eggzWebApp:components/quotes/ConvertQuoteDialog.tsx": "0d3e1292a676d174e6b70ba6227106ef7c67de49eb819d5812508a44e9736e6a"
+    },
+    "helpingwithtech/eggzWebApp:convex/analyticsQueries.ts": {
+      "helpingwithtech/eggzWebApp:convex/analyticsQueries.ts": "657d901c995f4db85b10ba0e9b173698126f87806a68245b63efe28ac173f656"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/invoiceLifecycle.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/invoiceLifecycle.ts": "1f50798799a5716df3df5932d2569153a305bf4a0933b80fee70acc8bbbc93da"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/invoiceXeroDraftDelete.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/invoiceXeroDraftDelete.ts": "bc13f2eb933827e8a277f509c055f111b498da348c129c3e5a9aa6a4d872a95d"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/pipelineQuotes.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/pipelineQuotes.ts": "5dff570b345c58f679e9ae2dae5d6f8183df7344f442909ffb043cb708f6cd4b"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/quoteConversion.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/quoteConversion.ts": "ab1a5dffd171af3ac85ba5ed9a3655558de764399338f39428bf983279f469ea"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/quoteUpdate.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/quoteUpdate.ts": "c1b822d4c567764b5d511b723d08fa0b99570d113bdbcccdc71527284bd1b4de"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/quoteXeroEdit.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/quoteXeroEdit.ts": "694ef865f1d3ef8c1e1c87e7822544afb8b8a6e94c5931205df8b936efccc776"
+    },
+    "helpingwithtech/eggzWebApp:convex/xero/quoteEdit.ts": {
+      "helpingwithtech/eggzWebApp:convex/xero/quoteEdit.ts": "8d8833bac78cc38f3d89fb307e4027f48ad29a17f691cff3e515059a2dce5c1b"
+    },
+    "helpingwithtech/eggzWebApp:convex/xero/quoteEditActions.ts": {
+      "helpingwithtech/eggzWebApp:convex/xero/quoteEditActions.ts": "a7d2885ecffefdd3bbd632d6ad263480f2481b98ace802ae790c55cd3fd3195a"
+    },
+    "helpingwithtech/eggzWebApp:convex/xero/quotesSync.ts": {
+      "helpingwithtech/eggzWebApp:convex/xero/quotesSync.ts": "ae100c9cb6f302369e40eb6a5eab6d5d9957b3fba3a1a6b6b7eee299374c910f"
+    },
+    "helpingwithtech/eggzWebApp:lib/reporting/owedInvoicesView.ts": {
+      "helpingwithtech/eggzWebApp:lib/reporting/owedInvoicesView.ts": "b4b282d90a91fb613481b8173c1ed25a304fad6d573b289c7266b7dbc9d2cfbc"
+    }
+  },
+  "doc": "98c4fb0f7acfbb7c1f881971d88de63c471ecc4aa56dfe84379ff1fe26bfbdea",
+  "reason": "Read against the web code of eggzWebApp pull request 2806 at 2be7885c6: the New Invoice, New Quote, Edit invoice and Edit quote forms now ask before typed text is lost. Cancel still leaves the invoice as it was, Save changes still goes back to the invoice with the same message, and the fields, line items and refusals on these forms are not changed, so the guide's parts on these forms are still true."
+}

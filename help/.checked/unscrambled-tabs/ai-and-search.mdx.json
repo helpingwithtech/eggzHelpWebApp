@@ -7,7 +7,7 @@
       "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0d4e0ec241d7a59fb3de133cfa462c900099b44738184f7a8f7b69d6b071972"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "78c4a8b8f1985f579ba5d9edc873b32ec75e760aad2bc5e9a1b51412a627ceb1"
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "fc3e974465fb13662c91c0775bea956897d8ddfa22cdf0873fffbfbaa23623bc"
     },
     "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
@@ -18,14 +18,23 @@
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
     },
+    "helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx": "1c0e07964708ae3581481615b266730b8927bb9316d451c86f304200cebc2e4d"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": {
+      "helpingwithtech/eggzChromeExtension:src/components/TabGroupRow.jsx": "39f4933aad52aba2347e68e985cb7317023577947f4ef8c7c14e9e8d27d75190"
+    },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "3b5c1e906913bd78ffa66e2556bdbff4eb52fd03a9cd0783be119430c38fa13d"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "a95a00064839cea33d7f78ec4d5ff67b39b10104d30d73ef1f587ed1bc7a8c7c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/ChatSheet.jsx": "6e719c485e4e4685dd648e7596dc217533685c2e0d2d8b9c2159b6e181818d92"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/SearchPopover.jsx": "ec93eaae48b4ee8dae48815a6a66d4606717038e259c9482028b70186d951797"
+    },
+    "helpingwithtech/eggzChromeExtension:src/components/ask/useAskAbout.js": {
+      "helpingwithtech/eggzChromeExtension:src/components/ask/useAskAbout.js": "b256ce52acb1bfc3c11759eb52ce8a641d81da82c0519fc5b10a91cdc4039aec"
     },
     "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/eggheadz/AiLimitReachedCard.jsx": "32f46c0294a4cb06427f3c02b94a2354e96a59dacf774cc7cd7a59b34a343e87"
@@ -91,6 +100,6 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     }
   },
-  "doc": "5a771e8299f1c46ae214e108db5a5dc97b80421ca7604a66b694070adce88f34",
-  "reason": "Right for eggzChromeExtension PR 1087. Choosing tabs sends only names and web addresses, so a sleeping tab stays asleep. A read of a chosen page after the question, or of a page whose permission card was approved, loads a sleeping tab again (extractTabContent). Chosen pages, up to 20, are read with no card, and every other page still asks."
+  "doc": "4ac254e66755d420a14cb87a824ceb9fb6f00a735bd8531ea645e1bd131b5cdf",
+  "reason": "The sentence that all three ways work the same in the side panel, on the dashboard and in the floating card matches AskBar.jsx and useAskAbout.js of extension PR 1091, and covers now names useAskAbout.js, SelectionDock.jsx and TabGroupRow.jsx, which hold the places and the names of Ask and Ask about this group."
 }

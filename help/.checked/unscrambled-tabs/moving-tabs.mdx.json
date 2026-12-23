@@ -52,9 +52,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/tabPlan.js": "4e29a4c538c8d7ac21ff7545e17189bd7fd4911234415165f3dd18318f38f0d8"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "8d54323a94d5599678214452f0a76a532ba002f1def35c69967575a7d9bf2417"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "82623c226d8ad5c0e3a17ea2144039ac882ac9f15e3f586cbdcb0acc2f43eda2"
     }
   },
   "doc": "a613c52e22743612f32d8588504f03bc04b60eeead72528c0266fa61bdbe0383",
-  "reason": "Right for eggzChromeExtension PR 1087. Ask takes the selected tabs. A whole group is chosen with Ask about this group or by a drag of its heading onto the ask bar, and only then does the plan move the group as it is, with its name and colour. Nothing moves before the gold button, and the card's Undo goes away in the three cases that the guide names."
+  "reason": "Read the section on moving chosen tabs against PR 1091: Ask, Ask about this group and a drag of the group heading onto the ask bar now work in the floating card as in the side panel and on the dashboard, so the sentence that names no exception is right in all three, and nothing moves before the gold button."
 }

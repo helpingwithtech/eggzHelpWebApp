@@ -1,0 +1,129 @@
+{
+  "covers": {
+    "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/bill/[id]/page.tsx": "4d1dba747bca0c2ab209ef91444cd4fffe2fbc81688c31204c5f30a5e0296f79"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/receipt/[id]/page.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/receipt/[id]/page.tsx": "d8411dd287c07ed7e3f72398e764b90a17599aabb40f7ebd767ca2598f941171"
+    },
+    "helpingwithtech/eggzWebApp:app/(organization)/settings/(admin)/layout.tsx": {
+      "helpingwithtech/eggzWebApp:app/(organization)/settings/(admin)/layout.tsx": "182dc96a34840f8cc511877de300ade9bc73da6e88802fe4975e8721f8e3c1ac"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": "d27f13ecfd2545dfaf9df73e43db9490e5515d84856a97e4310be61dcf84850e"
+    },
+    "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": {
+      "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": "f2b7a038bccb410763b7b204898f87f385798534ab4ace0a70136c85ca12e9e2"
+    },
+    "helpingwithtech/eggzWebApp:components/detail/RateOverrideControl.tsx": {
+      "helpingwithtech/eggzWebApp:components/detail/RateOverrideControl.tsx": "586dcea68c1a765869305dacecbbd07e3e5004a37ae3081e122f329a73b98fa6"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/PairReviewList.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/PairReviewList.tsx": "b30f551b39f5b311ffa62f4c25508ec517689ed455b688035e068beff896f2b7"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/ReceiptDateFix.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptDateFix.tsx": "a1bd5d46d53f6b33de5f81ff9122b55c6d2ad2ea58f34146284afa8f8315f860"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/ReceiptGstControl.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptGstControl.tsx": "64df513c7c5e4c3c62dcffa42f3b34f90d4f4e4e1d8011cf95138199ba347c3a"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/ReceiptOverrideControls.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptOverrideControls.tsx": "8ffb1616cb7a3ac3f185952765d67b1d6af0b173459d5709e8e6270302c88c0e"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": "2d5895849bf9a1e05fa489357b5a05a673091f2229f0e0ff591d127e916087d3"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/ReconciliationDialog.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/ReconciliationDialog.tsx": "7df0fe633e2f755b681a209df1c9916dc63a28e46878c3948e603e9d847269a9"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/TeamApprovalBadge.tsx": {
+      "helpingwithtech/eggzWebApp:components/receipts/TeamApprovalBadge.tsx": "26e35b61f18dff1a76faa36662ae7975f9b3a3ee7a812d7283d14c2dbd1fd6d9"
+    },
+    "helpingwithtech/eggzWebApp:components/receipts/reconcile-helpers.ts": {
+      "helpingwithtech/eggzWebApp:components/receipts/reconcile-helpers.ts": "2dcc5c1e423218cd31ee14a829d51559a4f3a415e623047f704a57866fb7ca22"
+    },
+    "helpingwithtech/eggzWebApp:components/settings/EmailInSettingsCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/settings/EmailInSettingsCard.tsx": "c133a381e2dc14736d9d61428470afffe0fd4efe3bfd5161fbe5d0c4314990a4"
+    },
+    "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": {
+      "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": "9ee3b5384e1a63e51afaa529bbb43e805c719b9fe402e5e768c3e301196f52c2"
+    },
+    "helpingwithtech/eggzWebApp:convex/bills.ts": {
+      "helpingwithtech/eggzWebApp:convex/bills.ts": "f76c77bca935f14d2779315749d5ca662089263a5f13b4b61fe1a1d6707cea12"
+    },
+    "helpingwithtech/eggzWebApp:convex/documentPairs.ts": {
+      "helpingwithtech/eggzWebApp:convex/documentPairs.ts": "bcc16e7e889729d580bade759d9ffb871d2f01ee496b5c2230226e59cf0c257d"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/accounting/purchaseTax.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/accounting/purchaseTax.ts": "0930877255f6b952f4e02cbc15cb5f3f0bc21dc1a63de4eb190464233ee363b6"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billLifecycle.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billLifecycle.ts": "9db6e42eac4406a6053cd18642b2ba53ee998b0e106e662d0d38b579bb32f815"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billPaymentRules.ts": "0c6aaf165e465c14346c3f991b5128d8c5353d6b9088be67f7a50de2ad0a32f4"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/billPayments.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/billPayments.ts": "079c966e9cd4ae161a1fc569911ff5c51db676952baaccf469e39d2ef4f09ce6"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/captureFate.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/captureFate.ts": "6f1321fdd4cec2f74edf0eecba473a3ed772935bb479aae2137864f9cd7d2389"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/documentPairs.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/documentPairs.ts": "a3e4a94c068ab9ed319f642f69c7299c5c32c661bcf689e212a849d9d6662d52"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/lineReconciliation.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/lineReconciliation.ts": "db8696dac4eec5acef2c26a3f26c40a9636097d3293a788d04c7a27163e58811"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": "7f1591669c723d6e4a10efe8498c992f50690b094c1f98da06559d80ba9036ba"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/publishAttachments.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/publishAttachments.ts": "c3e7042cfe34806dfa775f53f83912facf3c72a1c9896c0c2891a4ecc827454e"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/publishReceiptPlan.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/publishReceiptPlan.ts": "64602d6845c0e924ec07439237b590d194abaca821634c35e2aa2892b412fdd9"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/readModelReconciliation.ts": "c934d34331d5708512825bd221448504fc3ba9f53d761428abb84663855c6620"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/receiptBillPublish.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/receiptBillPublish.ts": "660b180558967ac23563749411047e66f2ddb9feb9654177227680b75bb556f9"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/receiptConsequenceSignals.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/receiptConsequenceSignals.ts": "0f207c6f293e220a4399292d51687f5a243f78fadab04dae7da382fa0e1a7056"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "bb2dde32a39ed33526f7b81f3a75ff9973fd2a2579fad33d804a54ff50af31ac"
+    },
+    "helpingwithtech/eggzWebApp:convex/lib/teamReceiptApproval.ts": {
+      "helpingwithtech/eggzWebApp:convex/lib/teamReceiptApproval.ts": "5c1267b668028589ad2711def56f1f0bdd8fe897c661d055266b03d697f95b41"
+    },
+    "helpingwithtech/eggzWebApp:convex/receipts.ts": {
+      "helpingwithtech/eggzWebApp:convex/receipts.ts": "09c5b633b3d3a18bb1a8b85a5bdb1cf32ecabe3f672dcd6f96dbc133297d61a0"
+    },
+    "helpingwithtech/eggzWebApp:convex/xero/publishReceiptCore.ts": {
+      "helpingwithtech/eggzWebApp:convex/xero/publishReceiptCore.ts": "426b7413b7fe92c65651b7dd27442c75c12b0df4a6d18de523919d0b76302855"
+    },
+    "helpingwithtech/eggzWebApp:convex/xero/publishRoute.ts": {
+      "helpingwithtech/eggzWebApp:convex/xero/publishRoute.ts": "64b6d1b0bbb5114941504a37dd87b5c07c3b42e5899e627ebda5a8640123d4b8"
+    },
+    "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": {
+      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "7c47d460d9f826306fb7372516a9415df128ed9e51751a4be69bcfb77fbc6fe8"
+    },
+    "helpingwithtech/eggzWebApp:lib/billing/billingPermission.ts": {
+      "helpingwithtech/eggzWebApp:lib/billing/billingPermission.ts": "633839c3564bcb242019b6ea4d491fddbd5fa25cc61ffa193782c27b87f03edb"
+    },
+    "helpingwithtech/eggzWebApp:lib/eggheadz/waitingSources.ts": {
+      "helpingwithtech/eggzWebApp:lib/eggheadz/waitingSources.ts": "eec79e05190e7127ad84fda2e6d8c526ce4ec27d10a6797c98e7da594be27ec6"
+    },
+    "helpingwithtech/eggzWebApp:lib/money/reconcile.ts": {
+      "helpingwithtech/eggzWebApp:lib/money/reconcile.ts": "1a35b883d30d037123a0972411b5da53735990fdf9ffd42da5a45443bcb59193"
+    },
+    "helpingwithtech/eggzWebApp:lib/reading/readFailureOutcome.ts": {
+      "helpingwithtech/eggzWebApp:lib/reading/readFailureOutcome.ts": "bafedb077d1a68f8371e7b65bb67f8363c2350e654e78475cb2bfd186edca642"
+    }
+  },
+  "doc": "93eeb272565f5c378e21868f42ddba8c31934b6899e3bb30d072a869191842a0",
+  "reason": "Read against eggzWebApp PR 2838 at 6566a790. The way out when a total is lower than the saved GST gives the correct figures with the app's own functions for no item, one item and two items, each with no total, an unreadable total and a readable total. View bill depends on the link to a bill. All 41 covers paths exist."
+}

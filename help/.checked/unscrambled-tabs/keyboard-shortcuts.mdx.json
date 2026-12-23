@@ -43,7 +43,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceSwitcher.jsx": "541d86d42a83b5d74b2d30003d2780d4b19a4b13faa80221da8a6c1ea1296dbe"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "3b5c1e906913bd78ffa66e2556bdbff4eb52fd03a9cd0783be119430c38fa13d"
+      "helpingwithtech/eggzChromeExtension:src/components/ask/AskBar.jsx": "a95a00064839cea33d7f78ec4d5ff67b39b10104d30d73ef1f587ed1bc7a8c7c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ask/PlusMenu.jsx": "8e8c2aae5dc1c5e5b8ce904c1075a0d4d22bb155186e30223785181183b93f97"
@@ -109,9 +109,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "8d54323a94d5599678214452f0a76a532ba002f1def35c69967575a7d9bf2417"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "82623c226d8ad5c0e3a17ea2144039ac882ac9f15e3f586cbdcb0acc2f43eda2"
     }
   },
   "doc": "b94344cad6ba9e72f435a20adf06545686230e80cf37a8609de72bc0b01f2265",
-  "reason": "Changed in this pull request and right against the code: the row of icons above the ask bar is Ask, Group tabs, Free memory and Close, and the arrow keys, Home and End move between them. No shortcut changed."
+  "reason": "Read the row on the icons above the ask bar against SelectionDock.jsx, useAskAbout.js and AskBar.jsx of PR 1091: Ask, Group tabs, Free memory and Close stand in that order, now in the floating card too, and the arrow keys, Home and End move between them. The change adds no key."
 }

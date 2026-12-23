@@ -103,6 +103,6 @@
       "helpingwithtech/eggzWebApp:lib/money/rateOverride.ts": "b4ae33bd50d81ad881ae8e29d58fb3f2a703b0e7a820105bdc9474f169c8236e"
     }
   },
-  "doc": "e9bc68be72b000e070c20f8e13a661ab43d3390057d85ae471df0e4113b00ef9",
-  "reason": "Version 8 is right, read in full both ways read against eggzWebApp pull request 2788 merged with main at 404d0d7f7 (#2662). Record payment, Remove payment, Void, Delete draft, a bill recorded from a paid receipt, each refusal and its way out, and the notes in the Settlement card match billPayments.ts, billLifecycle.ts, billVoidDelete.ts, billWords.ts and the bill page. Only a void or a person's removal writes a reason on a bill's payment, so every other one says only Unapplied."
+  "doc": "23efa3a92a8a1b76531aa2454df32dd95b68e3d6e56cff4fc31cefd184cc347b",
+  "reason": "Version 10 is right, its changed sentences read against eggzWebApp pull request 2788 at c4a8f9e73 (#2662). A draft an automation makes (draftBillFromReceiptLogic in persistBills.ts) writes no payment and links no receipt, so it shows no Evidence receipt card until a receipt is attached, counts on neither Cash nor Accrual before approval, and leaves its paid receipt as its own expense. Only This is actually a bill (reclassifyReceiptToBillLogic in receiptParties.ts) moves a paid receipt's payment to the bill. An approved bill with nothing due is PAID (approvedBillStatus in billApprove.ts), and Remove payment makes it AUTHORISED with money due (billPayments.ts)."
 }

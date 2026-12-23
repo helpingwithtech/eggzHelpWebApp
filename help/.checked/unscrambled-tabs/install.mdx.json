@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "2950ad44d9db5d0ccba4b329a1619861c7403d884c2a82f252b692ba504ff21f"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d674a4b327ff6598dabc34a73b2b700b8092848fc233e02bb824d9d3c8aa59bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "00028e191c06deb919b2b6ba8fa25f17ce77fbff61a5f30e9a0698773d01a13c"
     },
     "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "654d1b7645d86b4564207eba704544fa53b69770f9124b7c3b8392389d5aac16"
+      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "33b518755fe56fe465c58bcee90017acfc4bc2d16d17e56cbfd30dac15631e7d"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
@@ -38,5 +38,5 @@
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "Read against eggzChromeExtension pull request 1007: a customer cannot choose tabs for eggheadz until ticket 868, so the parts on the changed code are still right."
+  "reason": "Read against eggzChromeExtension PR 1012 at adc926c7: the line that says the Sessions permission lets Undo reopen tabs that a move closed is still right, and the PR asks for no new permission."
 }

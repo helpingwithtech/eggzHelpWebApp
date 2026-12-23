@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "2950ad44d9db5d0ccba4b329a1619861c7403d884c2a82f252b692ba504ff21f"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d674a4b327ff6598dabc34a73b2b700b8092848fc233e02bb824d9d3c8aa59bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
@@ -61,9 +61,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "bbc14e05e127371bc2d7f82418d1deb888522034bcb783e56202c2d66df507e2"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f81401c7e667162f0186d3951e67c280342356133b00e367d844b3ec72e0478d"
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against eggzChromeExtension pull request 1007: a customer cannot choose tabs for eggheadz until ticket 868, so the parts on the changed code are still right."
+  "reason": "Read against eggzChromeExtension PR 1012 at adc926c7: its move and Undo lines are about one tab, and that path did not change. The page does not describe the move of a whole group to a workspace."
 }

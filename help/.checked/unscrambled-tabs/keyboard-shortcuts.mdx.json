@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "2950ad44d9db5d0ccba4b329a1619861c7403d884c2a82f252b692ba504ff21f"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d674a4b327ff6598dabc34a73b2b700b8092848fc233e02bb824d9d3c8aa59bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "313f2e1d639212a4dbd94cfaf7df7e9632862efd91ae2ed370a2ef73b441234c"
@@ -70,7 +70,7 @@
       "helpingwithtech/eggzChromeExtension:src/content/content.js": "04f57256f9449968c92f1a5288670ce1fc68967708e927ae2f90bc94a1b3cc24"
     },
     "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "654d1b7645d86b4564207eba704544fa53b69770f9124b7c3b8392389d5aac16"
+      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "33b518755fe56fe465c58bcee90017acfc4bc2d16d17e56cbfd30dac15631e7d"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
@@ -106,9 +106,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "bbc14e05e127371bc2d7f82418d1deb888522034bcb783e56202c2d66df507e2"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f81401c7e667162f0186d3951e67c280342356133b00e367d844b3ec72e0478d"
     }
   },
   "doc": "cb467b2961fa6120816bb1cb1efb3989c46619d4205c017521197e831870fa9f",
-  "reason": "Read against eggzChromeExtension pull request 1007: a customer cannot choose tabs for eggheadz until ticket 868, so the parts on the changed code are still right."
+  "reason": "Read against eggzChromeExtension PR 1012 at adc926c7: the shortcuts and the Undo section are still right. The PR adds or changes no shortcut and no key."
 }

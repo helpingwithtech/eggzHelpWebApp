@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "2950ad44d9db5d0ccba4b329a1619861c7403d884c2a82f252b692ba504ff21f"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d674a4b327ff6598dabc34a73b2b700b8092848fc233e02bb824d9d3c8aa59bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
@@ -52,7 +52,7 @@
       "helpingwithtech/eggzChromeExtension:src/lib/taskReopen.js": "dbe72561c4b4d1ab25d7f8cf54efdd75976f28ab036d348e1df39f459776e0c5"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "28ee776c7660891f9d55199f2d2f88e35660902b6599d29a9565e0bc3d311be5"
+      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "eac481b164e07b1f22e6cba198b222da93063d4571ffef17b4fe1af440127585"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": "9578de63745c3b721ae8ff6945670a88a72adc33727e9911dccc346b436dafe2"
@@ -61,9 +61,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "bbc14e05e127371bc2d7f82418d1deb888522034bcb783e56202c2d66df507e2"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "f81401c7e667162f0186d3951e67c280342356133b00e367d844b3ec72e0478d"
     }
   },
   "doc": "ba6f25d45e433a05eadda1655bbc8b96c11f9dcf41ab54fbfac5c545f30457d3",
-  "reason": "Read against eggzChromeExtension pull request 1007: a customer cannot choose tabs for eggheadz until ticket 868, so the parts on the changed code are still right."
+  "reason": "Read against eggzChromeExtension PR 1012 at adc926c7: Wipe all data still clears everything, the new tab plan records too, and names and addresses still go out only when a person uses a feature. No screen can start a tab plan yet."
 }

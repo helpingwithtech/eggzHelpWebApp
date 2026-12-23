@@ -4,10 +4,10 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "2950ad44d9db5d0ccba4b329a1619861c7403d884c2a82f252b692ba504ff21f"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "d674a4b327ff6598dabc34a73b2b700b8092848fc233e02bb824d9d3c8aa59bd"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "dc6fe2d53e64715876ae7f0a19a0731323569238c790de1336cd6301f58891ca"
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "936878d1455481ffc8121891ae35dca0465608958bb7e15c8ba1ccbcb3ac6a50"
     },
     "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
@@ -55,7 +55,7 @@
       "helpingwithtech/eggzChromeExtension:src/lib/aiContext.js": "ee6ccf22f1284077d16f2681b016f6432bf918edcfc3b19eab1c41a4e0652903"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/ask/askHints.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/ask/askHints.js": "253df71a4b26398b7f1564fe2fd741a820dda82c1a7dc2cfc7859ce56ae37418"
+      "helpingwithtech/eggzChromeExtension:src/lib/ask/askHints.js": "11e501dd92e62d99e35c6e37c3dbf30d56da89a8f9e63eb01ed674e3ceb64473"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/ask/recentItems.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/ask/recentItems.js": "5aa48b5d34b05a070fd7f6b8d606d716a7d0b02fd6e9f7231c9e4ea2a9c14004"
@@ -79,12 +79,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/searchWords.js": "19db8582f3528c4880f9a3511e2660d5fda111f5898d93d413da842f0493b346"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "28ee776c7660891f9d55199f2d2f88e35660902b6599d29a9565e0bc3d311be5"
+      "helpingwithtech/eggzChromeExtension:src/lib/toolConsent.js": "eac481b164e07b1f22e6cba198b222da93063d4571ffef17b4fe1af440127585"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     }
   },
   "doc": "354c5be621bdf167cea476ca4de86b16bdd90d3e5b9b1d95e784b52d492f6486",
-  "reason": "Read against eggzChromeExtension pull request 1007: a customer cannot choose tabs for eggheadz until ticket 868, so the parts on the changed code are still right."
+  "reason": "Read against eggzChromeExtension PR 1016 at b72ea96e: the chat can now draw a plan card for tabs a person chose, but the extension sends no chosen tabs yet, and without them eggz makes no plan, so no customer can get the card. The PR makes no line on the chat, its permission card or its questions false."
 }

@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "57771337a2d85e031a08b6dd77ba86ea014aa4d3cbd3c2c3bda85eaddfd6e2be"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "aaa6d172e8d6f29b75be13470a64000c364222e5c6895715090ae9e3936425f8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "313f2e1d639212a4dbd94cfaf7df7e9632862efd91ae2ed370a2ef73b441234c"
@@ -106,9 +106,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "ccd8033e7b4eaa36ce92e112894fddc0ff38a86b8e88bae125f15086840ef2aa"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "614683fd44938b1413868f871ad9b3cf3b3a9b1c3b7b95d4ced4ca8ba56599e4"
     }
   },
   "doc": "cb467b2961fa6120816bb1cb1efb3989c46619d4205c017521197e831870fa9f",
-  "reason": "Read against PR 994 (issues 836 and 838): Esc still folds the card, Enter or Space on the pill still opens it, and Esc closes the icon's open menu as the open menu row says. No shortcut changes."
+  "reason": "Read against eggzChromeExtension PR 1086 at d8a7b47b: the PR adds and changes no shortcut, and Undo covers the same actions. No screen lets a person choose tabs for a question before issue 868."
 }

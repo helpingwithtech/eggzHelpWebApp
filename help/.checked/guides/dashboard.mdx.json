@@ -55,7 +55,7 @@
       "helpingwithtech/eggzWebApp:components/data-grid/DataTable.tsx": "253da159892e638f5c944dba8e56313ad5900ed8f6d3a2e2bb20784534082177"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": "e1bff646a07c9bba3004357e8e0f1d7fb60b5033a447c6e3222f1f8de6a496c9"
+      "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": "f2b7a038bccb410763b7b204898f87f385798534ab4ace0a70136c85ca12e9e2"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/useRowOpens.ts": {
       "helpingwithtech/eggzWebApp:components/data-grid/useRowOpens.ts": "bc41eb9997e13fa5e5557f8f6e6b43deb53d40068f755fe2a99e4c264e0e19dd"
@@ -122,5 +122,5 @@
     }
   },
   "doc": "752336737fb28e66d0ff41c56d7224f89211ada55bb218cfc860b40556f3749d",
-  "reason": "Read against eggzWebApp pull request 2821, which holds pull request 2823, merged with main at 8394ce847. The Quote Pipeline total is openQuoteRows, whatever the Expected Close; the percentage goes by the month on the quote's row: Expected Close or the creation date in convex/quotes.ts and convex/lib/quoteUpdate.ts, and the quote date in Xero in convex/xero/syncMutations.ts. The lists behind Owed to you and Bills you need to pay show the open amount and the document's number under Reference, and a line opens its invoice or bill (OutstandingDrilldownTable.tsx, DataTable.tsx, useRowOpens.ts)."
+  "reason": "Still right for eggzWebApp pull request 2742, read against its commit e8357aaf63b06c00eba5180de18407c968afbb43. In ReceiptTable.tsx that pull request changes only the words a person sees when a changed total, or the undo of one, is refused because the tax is above the total. This guide does not speak of a change to an amount in the receipt table. What it says of the table does not change: its place under the upload card and Recent Activity, its eight columns, the choice of which ones show, and a click on a row that opens the receipt."
 }

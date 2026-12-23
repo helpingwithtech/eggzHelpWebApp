@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with eggz"
-version: 13
+version: 14
 created: 2026-03-13
 updated: 2026-12-23
 covers:
@@ -197,7 +197,7 @@ Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC
     1. Click **Skip and see your receipt** under **Connect Xero** (or under the organisation list on **Select a Xero organisation**).
     2. eggz moves to the next screen so you can see your receipt.
 
-    To undo going on without Xero while you are still in the welcome, reload the page to return to **Now connect Xero**. After you leave the welcome, you can connect or disconnect Xero any time in **Settings > Integrations**.
+    If you reload the page on **Select a Xero organisation**, eggz returns to **Select a Xero organisation**. If you skipped Xero and reload the page on any screen after this step, eggz returns to **Now connect Xero** so you can connect Xero after all. After you leave the welcome, you can connect or disconnect Xero any time in **Settings > Integrations**.
   </Step>
 
   <Step title="Review your receipt">
@@ -212,7 +212,7 @@ Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC
     3. If the receipt goes to Xero as already paid, choose a **Bank account (paid from)**. The **Publish to Xero** button stays off until you choose one. If it goes to Xero as an unpaid bill, there is no bank account to choose.
     4. Click **Publish to Xero** (or click **Cancel** to close without publishing).
 
-    - **Bill still to be paid:** If eggz sees that a document is a bill still to be paid, the button is **Record it**. Click **Record it** to open the document in a new tab, where you say whether it is a bill or already paid.
+    - **Bill still to be paid:** If eggz sees that a document is a bill still to be paid, the button is **Record it**. Click **Record it** to open the document in a new tab, where you choose **Record as a bill** or **It's already paid**.
     - **Needs your review:** If eggz couldn't read a receipt with confidence and you added one document, you see **This one needs your review** and click **Review & publish to Xero**. With two or three documents, that document's row says **Needs your review** and has a **Review** button. Either button opens the receipt in a new tab so you can check the details and publish it yourself. Nothing is lost.
     - With one ready receipt, you can also click **or open the full receipt** under **Approve & publish to Xero** to view it in a new tab.
 
@@ -226,7 +226,7 @@ Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC
     2. To open a receipt in a new tab, click **Edit receipt** inside its box.
     3. Click **Continue** to move to the last screen. **Continue** also works while eggz is still reading your receipt.
 
-    - **Bill still to be paid:** If a document looks like a bill still to be paid, the button inside its box is **Record it**. Click **Record it** to open the document in a new tab, where you mark it unpaid or paid. If eggz read no currency, choose the currency first on that page.
+    - **Bill still to be paid:** If a document looks like a bill still to be paid, the button inside its box is **Record it**. Click **Record it** to open the document in a new tab, where you choose **Record as a bill** or **It's already paid**. If eggz read no currency, choose the currency first on that page.
     - **Needs your review:** If eggz couldn't read a receipt with confidence, the receipt is still saved. With one document, you see **This one needs your review**; with two or three, that document's row says **Needs your review**. Click **Review** to open it in a new tab and check the details, or click **Continue** to check it later.
   </Step>
 
@@ -249,22 +249,88 @@ Before you start, have a receipt or bill ready (PDF, JPG, PNG, WebP, GIF or HEIC
 
 Before you start, wait until eggz finishes reading the receipt.
 
-**To change the tax amount, mark it as a bill, or add a missing date:**
+Only a line item's amount can be changed. A line item's name and category cannot be changed on any screen, and the merchant cannot be changed.
 
-1. Open the receipt in a new tab from the welcome (click **Edit receipt**, **Record it**, **Review**, **Review & publish to Xero**, or **or open the full receipt**). You see the receipt beside its image.
-2. Change the tax amount, mark the document as a bill, or add a date if eggz read no date.
-3. Switch back to the welcome tab. Your correction appears without reloading the page.
+While the welcome is open, it updates without a reload when you change a total, change line amounts, add tax on top of the line items, or make a choice on a document that looks like a bill. The welcome never shows a date, does not change when you turn an ordinary receipt into a bill, and keeps **Needs your review** on a receipt that needs review. All of these changes are still saved and appear on the receipt page.
 
-You cannot change the merchant, a date that eggz already read, the total, or the line items on the receipt page.
+#### Set or edit the tax amount
 
-**To change a date that eggz read, the total, or line items:**
+Before you start, open the receipt in a new tab from the welcome (click **Edit receipt**, **Record it**, **Review**, **Review & publish to Xero**, or **or open the full receipt**). You see the receipt beside its image.
 
-1. Go to **Expenses > Receipts** to open the receipts list.
-2. Change the receipt's date or total.
-3. If the new total and two or more line items do not match, eggz opens a box where you correct the line items before it saves.
-4. If the welcome is still open, your correction appears there without reloading the page.
+1. Click **Set GST** (or **Edit GST** if a tax amount is already recorded) beside the tax. **Set GST amount** (or **Edit GST amount**) opens.
+2. Click **Amounts include 10% GST** to fill in one-eleventh of the total, click **No GST on this document** to fill in `0`, or type the amount in **GST amount**. A preview below the field shows the subtotal and GST.
+3. Click **Save GST** (or click **Cancel** to close without saving). eggz saves the tax and shows a confirmation message.
 
-To undo a correction, change the value back in the same place. The merchant cannot be changed.
+- **If the line items no longer agree with the total:** **Reconcile line items** opens before anything is saved. Adjust the lines until **Remaining** is 0, then click **Save**.
+- **If Save GST stays off:** Enter `0` or more, and no more than the receipt total. If the receipt has no amount yet, eggz tells you to enter it in the **Amount** column on **Expenses** first.
+- **To undo:** Click **Edit GST**, enter the previous amount, and click **Save GST**.
+
+#### Add a missing date
+
+Before you start, open the receipt in a new tab from the welcome. When eggz read no date, the receipt page shows a **Needs date** box.
+
+1. If eggz lists matching bank payments, click a **Use** button to set that payment's date right away.
+2. Otherwise, click **Select date** under **Enter the date** (or **Or enter manually**), choose the date, and click **Set date**.
+3. eggz shows **Date set — reports updated** and removes the **Needs date** box.
+
+- **If setting the date fails:** eggz shows an error message under the box and leaves the box open so you can try again.
+- **To change or clear the date later (or undo):** Once a date is set, the **Needs date** box does not come back. Change or clear the date in the **Transaction date** column in **Expenses > Receipts**.
+
+#### Change a date or total
+
+Before you start, go to **Expenses > Receipts** to open the receipts list.
+
+1. Click the date in the **Transaction date** column, or the total in the **Amount** column.
+2. Type the new value, then press **Enter** or click away.
+3. What happens next depends on what you changed:
+   - **Date:** eggz saves the new date.
+   - **Total on a receipt with one line item:** No box opens. eggz updates that line item and the tax to match the new total, and shows a message with an undo button.
+   - **Total on a receipt with two or more line items that do not match:** **Reconcile line items** opens before anything is saved.
+4. In **Reconcile line items**, check **New total** and **Tax**, then edit each amount under **Line items**, or click **Distribute proportionally**, **Split evenly**, or **Add balancing line** (which adds an **Adjustment** line for the difference).
+5. When **Remaining** is 0, click **Save** (or click **Cancel** to close without saving). eggz saves the figures and shows **Receipt total and lines saved.**
+
+- **If Save stays off:** Make sure **New total** and **Tax** hold valid numbers and adjust the lines until **Remaining** is 0.
+- **If the receipt changed in another tab:** eggz keeps **Reconcile line items** open and tells you how much still needs to be reconciled. Adjust the lines and click **Save** again.
+- **To undo:** Click the undo button in the message (for a one-line receipt), or click the same field in **Expenses > Receipts** and change it back.
+
+#### Change a line amount when the total is already right
+
+Before you start, go to **Expenses > Receipts**. This applies to receipts with two or more line items.
+
+1. Click the receipt's total in the **Amount** column, type a different total, and press **Enter** or click away. **Reconcile line items** opens.
+2. In **New total**, type the right total back in.
+3. Under **Line items**, type the right amount for each line until **Remaining** is 0.
+4. Click **Save**. eggz saves the line items and shows **Receipt total and lines saved.**
+
+- **To undo:** Repeat these steps and enter the previous line amounts.
+
+### Record a document as a bill
+
+Before you start, wait until eggz finishes reading the document, then open it in a new tab from the welcome (click **Record it**, **Edit receipt**, **Review**, **Review & publish to Xero**, or **or open the full receipt**). You see the receipt beside its image.
+
+Making a bill creates a draft bill. A draft bill does not count as a bill to pay until you approve it. See [approve a captured bill](/help/guides/expenses#approve-a-captured-bill) to approve it.
+
+**If eggz sees a document that looks like a bill still to be paid:**
+
+1. Under **Record it**, click **Record as a bill** to make a draft bill, or click **It's already paid** to record it as its own expense.
+2. If eggz sees that the purchase might already be in eggz or that the document looks like proof of payment, a note appears before the bill is made. Click **Create the bill anyway** to make the draft bill, or click **Don't make the bill** to stop.
+3. eggz shows **Recorded as a bill.** (or **Recorded as an expense.**).
+
+If you click **It's already paid**, you can still make it a bill later with **This is actually a bill**.
+
+**If an ordinary receipt is really a bill:**
+
+1. Under **Change how this is recorded**, click **This is actually a bill**.
+2. If eggz shows a note that the purchase might already be in eggz or that the document looks like proof of payment, click **Create the bill anyway** to make the draft bill, or click **Keep as expense** to leave it as an expense.
+3. eggz shows **Recorded as a bill.**
+
+**To undo a draft bill:**
+
+1. On the receipt page, click **Undo: don't record it as a bill** (if eggz originally flagged it as looking like a bill) or **Undo — restore as its own expense** (if it was an ordinary receipt).
+2. eggz restores the receipt and deletes the draft bill (if the bill already had activity, eggz keeps the bill and tells you).
+
+- **When undo is gone:** The undo button shows only while the bill is a draft or cancelled. Once the bill is approved, the undo button goes away. If the bill was approved in another tab before you clicked undo, eggz shows **Couldn't undo the change.**
+- **If making the bill fails:** If you are offline or eggz cannot create the bill, eggz shows an error message and leaves the receipt unchanged.
 
 ### Set up an email address for receipts
 
@@ -306,13 +372,24 @@ Gmail is not part of the welcome. To add it, go to **Settings > Integrations**. 
 
 ### Connect Xero later from Settings
 
-Before you start, have your Xero sign-in details ready.
+Before you start, you must have admin permission to connect or disconnect Xero (otherwise the **Xero** card tells you to ask an admin), and have your Xero sign-in details ready.
+
+**To connect Xero:**
 
 1. Go to **Settings > Integrations**.
-2. On the Xero card, click **Connect**.
+2. On the **Xero** card, click **Connect**. eggz opens Xero.
 3. Sign in to Xero, authorise eggz, and choose your Xero organisation if asked.
+4. eggz returns you to **Settings > Integrations**, shows **Xero connected.**, and starts syncing your Xero data.
 
-To undo this later, return to **Settings > Integrations** and click **Disconnect Xero** on the Xero card.
+**To disconnect Xero:**
+
+1. Go to **Settings > Integrations**.
+2. On the **Xero** card, open the three-dots menu and click **Disconnect Xero**. **Disconnect Xero?** opens.
+3. Click **Disconnect Xero** to confirm (or click **Keep it connected** to leave it connected). eggz stops syncing with Xero for everyone in your organisation.
+
+- **If some Xero data does not sync:** eggz shows an error notice on the **Xero** card. Click **Xero settings** on the card to refresh what is missing.
+- **If the connection expires or Xero stops answering:** Click **Reconnect** on the **Xero** card and sign in to Xero again.
+- **If disconnecting fails:** eggz shows an error notice on the **Xero** card and keeps the connection.
 
 ## What happens next
 

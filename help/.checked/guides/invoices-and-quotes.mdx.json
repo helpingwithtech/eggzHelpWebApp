@@ -52,10 +52,13 @@
       "helpingwithtech/eggzWebApp:components/forms/CreateQuoteForm.tsx": "43eeabaaae6a005bd840b2a9b8fb62cb5bf2a2fcd1ed77b97d481aaa015ae9da"
     },
     "helpingwithtech/eggzWebApp:components/forms/EditInvoiceForm.tsx": {
-      "helpingwithtech/eggzWebApp:components/forms/EditInvoiceForm.tsx": "d08978579f7d6b3827049cb8327faa6c0db1e922b6af6179e36560b784776ec9"
+      "helpingwithtech/eggzWebApp:components/forms/EditInvoiceForm.tsx": "b797d71c3ea838aa234dd83f19edd32a4bd0056b0f31984ccd9743f82a22b6c5"
     },
     "helpingwithtech/eggzWebApp:components/forms/LineItems.tsx": {
       "helpingwithtech/eggzWebApp:components/forms/LineItems.tsx": "2dec641447881db7950bf477a751cca16500fcf97e2e4a90754929199b0added"
+    },
+    "helpingwithtech/eggzWebApp:components/forms/lineCoding.ts": {
+      "helpingwithtech/eggzWebApp:components/forms/lineCoding.ts": "b49ee9cf32343a6c975d07de8748ec4f046629c376ea9d5fc3341f72b8e0e6b2"
     },
     "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": {
       "helpingwithtech/eggzWebApp:components/invoices/VoidInvoiceDialog.tsx": "edcdd75384550d69cf3dcc12d6a8007808303c22d3e16e174acf42ac27554cef"
@@ -97,6 +100,6 @@
       "helpingwithtech/eggzWebApp:lib/reporting/owedInvoicesView.ts": "b4b282d90a91fb613481b8173c1ed25a304fad6d573b289c7266b7dbc9d2cfbc"
     }
   },
-  "doc": "2d29351c183ec3ffec11e324191040bf9fbbff54170dcad3e6b60388c12ab4b8",
-  "reason": "Read against eggzWebApp pull request 2821, which holds pull request 2823, merged with main at 8394ce847. The Quote Pipeline total is every open quote the person can see, whatever its month (getPipelineSummary, openQuoteRows), and the chart holds this month and the five months before it by the month on the quote's row (getDirectionTrend, enumerateDirectionRows), so the total and the last month of the chart can be different figures."
+  "doc": "3388d48b2abd850a2f7270ee0643e44f2585c31eee52021853e098e648faf19d",
+  "reason": "Read against eggzWebApp pull request 2825 at 2ac60a1b6. On Edit invoice, a line item with no tax rate is taxed at one rate that the form works out from the invoice as it was saved (openedTaxPercent in EditInvoiceForm, taxOnLinesWithoutRate in lineCoding, openingTaxPercent). That rate reads only the opening lines, so a line item added, or a tax rate picked or changed on another line item, does not move it. A new quantity, unit price or Disc is taxed at that same rate, and invoices.update saves the same figures."
 }

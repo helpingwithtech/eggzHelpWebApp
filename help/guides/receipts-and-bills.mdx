@@ -2,7 +2,7 @@
 title: "How Xero receipts become expenses"
 description: "eggz turns each Xero receipt into an expense, or keeps it as proof of payment on a bill, so the same purchase is never included twice."
 icon: "link"
-version: 14
+version: 15
 created: 2026-07-08
 updated: 2026-12-24
 covers:
@@ -342,7 +342,7 @@ The button at the top of the page matches the stage:
 - **Needs review (no date) → Add a date.** Jumps to the date fix on the same page — see [Receipts without a date](/help/guides/receipt-dates).
 - **Looks like a bill →** no top button — its two buttons are in the **Record it** box (see *Looks like a bill* on this page).
 - **Recorded as a bill / Proof of payment → View bill.** Opens the bill eggz made from the document, or the bill the receipt pays.
-- **Published to Xero → View bill** (only when the receipt is linked to a bill in eggz). A receipt that went to Xero as a Spend money transaction has no top button.
+- **Published to Xero → View bill** (only when the receipt is linked to a bill in eggz). A receipt that went to Xero as a Spend money transaction has no top button until you record it as a bill in eggz with **This is actually a bill**. It is then linked to that bill, its stage stays **Published to Xero**, and **View bill** is at the top.
 - **Expense →** no top button — publishing is its own **Publish to Xero** step further down the page, so it never competes for the same slot. The panel says *"Publish it to Xero below when you're ready."*
 - **When reading failed →** no top button — when there is a button for the stage, it is in the **Process** panel.
 
@@ -449,7 +449,7 @@ There is no third button to leave the document out. **Don't make the bill** appe
 
 ### This is actually a bill
 
-Sometimes what eggz recorded as an expense is really a bill: money you still owe, not money already spent. Before you start, make sure the receipt has a readable total (entered in the **Amount** column of the Receipts list on **Expenses**) and a currency (picked in the **Currency** list in the **Process** panel), and is not a statement, already in Xero, or linked as a supporting document.
+Sometimes what eggz recorded as an expense is really a bill: money you still owe, not money already spent. Before you start, make sure the receipt has a readable total (entered in the **Amount** column of the Receipts list on **Expenses**) and a currency (picked in the **Currency** list in the **Process** panel), and is not a statement, already in Xero as a bill, or linked as a supporting document — a receipt in Xero as a Spend money transaction still has **This is actually a bill**, and its stage stays **Published to Xero** (see [You always have the final say](#you-always-have-the-final-say)).
 
 1. Open the receipt page for an expense or a receipt that needs a decision, and go to **Change how this is recorded**.
 2. Click **This is actually a bill**.

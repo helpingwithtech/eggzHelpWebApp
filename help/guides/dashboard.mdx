@@ -2,7 +2,7 @@
 title: "Dashboard and Navigation"
 description: "Navigate the eggz dashboard, read analytics widgets for revenue and expenses, and find key features across desktop and mobile layouts."
 icon: "chart-line"
-version: 3
+version: 5
 created: 2026-03-13
 updated: 2026-12-23
 covers:
@@ -40,6 +40,12 @@ covers:
   - helpingwithtech/eggzWebApp:components/dashboard/ShowAllDetailsLink.tsx
   - helpingwithtech/eggzWebApp:lib/reporting/showAllDetails.ts
   - helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts
+  - helpingwithtech/eggzWebApp:convex/quotes.ts
+  - helpingwithtech/eggzWebApp:convex/lib/quoteUpdate.ts
+  - helpingwithtech/eggzWebApp:components/data-grid/DataTable.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/useRowOpens.ts
+  - helpingwithtech/eggzWebApp:convex/lib/analytics.ts
+  - helpingwithtech/eggzWebApp:convex/lib/spendByCategory.ts
 ---
 Updated 23 Dec 2026.
 
@@ -56,7 +62,7 @@ The top of the dashboard shows four summary widgets. Revenue and Monthly Spend s
 | **Revenue** | Total inbound income | Invoices from Xero and approved invoices you create in eggz |
 | **Monthly Spend** | Total outbound expenses, leaving out [drawings, loans and assets](/help/guides/reporting-views#what-spending-leaves-out) | Receipts + Bills from Xero and approved bills you create in eggz |
 | **Expense Breakdown** | Spending by category, leaving out drawings, loans and assets | Categorised receipt and bill line items. Bills without line detail (common for Xero-synced bills) are included as whole documents |
-| **Quote Pipeline** | Total value of every open quote (draft, sent or accepted, with no invoice yet), whatever its Expected Close date. The percentage compares this month's open quotes with last month's — using the Expected Close date for quotes created in eggz, and the quote date in Xero for quotes synced from Xero | Quotes from Xero and quotes you create in eggz |
+| **Quote Pipeline** | Total value of every open quote (draft, sent or accepted, with no invoice yet), whatever its Expected Close date. The percentage compares this month's open quotes with last month's — using the Expected Close date (or the date it was created if it has none) for quotes not in Xero, and the quote date in Xero for quotes in Xero (including quotes published to Xero from eggz) | Quotes from Xero and quotes you create in eggz |
 
 On the **Outstanding** view, three cards take new names: Revenue becomes **Owed to you**, Monthly Spend becomes **Bills you need to pay**, and Expense Breakdown becomes **Outstanding by category**. They show how overdue things are instead of months. See [Understanding your three reporting views](/help/guides/reporting-views).
 

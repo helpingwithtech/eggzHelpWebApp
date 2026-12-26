@@ -16,7 +16,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "528f911629aaad89e874d3e3ae553dc0b866ef377f2c792290810fa8178bc42f"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2de7aa9c9b436c81781fdd38c9af54dc8c95a2106e5e5ed19b93aa0019f84c19"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "c109eab19d1eb93679f527c51c484fe118ce25bd28e0be3d50a983dbfa812b87"
@@ -64,7 +64,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/eggheadz/TabPlanCard.jsx": "aac346f7d60b3a40af4b03af7113c4371145838e3829c3a53396c0bdf9e0f87f"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "40380948b4728599bc00208389ef39f11bdd61bab541995d6eff77d5c04d3081"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "6d22f397eef630f8c16c52d004674e2c72263eb7513ff0a06fca3b1cb6fac57a"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/ai/useChosenPageReads.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/ai/useChosenPageReads.js": "9bd39d9d0c7e4bd5590b9d3afbd90f4dd7519b9fdaa359fa0c603e673dab4847"
@@ -88,6 +88,6 @@
       "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "82623c226d8ad5c0e3a17ea2144039ac882ac9f15e3f586cbdcb0acc2f43eda2"
     }
   },
-  "doc": "05e216a221ec6c005fedb906d49581661292377fd12d93f4939eb44d1f705e08",
-  "reason": "The three ways, the drag that does nothing between screens and the label that stays in the card on the next tab or page match extension PR 1091, and covers now names EggzCrmChat.jsx, which decides when the label goes."
+  "doc": "fa4e9fbdc57af3c561a3b7812031b264bb759be40d95bf26bdfcc8c7375ace96",
+  "reason": "The rows no longer draw the green saved tick and the guide no longer names it. The green dot is still drawn on the active tab of each window, and the chat still gets the titles and addresses of open web pages, with incognito tabs left out."
 }

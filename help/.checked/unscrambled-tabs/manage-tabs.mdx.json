@@ -16,7 +16,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "528f911629aaad89e874d3e3ae553dc0b866ef377f2c792290810fa8178bc42f"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2de7aa9c9b436c81781fdd38c9af54dc8c95a2106e5e5ed19b93aa0019f84c19"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
@@ -37,7 +37,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "57bf0103b6374142b92279150975340e9ccb0c949417ffe006f92da487dcee47"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "40380948b4728599bc00208389ef39f11bdd61bab541995d6eff77d5c04d3081"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "6d22f397eef630f8c16c52d004674e2c72263eb7513ff0a06fca3b1cb6fac57a"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "7370418115d8bd9d644b2b2474ab0aa9bf16936fc8816e9933d0474d0a6d3163"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read the parts on the Open Tabs list, Close duplicates and Free memory against the store change of PR 1091: it only keeps the tabs chosen for a question in the floating card from one page to the next, and renames, closes, sleeps and saves nothing."
+  "reason": "The change only takes the green saved tick out of the Open Tabs rows. This guide never names the tick, and Rename tab, the moon button, the moon on a sleeping tab and Close duplicates work as before."
 }

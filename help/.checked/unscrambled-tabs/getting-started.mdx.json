@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "528f911629aaad89e874d3e3ae553dc0b866ef377f2c792290810fa8178bc42f"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2de7aa9c9b436c81781fdd38c9af54dc8c95a2106e5e5ed19b93aa0019f84c19"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
@@ -44,5 +44,5 @@
     }
   },
   "doc": "04b0af3504255b452cd489034e1afa8a8e9bab3eeedf38e6f73db2e3436416b6",
-  "reason": "Read the steps in the card and side panel against the store change of PR 1091: it only keeps the tabs chosen for a question in the floating card from one page to the next, and the first workspace, Open Tabs and dashboard steps work as written."
+  "reason": "The change only takes the green saved tick out of the Open Tabs rows. This guide never names the tick, and the Move menu, the Copy to workspace icon and dragging a row work as before."
 }

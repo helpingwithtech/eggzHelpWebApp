@@ -25,7 +25,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx": "3e66e886d2f505c2103795263ea080f429716ee5e09a321b71b1534ec8a33fe6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "528f911629aaad89e874d3e3ae553dc0b866ef377f2c792290810fa8178bc42f"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2de7aa9c9b436c81781fdd38c9af54dc8c95a2106e5e5ed19b93aa0019f84c19"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
@@ -85,7 +85,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/DashboardSidebar.jsx": "0cd642f9728c8d0a46fcc255d8d5b9f740687ace95002e1b389b603681822116"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "40380948b4728599bc00208389ef39f11bdd61bab541995d6eff77d5c04d3081"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "6d22f397eef630f8c16c52d004674e2c72263eb7513ff0a06fca3b1cb6fac57a"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "3c232552439c3f226028154502f92504850c4970e8b35b0792f5ddbbad63f440"
@@ -113,5 +113,5 @@
     }
   },
   "doc": "b94344cad6ba9e72f435a20adf06545686230e80cf37a8609de72bc0b01f2265",
-  "reason": "Read the row on the icons above the ask bar against SelectionDock.jsx, useAskAbout.js and AskBar.jsx of PR 1091: Ask, Group tabs, Free memory and Close stand in that order, now in the floating card too, and the arrow keys, Home and End move between them. The change adds no key."
+  "reason": "The change only takes the green saved tick out of the Open Tabs rows. No key or click changed, and the ticks this guide names are in the sidebar, in Tasks and on the Stripe billing page."
 }

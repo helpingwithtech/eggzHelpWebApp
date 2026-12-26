@@ -13,7 +13,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "528f911629aaad89e874d3e3ae553dc0b866ef377f2c792290810fa8178bc42f"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2de7aa9c9b436c81781fdd38c9af54dc8c95a2106e5e5ed19b93aa0019f84c19"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
@@ -101,5 +101,5 @@
     }
   },
   "doc": "4ac254e66755d420a14cb87a824ceb9fb6f00a735bd8531ea645e1bd131b5cdf",
-  "reason": "The sentence that all three ways work the same in the side panel, on the dashboard and in the floating card matches AskBar.jsx and useAskAbout.js of extension PR 1091, and covers now names useAskAbout.js, SelectionDock.jsx and TabGroupRow.jsx, which hold the places and the names of Ask and Ask about this group."
+  "reason": "The change only takes the green saved tick out of the Open Tabs rows. This guide never names the tick, and selecting tabs, Ask and the group menu work as before."
 }

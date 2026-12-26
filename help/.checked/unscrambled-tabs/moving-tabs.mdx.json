@@ -37,7 +37,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarRail.jsx": "ec7bb3133886a60da70c886b3b55a16af562698dcdd9b8844518d95c73ec4e7c"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "7370418115d8bd9d644b2b2474ab0aa9bf16936fc8816e9933d0474d0a6d3163"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "95da12119a7762a79bda3e062ebd1a15e1d607afd91be114e71436e98e9ba75e"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/commands.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/commands.js": "007a1c61bf461124c8d373da29cf0a13ec34487ee2e910ad88e28d63b06c0a3a"
@@ -56,5 +56,5 @@
     }
   },
   "doc": "a613c52e22743612f32d8588504f03bc04b60eeead72528c0266fa61bdbe0383",
-  "reason": "Read the section on moving chosen tabs against PR 1091: Ask, Ask about this group and a drag of the group heading onto the ask bar now work in the floating card as in the side panel and on the dashboard, so the sentence that names no exception is right in all three, and nothing moves before the gold button."
+  "reason": "Only the address on a ticked row in a workspace's Tabs pane is brighter in dark mode. Selecting rows, dragging, Open in new tab, Remove tab and Undo work as the guide says, and the apply button is still gold. Read against eggzChromeExtension PR 1105 at 6fd07fb7. The other covered files are the same as at the last stamp."
 }

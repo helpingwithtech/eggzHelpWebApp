@@ -16,7 +16,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": "e4a884b5b1fcabc85b51b4bb5b05510bafc33a7ec386973d075333affbf9c7b9"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "00028e191c06deb919b2b6ba8fa25f17ce77fbff61a5f30e9a0698773d01a13c"
+      "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "af81a44b30f605bc7846b11ad2d81c5f190b87d5aecdb04acfde0fd0f18dee97"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/BillingSettings.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/settings/BillingSettings.jsx": "a8ef0279aaffb9515d920b7bb35d8e52655c64dead236a2fecc0b5722531552a"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "f5fb2bc32b3362aea15718074df85468db28a02e005847b8edea27ce3490d250",
-  "reason": "Read the part Your privacy, plainly against PR 1091: names and web addresses are shared by default, and page content goes only for a page the person chose and asked about, or approved. The floating card follows the same two cases, and Wipe all data clears the chosen tabs that the card now keeps."
+  "reason": "Only the Save button and the not set words in Advanced settings change colour, in dark mode. Both labels are the same, and both read more clearly, which fits the line that both themes are designed for comfortable contrast. Read against eggzChromeExtension PR 1105 at 6fd07fb7. The other covered files are the same as at the last stamp."
 }

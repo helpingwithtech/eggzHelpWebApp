@@ -19,10 +19,10 @@
       "helpingwithtech/eggzWebApp:components/dashboard/PipelineWidget.tsx": "4feb1a05aeadaa8cbb5f1af320393f3420857c28ea16904b560bd212114e4de9"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/invoice-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/invoice-columns.tsx": "c13f42066d4fe2d459e673fceafbc04d42e9d5a1f880d43c8b12d7846fc9f1cb"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/invoice-columns.tsx": "9a122bae2d76dfd54aff28f0950d3274be9fb45abaecea0a1081b27d1eab243b"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/quote-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/quote-columns.tsx": "b9c886e938dfe079fc938fc218083497fefd2214215a152fa68f2c52459a1933"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/quote-columns.tsx": "97913c1051e19456fc9d4732dcb5bd706f68be587e836a618fb542040d34fb54"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/tables/InvoiceTable.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/tables/InvoiceTable.tsx": "519ee500047de67afb58556e2902f27d93739d721b6127ba5cd3ac49b9a01c96"
@@ -101,5 +101,5 @@
     }
   },
   "doc": "9ce1b8ca75b35aacceeb8992c34e6f08bb8739cd8b2596939125f35438390e68",
-  "reason": "Version 17 is still right, read against eggzWebApp pull request 2788 merged with main at 96983f845 (#2662). Voiding an invoice moved to code that a bill shares, with the same steps, the same button to unapply payments and void, and the same note on an unapplied payment. The new action and notes in the Settlement card and the new Activity labels are for bills only. The invoice and quote forms are not changed by that pull request."
+  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. One class changed in each of the invoice and quote column files: the text of the DRAFT label is lighter in dark mode. The statuses the guide lists, the row actions, and the steps to edit, void, delete and convert are not touched, and the guide does not describe the colour of a status."
 }

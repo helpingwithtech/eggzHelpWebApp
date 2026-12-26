@@ -37,10 +37,10 @@
       "helpingwithtech/eggzWebApp:components/data-grid/TableToolbar.tsx": "679769925fa45d0e844ca6a79231c25c7c779ad365eb4aa499b13c719062cc18"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/account-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/account-columns.tsx": "08c294661eea465a1cadf4d8eeb8e5ba13b169ca067440937dd89088fb44ed09"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/account-columns.tsx": "bf754e103848817e5bc489b2c607db592c444ba9a42166b3a3ddc43a93a9a659"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/contact-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/contact-columns.tsx": "b7f8fde0d2813c60f8d4db245a8783976eeedb6c2e3494186b5b47b5f0fa499a"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/contact-columns.tsx": "a0dfed27fa207b73a29ce342526285a45be5090a1e69c3e8232efdc81beb1859"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/tables/AccountTable.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/tables/AccountTable.tsx": "a071d4e72f4d3a87c6afbea82a3033d26964e0f6a7655e8b63004e60f13123cf"
@@ -103,7 +103,7 @@
       "helpingwithtech/eggzWebApp:components/navigation/DesktopMenu.tsx": "ffe60b16217a9627548258d16c3de39d59bc962a751595f279fb891412130bad"
     },
     "helpingwithtech/eggzWebApp:components/navigation/MobMenu.tsx": {
-      "helpingwithtech/eggzWebApp:components/navigation/MobMenu.tsx": "310becabb6cb78fa46bb0201827d9e17cc6de1e544f364ad99a80acf1a9dd75d"
+      "helpingwithtech/eggzWebApp:components/navigation/MobMenu.tsx": "a7bf2a6086b46878f093effb5b6bbca7257e33260153cdf4bbe5ef43d4976954"
     },
     "helpingwithtech/eggzWebApp:components/navigation/menu-types.ts": {
       "helpingwithtech/eggzWebApp:components/navigation/menu-types.ts": "f2c2413b49467df7944c9b5e0e02cc62c01911054534dec1d8dc8eca2aebace5"
@@ -149,5 +149,5 @@
     }
   },
   "doc": "f0f0005049452f65bee70653aa431178c51d425273a169ad35443a0cc99d03a8",
-  "reason": "ReceiptResolutionPanel.tsx only gained the label Recorded as a bill for a document that eggz made a bill from. The guide uses that panel for the supplier name on a receipt, which still opens the supplier's page, and it names no receipt stage."
+  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. The Closed label for a customer, the ARCHIVED label for a contact and the small descriptions in the phone menu get lighter text in dark mode only. The status words, the menu entries and their order are the same. The red for overdue figures and for the message in the delete window did not change."
 }

@@ -22,7 +22,7 @@
       "helpingwithtech/eggzWebApp:components/dashboard/CategoryWidget.tsx": "58d3641d70bf6e5f150560da7f238c5e3a89fe0f0d8f4c8e2fccd7e3efa0ef2a"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/DashboardHome.tsx": {
-      "helpingwithtech/eggzWebApp:components/dashboard/DashboardHome.tsx": "cfc6887c9543436ed1078037cafdadfe1893c070dda5044ff4a24c1f706016ee"
+      "helpingwithtech/eggzWebApp:components/dashboard/DashboardHome.tsx": "bef4559a5457ba476e599720a6ec5fa3f52c887f45d41e7e6a8b78343cd1e29d"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/LedgerDrilldownTable.tsx": {
       "helpingwithtech/eggzWebApp:components/dashboard/LedgerDrilldownTable.tsx": "9530eb7c944075f4abd28239c6ec3e0a0bf83287b9a41910cd02ce93902b8ab4"
@@ -31,7 +31,7 @@
       "helpingwithtech/eggzWebApp:components/dashboard/MoneyColumns.tsx": "0fde37b0ed6597960f7700c66654f638360f89146bb1233f5625abeb569557db"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx": {
-      "helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx": "2c7fbf99d713716a70e35606cbef34b8260070d117dcfa2a074aa0becfc46a1f"
+      "helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx": "c94c2dca63c2fe2ba2d06ec476eedac09dd64bf08c1925d72583c49a0a07eddb"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/PaymentsDrilldownTable.tsx": {
       "helpingwithtech/eggzWebApp:components/dashboard/PaymentsDrilldownTable.tsx": "db0f15950ba3f3a128857c88d960da5d6faa0dce5fea3612a21163ab0936e792"
@@ -73,7 +73,7 @@
       "helpingwithtech/eggzWebApp:components/navigation/DesktopMenu.tsx": "ffe60b16217a9627548258d16c3de39d59bc962a751595f279fb891412130bad"
     },
     "helpingwithtech/eggzWebApp:components/navigation/MobMenu.tsx": {
-      "helpingwithtech/eggzWebApp:components/navigation/MobMenu.tsx": "310becabb6cb78fa46bb0201827d9e17cc6de1e544f364ad99a80acf1a9dd75d"
+      "helpingwithtech/eggzWebApp:components/navigation/MobMenu.tsx": "a7bf2a6086b46878f093effb5b6bbca7257e33260153cdf4bbe5ef43d4976954"
     },
     "helpingwithtech/eggzWebApp:components/navigation/NotificationInbox.tsx": {
       "helpingwithtech/eggzWebApp:components/navigation/NotificationInbox.tsx": "014ad691578f218289c0a25451a8d2ec4907f2d9555cb724f140433256b32c14"
@@ -115,12 +115,12 @@
       "helpingwithtech/eggzWebApp:convex/quotes.ts": "adec42b4bf6f5011a9781c36344cd08ff9888dd9022b917d827aad421070bd7e"
     },
     "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": {
-      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "7c47d460d9f826306fb7372516a9415df128ed9e51751a4be69bcfb77fbc6fe8"
+      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "7c9e958e2205b375caafd5f786b59b8fac3dd06361c25784fe4255edce68c267"
     },
     "helpingwithtech/eggzWebApp:lib/reporting/showAllDetails.ts": {
       "helpingwithtech/eggzWebApp:lib/reporting/showAllDetails.ts": "d71adaaf2c3e30efdc52edaf927927a1f761af170ee60f4eb40feb2f550baf0a"
     }
   },
   "doc": "752336737fb28e66d0ff41c56d7224f89211ada55bb218cfc860b40556f3749d",
-  "reason": "Version 5 is still right, read against eggzWebApp pull request 2788 merged with main at 404d0d7f7 (#2662). In spendByCategory.ts that pull request only changes which record a payment with no known month is named by; in syncMutations.ts it changes the payments on a bill recorded from a receipt. The four cards, where each takes its amount from, and the lists stay as the guide says."
+  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. Recent Activity gets a card background in dark mode, the Undated label and the phone menu descriptions get lighter text, and nothing moves or is renamed. The dark mode toggle still switches between the two themes. syncMutations.ts, changed on main and not by 2890, moves the write of one Xero bank transaction into a function with the same writes, skips and counts, so the figures on the cards are the same."
 }

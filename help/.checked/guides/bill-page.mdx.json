@@ -34,7 +34,7 @@
       "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": "69e6c3d4923da21b9e2c1d952ca20158de215012b99381f25394fed95d0b0f06"
     },
     "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "0fbaefe2f1f236d06e911bb0312023edf1f7c0c036eb64a849312c4119367ffb"
+      "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "09bee17c9a792fa4fc7c534ded1b5cf8836f779f1463d525eb44bdb4302e7b16"
     },
     "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a895758eb84e0c2649b3cb82e7456c21902c1de00b7ec9dc8d1edc4f2690263f"
@@ -109,7 +109,7 @@
       "helpingwithtech/eggzWebApp:convex/lib/recordPayment.ts": "842e0b2969fe649227d7883a3576d4ade0aa8552f99711c5789d563c3e99e530"
     },
     "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": {
-      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "7c47d460d9f826306fb7372516a9415df128ed9e51751a4be69bcfb77fbc6fe8"
+      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "7c9e958e2205b375caafd5f786b59b8fac3dd06361c25784fe4255edce68c267"
     },
     "helpingwithtech/eggzWebApp:lib/billWords.ts": {
       "helpingwithtech/eggzWebApp:lib/billWords.ts": "18e4034ff3274efe9bf7acb3ed6c0473b79302e34bf223c37b847aaaa12bfd06"
@@ -119,5 +119,5 @@
     }
   },
   "doc": "7ce19b1be784082e93bc9674c062445bb3068a406da26cfb08ed173b927a7194",
-  "reason": "Second documents review against web pull request 2837 at 955c314b9: the two redrafted points (when No document attached shows on a bill made from a receipt, and the order that publishes a receipt whose payment was removed and counts the purchase once in Cash) are true of the code, and the covers list now names the receipt page, its Resolve menu and the Publish to Xero card."
+  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. In DocumentEmbed.tsx the hint under No document attached is no longer faded in dark mode; its words, when it shows, and Open in new tab are as the guide describes. The guide names grey only for buttons that cannot be pressed yet, and that did not change. syncMutations.ts, changed on main and not by 2890, moves the write of one Xero bank transaction into a function with the same writes, skips and counts."
 }

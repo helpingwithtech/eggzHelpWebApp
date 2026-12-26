@@ -25,7 +25,7 @@
       "helpingwithtech/eggzWebApp:components/dashboard/MoneyColumns.tsx": "0fde37b0ed6597960f7700c66654f638360f89146bb1233f5625abeb569557db"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx": {
-      "helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx": "2c7fbf99d713716a70e35606cbef34b8260070d117dcfa2a074aa0becfc46a1f"
+      "helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx": "c94c2dca63c2fe2ba2d06ec476eedac09dd64bf08c1925d72583c49a0a07eddb"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/PaymentsDrilldownTable.tsx": {
       "helpingwithtech/eggzWebApp:components/dashboard/PaymentsDrilldownTable.tsx": "db0f15950ba3f3a128857c88d960da5d6faa0dce5fea3612a21163ab0936e792"
@@ -80,5 +80,5 @@
     }
   },
   "doc": "7a7af6e48a0f3d6ebd23ffccc6db8ac1866ccdc3102b939382bdd702a7b09644",
-  "reason": "Version 3 is still right, read against eggzWebApp pull request 2788 merged with main at 404d0d7f7 (#2662). Cash still counts a payment in the month of its date and leaves out a receipt with no date, now also when that receipt was recorded as a bill. Accrual counts approved bills only, a voided bill leaves both what is owed and Accrual, and Outstanding does not change."
+  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. In the list behind the Outstanding cards, the Undated label has lighter text in dark mode. The guide does not describe that label or any colour. The groups by days overdue, the remaining amounts and what each view includes come from code that did not change."
 }

@@ -1,8 +1,8 @@
 ---
 title: "Open Tabs view"
-version: 32
+version: 36
 created: 2026-06-15
-updated: 2026-12-23
+updated: 2026-12-27
 covers:
   - helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx
   - helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx
@@ -37,7 +37,7 @@ description: "See every open tab in every Chrome window in one list: jump to a t
 icon: "table-columns"
 keywords: ['open tabs', 'all tabs', 'save window', 'suspend others', 'close duplicates', 'tab groups', 'organize']
 ---
-Updated 23 Dec 2026.
+Updated 27 Dec 2026.
 
 You know the tab is open. You just cannot find which of your four windows it is in.
 
@@ -81,7 +81,7 @@ Click any row and you go straight to that tab, even if it is in another window. 
 
 **Copy to workspace** doesn't appear on a row in **Open Tabs** for incognito tabs or Chrome pages. After a copy, a message with an **Undo** button shows for 10 seconds. Click **Undo**, or press **⌘Z** on a Mac (**Ctrl+Z** on Windows and Linux) while the message shows, to undo the copy. After 10 seconds a copy has no **Undo**, so open the dashboard, go to the **Tabs** pane of that workspace, hover the page and click **Remove tab**. If that workspace was showing in another window, the copy also opened a tab there, so close that tab instead. **Save as resource** shows once you have at least one workspace.
 
-Two small markers help you triage. A green dot means that tab is front-and-centre in its window. A green check means it is already saved in the workspace you are viewing.
+A green dot marks the current tab.
 
 On the dashboard you can drag any row onto a workspace in the sidebar to file the tab there. Hold **⌥ Option** (**Alt** on Windows and Linux) as you let go to copy instead of move, and you can undo a drop on a workspace for ten seconds afterwards. In the card and side panel, your workspaces are on another tab, so use the row's **Copy to workspace** icon or **Move** menu instead. See [Moving tabs](/help/unscrambled-tabs/moving-tabs).
 
@@ -237,7 +237,7 @@ One click closes the extras across every window. A message says how many it clos
 
 ## eggheadz knows about these tabs too
 
-The same open tabs feed into [eggheadz, the AI assistant](/help/unscrambled-tabs/ai-and-search), so you can ask the chat something like *"which of my open tabs haven't I saved yet?"* and it knows the answer, because it can see the same list you can.
+You can ask [eggheadz, the AI assistant](/help/unscrambled-tabs/ai-and-search), which open tabs are about a subject or on a website, such as *"which of my open tabs are about invoices?"* eggheadz can't read your incognito tabs.
 
 ### Ask eggheadz about chosen tabs
 

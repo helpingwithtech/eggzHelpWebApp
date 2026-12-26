@@ -119,5 +119,5 @@
     }
   },
   "doc": "7ce19b1be784082e93bc9674c062445bb3068a406da26cfb08ed173b927a7194",
-  "reason": "Pull request 2890 changed one dark mode text class in components/DocumentEmbed.tsx, and Open in new tab still works as the guide says. In convex/xero/syncMutations.ts the code that saves one bank transaction from Xero moved into its own function, with the same writes and results. No step, label or message in the guide changed."
+  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. In DocumentEmbed.tsx the hint under No document attached is no longer faded in dark mode; its words, when it shows, and Open in new tab are as the guide describes. The guide names grey only for buttons that cannot be pressed yet, and that did not change. syncMutations.ts, changed on main and not by 2890, moves the write of one Xero bank transaction into a function with the same writes, skips and counts."
 }

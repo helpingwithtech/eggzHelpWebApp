@@ -101,5 +101,5 @@
     }
   },
   "doc": "9ce1b8ca75b35aacceeb8992c34e6f08bb8739cd8b2596939125f35438390e68",
-  "reason": "Pull request 2890 changed only the dark mode text colour of the DRAFT label in invoice-columns.tsx and quote-columns.tsx. The status names, the cells a person can edit and the steps in the guide did not change."
+  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. One class changed in each of the invoice and quote column files: the text of the DRAFT label is lighter in dark mode. The statuses the guide lists, the row actions, and the steps to edit, void, delete and convert are not touched, and the guide does not describe the colour of a status."
 }

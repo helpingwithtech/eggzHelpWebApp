@@ -122,5 +122,5 @@
     }
   },
   "doc": "752336737fb28e66d0ff41c56d7224f89211ada55bb218cfc860b40556f3749d",
-  "reason": "Pull request 2890 changed only dark mode text classes in DashboardHome.tsx, OutstandingDrilldownTable.tsx and MobMenu.tsx. Recent Activity keeps its place and its words. In convex/xero/syncMutations.ts the code that saves one bank transaction from Xero moved into its own function, with the same writes and results. What the guide says is still true."
+  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. Recent Activity gets a card background in dark mode, the Undated label and the phone menu descriptions get lighter text, and nothing moves or is renamed. The dark mode toggle still switches between the two themes. syncMutations.ts, changed on main and not by 2890, moves the write of one Xero bank transaction into a function with the same writes, skips and counts, so the figures on the cards are the same."
 }

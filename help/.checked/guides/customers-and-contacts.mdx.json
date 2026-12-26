@@ -149,5 +149,5 @@
     }
   },
   "doc": "f0f0005049452f65bee70653aa431178c51d425273a169ad35443a0cc99d03a8",
-  "reason": "Pull request 2890 changed only dark mode text colours in account-columns.tsx, contact-columns.tsx and MobMenu.tsx. The columns, the status names, the menus and the steps in the guide did not change."
+  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. The Closed label for a customer, the ARCHIVED label for a contact and the small descriptions in the phone menu get lighter text in dark mode only. The status words, the menu entries and their order are the same. The red for overdue figures and for the message in the delete window did not change."
 }

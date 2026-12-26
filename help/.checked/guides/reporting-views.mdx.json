@@ -80,5 +80,5 @@
     }
   },
   "doc": "7a7af6e48a0f3d6ebd23ffccc6db8ac1866ccdc3102b939382bdd702a7b09644",
-  "reason": "Pull request 2890 changed only the dark mode text colour of one label in OutstandingDrilldownTable.tsx. The three views, what each one counts and the lists behind the cards did not change."
+  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. In the list behind the Outstanding cards, the Undated label has lighter text in dark mode. The guide does not describe that label or any colour. The groups by days overdue, the remaining amounts and what each view includes come from code that did not change."
 }

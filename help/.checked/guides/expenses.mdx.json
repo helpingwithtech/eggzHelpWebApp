@@ -56,5 +56,5 @@
     }
   },
   "doc": "95d83dbfd4ea271360c5fad3a3f60ae1cb9ba22e1f2e085c2dcfd616fdcfe2c8",
-  "reason": "Pull request 2890 changed only dark mode text colours on labels in bill-columns.tsx and on a hint in DocumentEmbed.tsx. The columns, the status names, the document viewer and the steps in the guide did not change."
+  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. In the Bills list the DRAFT label, and the label for a status eggz has no colour for, get lighter text in dark mode; the five statuses the guide lists are the same. The hint in the empty document viewer is no longer faded in dark mode, and the guide says nothing about its colour. No column, filter, button or step changed."
 }

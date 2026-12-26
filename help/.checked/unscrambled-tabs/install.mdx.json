@@ -16,10 +16,10 @@
       "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": "e4a884b5b1fcabc85b51b4bb5b05510bafc33a7ec386973d075333affbf9c7b9"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "00028e191c06deb919b2b6ba8fa25f17ce77fbff61a5f30e9a0698773d01a13c"
+      "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "af81a44b30f605bc7846b11ad2d81c5f190b87d5aecdb04acfde0fd0f18dee97"
     },
     "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "33b518755fe56fe465c58bcee90017acfc4bc2d16d17e56cbfd30dac15631e7d"
+      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "898ef7587aa1f723e5f96ae243b582bbea0570cad904d8692430d92eb96bd3b4"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
@@ -38,5 +38,5 @@
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "Not changed, still right: the manifest and the permissions are the same, and choosing tabs and sending a question is a use that sends content to eggz on purpose, as the guide says."
+  "reason": "Only dark mode colours change: the Save button and the not set words in Advanced settings, and the card's first dark ground. The card still opens over the page, and the shortcuts and permissions are the same. Read against eggzChromeExtension PR 1105 at 6fd07fb7. The other covered files are the same as at the last stamp."
 }

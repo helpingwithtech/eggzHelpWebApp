@@ -16,7 +16,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2de7aa9c9b436c81781fdd38c9af54dc8c95a2106e5e5ed19b93aa0019f84c19"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "47e04ef864493308c96679d0aad3fab5422b32e05a8e1b10640e6ba80b39fdce"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
@@ -25,7 +25,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "00028e191c06deb919b2b6ba8fa25f17ce77fbff61a5f30e9a0698773d01a13c"
+      "helpingwithtech/eggzChromeExtension:src/components/settings/AdvancedSettings.jsx": "af81a44b30f605bc7846b11ad2d81c5f190b87d5aecdb04acfde0fd0f18dee97"
     },
     "helpingwithtech/eggzChromeExtension:src/content/content.js": {
       "helpingwithtech/eggzChromeExtension:src/content/content.js": "04f57256f9449968c92f1a5288670ce1fc68967708e927ae2f90bc94a1b3cc24"
@@ -37,10 +37,10 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "57bf0103b6374142b92279150975340e9ccb0c949417ffe006f92da487dcee47"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "6d22f397eef630f8c16c52d004674e2c72263eb7513ff0a06fca3b1cb6fac57a"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "402accf10e43484b18d4ca9effce686f8f31b3e9e82e4053cf690d6e1dee09c1"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "7370418115d8bd9d644b2b2474ab0aa9bf16936fc8816e9933d0474d0a6d3163"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "95da12119a7762a79bda3e062ebd1a15e1d607afd91be114e71436e98e9ba75e"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/commands.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/commands.js": "007a1c61bf461124c8d373da29cf0a13ec34487ee2e910ad88e28d63b06c0a3a"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "The change only takes the green saved tick out of the Open Tabs rows. This guide never names the tick, and Rename tab, the moon button, the moon on a sleeping tab and Close duplicates work as before."
+  "reason": "Only dark mode text colours change on ticked tab rows and in Advanced settings. Rename tab, the moon button, Close duplicates and the Protected domains list work as before. Read against eggzChromeExtension PR 1105 at 6fd07fb7. The other covered files are the same as at the last stamp."
 }

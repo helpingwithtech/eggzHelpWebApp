@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "2de7aa9c9b436c81781fdd38c9af54dc8c95a2106e5e5ed19b93aa0019f84c19"
+      "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "47e04ef864493308c96679d0aad3fab5422b32e05a8e1b10640e6ba80b39fdce"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
@@ -44,5 +44,5 @@
     }
   },
   "doc": "04b0af3504255b452cd489034e1afa8a8e9bab3eeedf38e6f73db2e3436416b6",
-  "reason": "The change only takes the green saved tick out of the Open Tabs rows. This guide never names the tick, and the Move menu, the Copy to workspace icon and dragging a row work as before."
+  "reason": "Only the address on a ticked Open Tabs row is brighter in dark mode. The Move menu, the Copy to workspace icon and dragging a row work as before, and the guide names no colour of the extension's own screens. Read against eggzChromeExtension PR 1105 at 6fd07fb7. The other covered files are the same as at the last stamp."
 }

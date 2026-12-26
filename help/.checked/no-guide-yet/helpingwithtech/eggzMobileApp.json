@@ -1,0 +1,26 @@
+{
+  "files": {
+    "client/screens/ApprovalHistoryDetailScreen.tsx": "bc4ab3c820cff04c68cfc76133026dd5aaf34e0b57e90dcd7ad5c8ad53672932",
+    "client/screens/ApprovalHistoryScreen.tsx": "076e3e6fea6e3441214c0115770ad65411121bdcb6077f4fdec4507a77d37321",
+    "client/screens/ApprovalsScreen.tsx": "8ef85dae8747b18877873b4e80adfd010783f8ed51993e2c0eb7e8bc21da7d4a",
+    "client/screens/BillsListScreen.tsx": "f94563ec649b5e977555bd75e38bdc1132d96730c5d363d9c5e6d2c88d02bfce",
+    "client/screens/CaptureScreen.tsx": "548ab41ef3dc32ed66685c7e3b5b4b4f04ebdd3efafb376bbc4f7392ba921959",
+    "client/screens/DashboardScreen.tsx": "2219dfb1b9e3b2b10804b4a898609dc603930fe651d748ba0e161e600472a45b",
+    "client/screens/EmailDetailScreen.tsx": "21768984aa933351a305200c174c9c382713a6fdb667813c2c31bd92d21b4947",
+    "client/screens/ExpenseDetailScreen.tsx": "f25bf70a4c9e1b983a0a0bce8e2bc4193eb597ff8f317c2d99b5738af2121d3a",
+    "client/screens/ExpensesScreen.tsx": "0dcf772efd37bdf9cf48ee00b3dc57c3dc1b0993c2cb4c1d0735106a0bdea651",
+    "client/screens/InboxScreen.tsx": "726e243ba6b84a156e7fbc7fe44c3202d7ee4d72d9d817afd09ac753ef0a3aca",
+    "client/screens/InvoiceBuilderScreen.tsx": "8eccdf8228598263699447181222b3c1c556531859f472b327ab71ae0d4d6061",
+    "client/screens/InvoiceDetailScreen.tsx": "b9a72a85c1aafdf65be399045119bcc7f6190357ef478ed057d3e9bbaf0d4da1",
+    "client/screens/InvoicesListScreen.tsx": "fc553caf321745a4bc0dd79b511c59cf0dde13786922092bf45b3eb81f34f6f1",
+    "client/screens/LoginScreen.tsx": "c286c9600d6a6f98e7cd97db78deb677cde4f1035d6949775f3d692007fb3089",
+    "client/screens/MoreScreen.tsx": "75bb9718f3e1b594a8084ae462cb206361c3bf9768414c6b2ff76fb8c79ba3e5",
+    "client/screens/NamePromptScreen.tsx": "b28a2e3d84742cda4ef07ff442c34a64c059af4c3632ba2e4c628cb259efbfc8",
+    "client/screens/QuoteBuilderScreen.tsx": "48b1281fc0c1d9bd93723f0a5edf90d540d1509439d231f5b740b22bd391545b",
+    "client/screens/QuoteDetailScreen.tsx": "da3a6f7a53d0e2ea2f757cda9495bb6e4fa1c0439cd335de61b29ffad037de31",
+    "client/screens/QuotesListScreen.tsx": "3405017e7cc522545d235222916ff572abc891a1a61c18f9a1d65bc68c87b94b",
+    "client/screens/ReceiptPreviewScreen.tsx": "2d534ee3abdfb1468f26e2587d07fdee979f86af830f877ec24967673a792661",
+    "client/screens/SettingsScreen.tsx": "2c4294fe51a3c1fa2a7ebd2167495d742e0d9d890e655a7bbe9a641baf21bc81"
+  },
+  "reason": "Review of help pull request 252: none of the 21 phone screens on this list has a guide yet. I compared the list with noGuideYet in the project file, and each hash with eggzMobileApp main da4ca77 with pull requests 104 and 43 merged in. More is the same as at the head of 104 (769686c), and Approval History and one approval's details are the same as at the head of 43 (27ed58c). Pull request 252 says that the owner agreed on 26 Dec 2026 to note it now and write the guides later."
+}

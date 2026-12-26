@@ -19,7 +19,7 @@
       "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": "6331b2e7359e987c18703c3a6a8623bff16d4c1c7544a30b013990cc26cc1bd8"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx": "1317f854bdf5f59d1672445078d3547c984ee2a6a39e816200f57a7e8096cadc"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx": "c7cb001ff01b149f3c50b0842d30cec59950a2a64045d1dff3ab27aaf9247844"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": "d27f13ecfd2545dfaf9df73e43db9490e5515d84856a97e4310be61dcf84850e"
@@ -31,7 +31,7 @@
       "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": "f2b7a038bccb410763b7b204898f87f385798534ab4ace0a70136c85ca12e9e2"
     },
     "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "0fbaefe2f1f236d06e911bb0312023edf1f7c0c036eb64a849312c4119367ffb"
+      "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "09bee17c9a792fa4fc7c534ded1b5cf8836f779f1463d525eb44bdb4302e7b16"
     },
     "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": {
       "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": "9ee3b5384e1a63e51afaa529bbb43e805c719b9fe402e5e768c3e301196f52c2"
@@ -56,5 +56,5 @@
     }
   },
   "doc": "95d83dbfd4ea271360c5fad3a3f60ae1cb9ba22e1f2e085c2dcfd616fdcfe2c8",
-  "reason": "The Bill detail page part was read against web pull request 2837 at 632f46c48: a bill made from a receipt shows the receipt's file to a person who can open the receipt, every other bill has no file, and a bill drafted by an automation starts with no attached receipt. All true."
+  "reason": "Pull request 2890 changed only dark mode text colours on labels in bill-columns.tsx and on a hint in DocumentEmbed.tsx. The columns, the status names, the document viewer and the steps in the guide did not change."
 }

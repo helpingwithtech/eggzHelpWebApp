@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0d4e0ec241d7a59fb3de133cfa462c900099b44738184f7a8f7b69d6b071972"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "649205229f58669f8c5bdf10acc1d33fbdb5852f022cd18942c470297676a1e1"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
@@ -38,5 +38,5 @@
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "Only dark mode colours change: the Save button and the not set words in Advanced settings, and the card's first dark ground. The card still opens over the page, and the shortcuts and permissions are the same. Read against eggzChromeExtension PR 1105 at 6fd07fb7. The other covered files are the same as at the last stamp."
+  "reason": "Read against eggzChromeExtension PR 1120 at d24944f3: the only covered file that changed is service-worker.js, and there only the step behind Free memory on a tab. A second press no longer shows a false error. This change makes no statement in this guide untrue. The guide names memory saving only as something that works without an account, and it still does. Install steps and permissions are the same."
 }

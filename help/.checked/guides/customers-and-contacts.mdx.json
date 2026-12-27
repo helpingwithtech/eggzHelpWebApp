@@ -13,7 +13,7 @@
       "helpingwithtech/eggzWebApp:app/(organization)/contacts/page.tsx": "b7043f8b6a429e74e60932829f0adbcad68061956312b71ad753ad5623705d1b"
     },
     "helpingwithtech/eggzWebApp:components/copilot/ThreadHistoryMenu.tsx": {
-      "helpingwithtech/eggzWebApp:components/copilot/ThreadHistoryMenu.tsx": "d9892b45623308a4d47da6d8c1e5bfef0a5aefbe67e72f2e64df663645262e6b"
+      "helpingwithtech/eggzWebApp:components/copilot/ThreadHistoryMenu.tsx": "91c6e81dadb0252a5c2ad16d39330050f241d0448f7aa04fd043e211975e85cf"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/ColumnPickerPopover.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/ColumnPickerPopover.tsx": "0e4e80755e918898ad0b6eb3984eae9b0ef6e8b9ba1a0c666680937711f968b8"
@@ -34,13 +34,13 @@
       "helpingwithtech/eggzWebApp:components/data-grid/ResourceHeadlessTable.tsx": "8120d99944486d119afa030a14d817c422ed4036e02239625da099c68c5e3448"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/TableToolbar.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/TableToolbar.tsx": "679769925fa45d0e844ca6a79231c25c7c779ad365eb4aa499b13c719062cc18"
+      "helpingwithtech/eggzWebApp:components/data-grid/TableToolbar.tsx": "7dfa60e47da50d56d8f4047398973df391af4cf7224402d234cd578c501f6c0c"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/account-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/account-columns.tsx": "bf754e103848817e5bc489b2c607db592c444ba9a42166b3a3ddc43a93a9a659"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/account-columns.tsx": "d858b4ec88591a59558ee45bb32ffb0135e7f42ac8087c0582ddb90e1ad4c59b"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/contact-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/contact-columns.tsx": "a0dfed27fa207b73a29ce342526285a45be5090a1e69c3e8232efdc81beb1859"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/contact-columns.tsx": "3d819daca2d2f9906aba58635fc2cb50c90c7cfccd3f9c4ca1d30f7809f00625"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/tables/AccountTable.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/tables/AccountTable.tsx": "a071d4e72f4d3a87c6afbea82a3033d26964e0f6a7655e8b63004e60f13123cf"
@@ -55,10 +55,10 @@
       "helpingwithtech/eggzWebApp:components/detail/AccountRelatedCard.tsx": "bb72c3313f2a7e46e4526a7de99d159d3030290b080e23a44c970bdc328745aa"
     },
     "helpingwithtech/eggzWebApp:components/detail/ActivityFeed.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/ActivityFeed.tsx": "7bcae4baefa342208e41cd11fc22c3ab1278fd972f25145f8b0f2520a11976fe"
+      "helpingwithtech/eggzWebApp:components/detail/ActivityFeed.tsx": "612dec80ce83d3950d15a6b6209c5f626f7d30224be636074108bd9e2a226d66"
     },
     "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": "5914a628b6dc655c2adb11d677a3ad0e592cb8b7f9e25f2273cd59a7fe1d343b"
+      "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": "2fd1e84f82bac03e3febf179a81bef51ff274992108b67b3fea65d223f22e937"
     },
     "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": "69e6c3d4923da21b9e2c1d952ca20158de215012b99381f25394fed95d0b0f06"
@@ -67,7 +67,7 @@
       "helpingwithtech/eggzWebApp:components/detail/EditableText.tsx": "15e2ddf1e31d20e92a94fdc09fef295f56bbe4cd841b359cdf490a4ef4834a69"
     },
     "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a895758eb84e0c2649b3cb82e7456c21902c1de00b7ec9dc8d1edc4f2690263f"
+      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "8a8313b993e5e6381b5ef803a91947bfc3aadd645c69eab0a996244e7ff913e0"
     },
     "helpingwithtech/eggzWebApp:components/detail/RelatedDocuments.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/RelatedDocuments.tsx": "114c28d98176c2c0320af76e1ca9e06144a25a64f90bdc6421e935c019b4845f"
@@ -79,10 +79,10 @@
       "helpingwithtech/eggzWebApp:components/detail/accountHeaderAmount.ts": "38af969f72d380ec4430f618c6529cb4e53b5cd52cfb2ea6056c492b4164e857"
     },
     "helpingwithtech/eggzWebApp:components/eggheadz/EggheadzLedge.tsx": {
-      "helpingwithtech/eggzWebApp:components/eggheadz/EggheadzLedge.tsx": "f66fb2d1159a55cbbe5a878e0c31ffc835c9f30c6557357642acd2bc2b07da25"
+      "helpingwithtech/eggzWebApp:components/eggheadz/EggheadzLedge.tsx": "438da87047cec4d1260908dcce17e5b86a45a0ffd9c7176fae9bab44c8c8cd39"
     },
     "helpingwithtech/eggzWebApp:components/errors/BrandedErrorScreen.tsx": {
-      "helpingwithtech/eggzWebApp:components/errors/BrandedErrorScreen.tsx": "b7ee628205eb704aef5fc69d3bcd13fad3e9ae9f9354162b161d22518952b61c"
+      "helpingwithtech/eggzWebApp:components/errors/BrandedErrorScreen.tsx": "eb0f939324932bbf0f7060855b6749ec4b88598180a561d66280a2c341f33d82"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateAccountForm.tsx": {
       "helpingwithtech/eggzWebApp:components/forms/CreateAccountForm.tsx": "73698b05f371ed5d052c8b271b88e7fc9763ec1af71711e4652624da0a98ce57"
@@ -149,5 +149,5 @@
     }
   },
   "doc": "f0f0005049452f65bee70653aa431178c51d425273a169ad35443a0cc99d03a8",
-  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. The Closed label for a customer, the ARCHIVED label for a contact and the small descriptions in the phone menu get lighter text in dark mode only. The status words, the menu entries and their order are the same. The red for overdue figures and for the message in the delete window did not change."
+  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Text sizes, two column minimum widths, one row wrap on a phone and a code comment changed. The guide states no size or width, Filter, Group by and Columns are still above the list, and New chat is still at the top of the chat."
 }

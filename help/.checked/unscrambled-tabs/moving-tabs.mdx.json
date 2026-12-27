@@ -52,9 +52,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/tabPlan.js": "4e29a4c538c8d7ac21ff7545e17189bd7fd4911234415165f3dd18318f38f0d8"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "82623c226d8ad5c0e3a17ea2144039ac882ac9f15e3f586cbdcb0acc2f43eda2"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6cc5cf67c741393efa1d086a47635c7653b5c70b7c4025fa1965d2cb9f27e68f"
     }
   },
   "doc": "a613c52e22743612f32d8588504f03bc04b60eeead72528c0266fa61bdbe0383",
-  "reason": "Read against eggzChromeExtension PR 1120 at d24944f3: the only covered file that changed is service-worker.js, and there only the step behind Free memory on a tab. A second press no longer shows a false error. This change makes no statement in this guide untrue. The guide does not describe Free memory, and moving, copying and Undo do not use that step."
+  "reason": "Read against eggzChromeExtension PR 1121 at 93bf1d28: the only covered file that changed is workspaceStore.js, and there only which window eggz calls This window: the one the page is in, not the one used last. This change makes no statement in this guide untrue. The guide does not describe that heading, and moving, copying and Undo work as before."
 }

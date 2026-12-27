@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "f0d4e0ec241d7a59fb3de133cfa462c900099b44738184f7a8f7b69d6b071972"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "649205229f58669f8c5bdf10acc1d33fbdb5852f022cd18942c470297676a1e1"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "fc3e974465fb13662c91c0775bea956897d8ddfa22cdf0873fffbfbaa23623bc"
@@ -101,5 +101,5 @@
     }
   },
   "doc": "4ac254e66755d420a14cb87a824ceb9fb6f00a735bd8531ea645e1bd131b5cdf",
-  "reason": "Only the address on a ticked Open Tabs row is brighter in dark mode. Choosing tabs, Ask and the ask bar work as before, and the words in an empty ask bar are still grey. Read against eggzChromeExtension PR 1105 at 6fd07fb7. The other covered files are the same as at the last stamp."
+  "reason": "Read against eggzChromeExtension PR 1120 at d24944f3: the only covered file that changed is service-worker.js, and there only the step behind Free memory on a tab. A second press no longer shows a false error. This change makes no statement in this guide untrue. The Free memory command, and what the chat does with a sleeping tab, are the same."
 }

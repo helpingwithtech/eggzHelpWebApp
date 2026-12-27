@@ -10,7 +10,7 @@
       "helpingwithtech/eggzWebApp:components/dashboard/BasisContext.tsx": "ba8c6200f0647c2ea229115e217babbb63ab0ea7476a23c9d55c239dfe9d4d76"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/BasisToggle.tsx": {
-      "helpingwithtech/eggzWebApp:components/dashboard/BasisToggle.tsx": "57f8c0ebf4169bf8996e21cabc8c895797de585c05a473f3df0a24cfcf2622a4"
+      "helpingwithtech/eggzWebApp:components/dashboard/BasisToggle.tsx": "2efefdb7db2bfcadda087cd4f1fbe4e496d7e500fd2f442496e8226d891031c7"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/CategoryDrilldownTable.tsx": {
       "helpingwithtech/eggzWebApp:components/dashboard/CategoryDrilldownTable.tsx": "007ffe0232c7480c4e12c043d194d140c8cc2ebfa97a5341f6a2f9813d7b0d6a"
@@ -25,7 +25,7 @@
       "helpingwithtech/eggzWebApp:components/dashboard/MoneyColumns.tsx": "0fde37b0ed6597960f7700c66654f638360f89146bb1233f5625abeb569557db"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx": {
-      "helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx": "c94c2dca63c2fe2ba2d06ec476eedac09dd64bf08c1925d72583c49a0a07eddb"
+      "helpingwithtech/eggzWebApp:components/dashboard/OutstandingDrilldownTable.tsx": "9f21d37a4bd8e85331a10ce720bcee2b7369b814eb7008efb78aa208e8b4f2eb"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/PaymentsDrilldownTable.tsx": {
       "helpingwithtech/eggzWebApp:components/dashboard/PaymentsDrilldownTable.tsx": "db0f15950ba3f3a128857c88d960da5d6faa0dce5fea3612a21163ab0936e792"
@@ -80,5 +80,5 @@
     }
   },
   "doc": "7a7af6e48a0f3d6ebd23ffccc6db8ac1866ccdc3102b939382bdd702a7b09644",
-  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. In the list behind the Outstanding cards, the Undated label has lighter text in dark mode. The guide does not describe that label or any colour. The groups by days overdue, the remaining amounts and what each view includes come from code that did not change."
+  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Only text sizes and a code comment changed. The view names, the pin and the list columns in the guide are the same."
 }

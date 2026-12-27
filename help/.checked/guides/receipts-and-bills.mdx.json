@@ -10,7 +10,7 @@
       "helpingwithtech/eggzWebApp:app/(organization)/settings/(admin)/layout.tsx": "182dc96a34840f8cc511877de300ade9bc73da6e88802fe4975e8721f8e3c1ac"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": "d27f13ecfd2545dfaf9df73e43db9490e5515d84856a97e4310be61dcf84850e"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": "1b028cb71c6d4e3970bfa2e6592dcf1be6b18de1062b3988daf4cb5c2d81e1a8"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": "f2b7a038bccb410763b7b204898f87f385798534ab4ace0a70136c85ca12e9e2"
@@ -28,7 +28,7 @@
       "helpingwithtech/eggzWebApp:components/receipts/ReceiptGstControl.tsx": "64df513c7c5e4c3c62dcffa42f3b34f90d4f4e4e1d8011cf95138199ba347c3a"
     },
     "helpingwithtech/eggzWebApp:components/receipts/ReceiptOverrideControls.tsx": {
-      "helpingwithtech/eggzWebApp:components/receipts/ReceiptOverrideControls.tsx": "8ffb1616cb7a3ac3f185952765d67b1d6af0b173459d5709e8e6270302c88c0e"
+      "helpingwithtech/eggzWebApp:components/receipts/ReceiptOverrideControls.tsx": "d1c9d328dbd976a025b21cd77eebf2a69ed26f52ea4d55a5106a825164ab1ef7"
     },
     "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": {
       "helpingwithtech/eggzWebApp:components/receipts/ReceiptResolutionPanel.tsx": "2d5895849bf9a1e05fa489357b5a05a673091f2229f0e0ff591d127e916087d3"
@@ -103,7 +103,7 @@
       "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "bb2dde32a39ed33526f7b81f3a75ff9973fd2a2579fad33d804a54ff50af31ac"
     },
     "helpingwithtech/eggzWebApp:convex/lib/teamReceiptApproval.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/teamReceiptApproval.ts": "5c1267b668028589ad2711def56f1f0bdd8fe897c661d055266b03d697f95b41"
+      "helpingwithtech/eggzWebApp:convex/lib/teamReceiptApproval.ts": "607daf2de03965ea5403123d9209b00b7e0f0bed8b87c84ce93122089dc87c09"
     },
     "helpingwithtech/eggzWebApp:convex/receipts.ts": {
       "helpingwithtech/eggzWebApp:convex/receipts.ts": "09c5b633b3d3a18bb1a8b85a5bdb1cf32ecabe3f672dcd6f96dbc133297d61a0"
@@ -115,7 +115,7 @@
       "helpingwithtech/eggzWebApp:convex/xero/publishRoute.ts": "64b6d1b0bbb5114941504a37dd87b5c07c3b42e5899e627ebda5a8640123d4b8"
     },
     "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": {
-      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "7c47d460d9f826306fb7372516a9415df128ed9e51751a4be69bcfb77fbc6fe8"
+      "helpingwithtech/eggzWebApp:convex/xero/syncMutations.ts": "7c9e958e2205b375caafd5f786b59b8fac3dd06361c25784fe4255edce68c267"
     },
     "helpingwithtech/eggzWebApp:lib/billing/billingPermission.ts": {
       "helpingwithtech/eggzWebApp:lib/billing/billingPermission.ts": "633839c3564bcb242019b6ea4d491fddbd5fa25cc61ffa193782c27b87f03edb"
@@ -131,5 +131,5 @@
     }
   },
   "doc": "b53634f2468c5dc5dc485f9f2c21663c923697d06e06a8d807204a15938db8df",
-  "reason": "The due date and document sentences were read against web pull request 2837 at 632f46c48: the bill takes the due date the document prints, or the document's date when there is none or it is earlier, never one worked out from payment terms, and none when there is neither. All true."
+  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Only text sizes and the lines of the Double checking marker changed. The two older changes moved code and kept its behaviour."
 }

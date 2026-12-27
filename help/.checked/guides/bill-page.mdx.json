@@ -25,7 +25,7 @@
       "helpingwithtech/eggzWebApp:components/data-grid/tables/BillTable.tsx": "754ffbbff3e5a1e7b844c593d84a8e5d2116287942381ac2c4c8eb3646da020a"
     },
     "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": "5914a628b6dc655c2adb11d677a3ad0e592cb8b7f9e25f2273cd59a7fe1d343b"
+      "helpingwithtech/eggzWebApp:components/detail/AskEggheadzLine.tsx": "2fd1e84f82bac03e3febf179a81bef51ff274992108b67b3fea65d223f22e937"
     },
     "helpingwithtech/eggzWebApp:components/detail/ConversionNote.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/ConversionNote.tsx": "1d062fcc04833272517f5545fd9318eb286e71e1dfbc62ae98efc9f8493258f3"
@@ -37,7 +37,7 @@
       "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "09bee17c9a792fa4fc7c534ded1b5cf8836f779f1463d525eb44bdb4302e7b16"
     },
     "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a895758eb84e0c2649b3cb82e7456c21902c1de00b7ec9dc8d1edc4f2690263f"
+      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "8a8313b993e5e6381b5ef803a91947bfc3aadd645c69eab0a996244e7ff913e0"
     },
     "helpingwithtech/eggzWebApp:components/detail/FieldSection.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/FieldSection.tsx": "d4e848383a358594a821474afd1b91ccb9e163d310c2a0ab6ca69a69aa7554fc"
@@ -49,7 +49,7 @@
       "helpingwithtech/eggzWebApp:components/detail/RateOverrideControl.tsx": "586dcea68c1a765869305dacecbbd07e3e5004a37ae3081e122f329a73b98fa6"
     },
     "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": "e6054ecda7ca0722838e0e203b7c076c26a573a6c6a54d6e80ff22c3d325571b"
+      "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": "db7e4506f1a7dd301417ef5bf7b62b4bff58012db7c9b7068cf132dbfafa6b9d"
     },
     "helpingwithtech/eggzWebApp:components/invoices/RecordPaymentDialog.tsx": {
       "helpingwithtech/eggzWebApp:components/invoices/RecordPaymentDialog.tsx": "51a4ec66df8286af5942e3f4fdd162df41c70f7d2695d43ac9adb74632d7ef37"
@@ -119,5 +119,5 @@
     }
   },
   "doc": "7ce19b1be784082e93bc9674c062445bb3068a406da26cfb08ed173b927a7194",
-  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. In DocumentEmbed.tsx the hint under No document attached is no longer faded in dark mode; its words, when it shows, and Open in new tab are as the guide describes. The guide names grey only for buttons that cannot be pressed yet, and that did not change. syncMutations.ts, changed on main and not by 2890, moves the write of one Xero bank transaction into a function with the same writes, skips and counts."
+  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Only text sizes changed in the covered files. The guide states no text size, and the Settlement, Activity and Ask eggheadz words are the same."
 }

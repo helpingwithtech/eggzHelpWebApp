@@ -19,10 +19,10 @@
       "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": "6331b2e7359e987c18703c3a6a8623bff16d4c1c7544a30b013990cc26cc1bd8"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx": "c7cb001ff01b149f3c50b0842d30cec59950a2a64045d1dff3ab27aaf9247844"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx": "42deacca652322974a98f84694929196abecd306fa26258845a5d71205de1b10"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": "d27f13ecfd2545dfaf9df73e43db9490e5515d84856a97e4310be61dcf84850e"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": "1b028cb71c6d4e3970bfa2e6592dcf1be6b18de1062b3988daf4cb5c2d81e1a8"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/tables/BillTable.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/tables/BillTable.tsx": "754ffbbff3e5a1e7b844c593d84a8e5d2116287942381ac2c4c8eb3646da020a"
@@ -56,5 +56,5 @@
     }
   },
   "doc": "95d83dbfd4ea271360c5fad3a3f60ae1cb9ba22e1f2e085c2dcfd616fdcfe2c8",
-  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. In the Bills list the DRAFT label, and the label for a status eggz has no colour for, get lighter text in dark mode; the five statuses the guide lists are the same. The hint in the empty document viewer is no longer faded in dark mode, and the guide says nothing about its colour. No column, filter, button or step changed."
+  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Label text sizes changed, and the Double checking marker can take two lines. The guide does not describe that marker, and its column and label names are the same."
 }

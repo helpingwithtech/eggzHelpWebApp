@@ -19,10 +19,10 @@
       "helpingwithtech/eggzWebApp:components/dashboard/PipelineWidget.tsx": "4feb1a05aeadaa8cbb5f1af320393f3420857c28ea16904b560bd212114e4de9"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/invoice-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/invoice-columns.tsx": "9a122bae2d76dfd54aff28f0950d3274be9fb45abaecea0a1081b27d1eab243b"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/invoice-columns.tsx": "c9ef9cff5864dfb9d5ad0079ea8dfc5611c494fc4e158cbbd63624896c8ea3b0"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/quote-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/quote-columns.tsx": "97913c1051e19456fc9d4732dcb5bd706f68be587e836a618fb542040d34fb54"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/quote-columns.tsx": "7f2d4bc471f08e5f3491b7f7aaa98387604aab740d2ee8a602fbd145646849b8"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/tables/InvoiceTable.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/tables/InvoiceTable.tsx": "519ee500047de67afb58556e2902f27d93739d721b6127ba5cd3ac49b9a01c96"
@@ -37,13 +37,13 @@
       "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": "69e6c3d4923da21b9e2c1d952ca20158de215012b99381f25394fed95d0b0f06"
     },
     "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "a895758eb84e0c2649b3cb82e7456c21902c1de00b7ec9dc8d1edc4f2690263f"
+      "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "8a8313b993e5e6381b5ef803a91947bfc3aadd645c69eab0a996244e7ff913e0"
     },
     "helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/LineItemsSection.tsx": "8010a10a5413cb943c3fa547ee28c24251ba84be744e359be0ec7c1577cd64ef"
     },
     "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": "e6054ecda7ca0722838e0e203b7c076c26a573a6c6a54d6e80ff22c3d325571b"
+      "helpingwithtech/eggzWebApp:components/detail/SettlementPanel.tsx": "db7e4506f1a7dd301417ef5bf7b62b4bff58012db7c9b7068cf132dbfafa6b9d"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateInvoiceForm.tsx": {
       "helpingwithtech/eggzWebApp:components/forms/CreateInvoiceForm.tsx": "ed4369a9392d0a41d3f9df8a159d3df394f62b633d99b6d054eeb78e92148ead"
@@ -101,5 +101,5 @@
     }
   },
   "doc": "9ce1b8ca75b35aacceeb8992c34e6f08bb8739cd8b2596939125f35438390e68",
-  "reason": "Docs review of eggzWebApp pull request 2890 at 86ade0ec8. One class changed in each of the invoice and quote column files: the text of the DRAFT label is lighter in dark mode. The statuses the guide lists, the row actions, and the steps to edit, void, delete and convert are not touched, and the guide does not describe the colour of a status."
+  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Only text sizes changed in the covered files. The list columns, Settlement words and Activity labels in the guide are the same."
 }

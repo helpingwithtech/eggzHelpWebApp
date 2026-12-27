@@ -61,9 +61,9 @@
       "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "82623c226d8ad5c0e3a17ea2144039ac882ac9f15e3f586cbdcb0acc2f43eda2"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6cc5cf67c741393efa1d086a47635c7653b5c70b7c4025fa1965d2cb9f27e68f"
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against eggzChromeExtension PR 1120 at d24944f3: the only covered file that changed is service-worker.js, and there only the step behind Free memory on a tab. A second press no longer shows a false error. This change makes no statement in this guide untrue. The moon button still puts one tab to sleep and refuses the tab in use. One fault is older than that PR: line 112 says pinned tabs, tabs playing sound and protected sites are always left alone, but Free memory on one tab does not check for them (eggzChromeExtension issue 1124)."
+  "reason": "Read against eggzChromeExtension PR 1121 at 93bf1d28: the only covered file that changed is workspaceStore.js, and there only which window eggz calls This window: the one the page is in, not the one used last. This change makes no statement in this guide untrue. No step in the guide depends on that heading. Two faults are older than that PR: line 112 says pinned tabs, tabs playing sound and protected sites are always left alone, but Free memory on one tab does not check for them (eggzChromeExtension issue 1124), and line 128 says Organize where the button says Organise (eggzHelpWebApp issue 179)."
 }

@@ -40,9 +40,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "82623c226d8ad5c0e3a17ea2144039ac882ac9f15e3f586cbdcb0acc2f43eda2"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6cc5cf67c741393efa1d086a47635c7653b5c70b7c4025fa1965d2cb9f27e68f"
     }
   },
   "doc": "04b0af3504255b452cd489034e1afa8a8e9bab3eeedf38e6f73db2e3436416b6",
-  "reason": "Read against eggzChromeExtension PR 1120 at d24944f3: the only covered file that changed is service-worker.js, and there only the step behind Free memory on a tab. A second press no longer shows a false error. This change makes no statement in this guide untrue. The guide names memory saving only as something that works without an account, and it still does."
+  "reason": "Read against eggzChromeExtension PR 1121 at 93bf1d28: the only covered file that changed is workspaceStore.js, and there only which window eggz calls This window: the one the page is in, not the one used last. This change makes no statement in this guide untrue. The guide does not describe that heading, and no step in it depends on it."
 }

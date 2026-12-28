@@ -10,7 +10,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "1e0fe09f08031c379c6dfec1b643cf978ed0022df6806ec4eb2f280cc2d38fa8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": "e4a884b5b1fcabc85b51b4bb5b05510bafc33a7ec386973d075333affbf9c7b9"
@@ -22,7 +22,7 @@
       "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "898ef7587aa1f723e5f96ae243b582bbea0570cad904d8692430d92eb96bd3b4"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "9f1fdc94d0fa36c3d6682a6801bd1eee7803e19d5d8cd9c9715d381bb98c8fe6"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/commandShortcuts.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/commandShortcuts.js": "0dc2f827811be799658e8902ef283f075c34029b577df8f230863cb54be0a443"
@@ -38,5 +38,5 @@
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "Read against eggzChromeExtension PR 1120 at d24944f3: the only covered file that changed is service-worker.js, and there only the step behind Free memory on a tab. A second press no longer shows a false error. This change makes no statement in this guide untrue. The guide names memory saving only as something that works without an account, and it still does. Install steps and permissions are the same."
+  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. The install steps and the permissions are the same."
 }

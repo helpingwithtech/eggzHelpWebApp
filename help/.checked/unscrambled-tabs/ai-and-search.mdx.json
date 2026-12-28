@@ -7,7 +7,7 @@
       "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "649205229f58669f8c5bdf10acc1d33fbdb5852f022cd18942c470297676a1e1"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "fc3e974465fb13662c91c0775bea956897d8ddfa22cdf0873fffbfbaa23623bc"
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "6f48271ece4479155408251c88ee95bbe2e0e29b45d3fce8f897046fcc1b946b"
     },
     "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/InvoiceCaptureBanner.jsx": "83f2827f5f059fbe6a72b808499a4ce08e84479ffa3c594581d1597efa5bc160"
@@ -52,7 +52,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/ui/markdown-content.jsx": "f89a4ea1a3ed8724b1ea97f1f216ebb85aad22e1ebc0c3f1746b70f73d5c98e7"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "9f1fdc94d0fa36c3d6682a6801bd1eee7803e19d5d8cd9c9715d381bb98c8fe6"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "57bf0103b6374142b92279150975340e9ccb0c949417ffe006f92da487dcee47"
@@ -101,5 +101,5 @@
     }
   },
   "doc": "4ac254e66755d420a14cb87a824ceb9fb6f00a735bd8531ea645e1bd131b5cdf",
-  "reason": "Read against eggzChromeExtension PR 1120 at d24944f3: the only covered file that changed is service-worker.js, and there only the step behind Free memory on a tab. A second press no longer shows a false error. This change makes no statement in this guide untrue. The Free memory command, and what the chat does with a sleeping tab, are the same."
+  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. The guide does not describe how a switched-off button looks."
 }

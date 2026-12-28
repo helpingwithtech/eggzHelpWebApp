@@ -10,7 +10,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "1e0fe09f08031c379c6dfec1b643cf978ed0022df6806ec4eb2f280cc2d38fa8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": "e4a884b5b1fcabc85b51b4bb5b05510bafc33a7ec386973d075333affbf9c7b9"
@@ -25,7 +25,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/settings/DownloadFiling.jsx": "faafa6c9a8b33d63c8f1b58b03b92ac656be69e0d531dd5b1b97e90efa530058"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "9f1fdc94d0fa36c3d6682a6801bd1eee7803e19d5d8cd9c9715d381bb98c8fe6"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/SettingsPane.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/SettingsPane.jsx": "9734165ac7ff66a1515806330737e0f0443d46d946d5bb54847abde205f1199d"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "f5fb2bc32b3362aea15718074df85468db28a02e005847b8edea27ce3490d250",
-  "reason": "Read against eggzChromeExtension PR 1121 at 93bf1d28: the only covered file that changed is workspaceStore.js, and there only which window eggz calls This window: the one the page is in, not the one used last. This change makes no statement in this guide untrue. The settings for the Open Tabs view did not change. One fault is older than that PR: line 136 says the manual Free memory buttons skip protected sites, but Free memory on one tab does not check that list (eggzChromeExtension issue 1124)."
+  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. The guide says both themes are designed for comfortable contrast, and this change adds contrast. One fault is older than that PR: line 136 says the manual Free memory buttons skip protected sites (eggzChromeExtension issue 1124)."
 }

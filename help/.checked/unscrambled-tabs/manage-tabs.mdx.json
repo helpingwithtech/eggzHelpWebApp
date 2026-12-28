@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "47e04ef864493308c96679d0aad3fab5422b32e05a8e1b10640e6ba80b39fdce"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "1e0fe09f08031c379c6dfec1b643cf978ed0022df6806ec4eb2f280cc2d38fa8"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "ca510d9f98a836060a7ffeecb097acf175509845ae2bbf9410c45d1fcf15b28a"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. Two faults are older than that PR: line 112 says pinned tabs, tabs playing sound and protected sites are always left alone (eggzChromeExtension issue 1124), and line 128 says Organize where the button says Organise (eggzHelpWebApp issue 179)."
+  "reason": "Read against eggzChromeExtension PR 1133 (#1132) at 9551a14a: colours only. In the covered files, only the Confirm wipe button in Settings changes: a deeper red in light mode. The guide does not mention that button or its colour. Renaming, saving, closing duplicates and sleeping tabs work as before. Two faults are older than this PR: line 112 (eggzChromeExtension issue 1124) and Organize for Organise on line 128 (eggzHelpWebApp issue 179)."
 }

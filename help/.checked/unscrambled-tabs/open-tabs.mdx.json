@@ -22,7 +22,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OrganiseGroupList.jsx": "c109eab19d1eb93679f527c51c484fe118ce25bd28e0be3d50a983dbfa812b87"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganiseSheet.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OrganiseSheet.jsx": "21d32baf6dffe152669541f5d65201c8d5eeb76cb562aa7b244a6bbf875997fa"
+      "helpingwithtech/eggzChromeExtension:src/components/OrganiseSheet.jsx": "1655966ab1f112ad3ca505174b0196635f5323c6fbed2cbdc2e49bda763143a9"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
@@ -31,7 +31,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx": "1c0e07964708ae3581481615b266730b8927bb9316d451c86f304200cebc2e4d"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "1e0fe09f08031c379c6dfec1b643cf978ed0022df6806ec4eb2f280cc2d38fa8"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "ca510d9f98a836060a7ffeecb097acf175509845ae2bbf9410c45d1fcf15b28a"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": "bfee9d88036667ac49c1949391ce27807ac0cf8b9ff7a91d23d51304f222b5f8"
@@ -89,5 +89,5 @@
     }
   },
   "doc": "fa4e9fbdc57af3c561a3b7812031b264bb759be40d95bf26bdfcc8c7375ace96",
-  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode, and Cancel in the New Workspace box reads darker in light mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. The steps to save a window use the same box and the same words. One fault is older than that PR: line 84 says a green dot marks the current tab, but the active tab of every window has a dot (eggzHelpWebApp issue 261)."
+  "reason": "Read against eggzChromeExtension PR 1133 (#1132) at 9551a14a: colours only. In the covered files, the gold button in Organise and on the plan card fades less in dark mode while it is switched off, and Confirm wipe in Settings is a deeper red in light mode. The guide says the button is gold and that Group tabs is off when nothing would change, and both still hold. The steps, the button words and Undo are the same. One fault is older than this PR: the green dot on line 84 (eggzHelpWebApp issue 261)."
 }

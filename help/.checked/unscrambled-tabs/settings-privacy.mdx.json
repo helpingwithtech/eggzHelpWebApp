@@ -10,7 +10,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "1e0fe09f08031c379c6dfec1b643cf978ed0022df6806ec4eb2f280cc2d38fa8"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "ca510d9f98a836060a7ffeecb097acf175509845ae2bbf9410c45d1fcf15b28a"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": "e4a884b5b1fcabc85b51b4bb5b05510bafc33a7ec386973d075333affbf9c7b9"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "f5fb2bc32b3362aea15718074df85468db28a02e005847b8edea27ce3490d250",
-  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. The guide says both themes are designed for comfortable contrast, and this change adds contrast. One fault is older than that PR: line 136 says the manual Free memory buttons skip protected sites (eggzChromeExtension issue 1124)."
+  "reason": "Read against eggzChromeExtension PR 1133 (#1132) at 9551a14a: colours only. In the covered files, only the Confirm wipe button in Settings changes: a deeper red in light mode. The guide says that the wipe asks you to confirm, what it deletes and that it has no undo, and all three still hold. It also says both themes are designed for comfortable contrast, and this change adds contrast. One fault is older than this PR: line 136 on protected sites (eggzChromeExtension issue 1124)."
 }

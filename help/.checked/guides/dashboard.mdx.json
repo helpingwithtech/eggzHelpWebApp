@@ -22,7 +22,7 @@
       "helpingwithtech/eggzWebApp:components/dashboard/CategoryWidget.tsx": "58d3641d70bf6e5f150560da7f238c5e3a89fe0f0d8f4c8e2fccd7e3efa0ef2a"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/DashboardHome.tsx": {
-      "helpingwithtech/eggzWebApp:components/dashboard/DashboardHome.tsx": "bef4559a5457ba476e599720a6ec5fa3f52c887f45d41e7e6a8b78343cd1e29d"
+      "helpingwithtech/eggzWebApp:components/dashboard/DashboardHome.tsx": "59541b65493ba68e5aa96cd5e66d41765998fd2c18aa1e56072eb1e7c300f476"
     },
     "helpingwithtech/eggzWebApp:components/dashboard/LedgerDrilldownTable.tsx": {
       "helpingwithtech/eggzWebApp:components/dashboard/LedgerDrilldownTable.tsx": "9530eb7c944075f4abd28239c6ec3e0a0bf83287b9a41910cd02ce93902b8ab4"
@@ -76,7 +76,7 @@
       "helpingwithtech/eggzWebApp:components/navigation/MobMenu.tsx": "a7bf2a6086b46878f093effb5b6bbca7257e33260153cdf4bbe5ef43d4976954"
     },
     "helpingwithtech/eggzWebApp:components/navigation/NotificationInbox.tsx": {
-      "helpingwithtech/eggzWebApp:components/navigation/NotificationInbox.tsx": "014ad691578f218289c0a25451a8d2ec4907f2d9555cb724f140433256b32c14"
+      "helpingwithtech/eggzWebApp:components/navigation/NotificationInbox.tsx": "445c351352c3b53c962f49f12d1b96a07d418fe4a53aa112fc3af2a87c4a8b82"
     },
     "helpingwithtech/eggzWebApp:components/navigation/nav-data.ts": {
       "helpingwithtech/eggzWebApp:components/navigation/nav-data.ts": "4472576b618e22ea19053fb0077acd760ef79e0578eb80f9cbb9e9ac89dd8395"
@@ -122,5 +122,5 @@
     }
   },
   "doc": "752336737fb28e66d0ff41c56d7224f89211ada55bb218cfc860b40556f3749d",
-  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Only the text size of the Undated label changed. The columns and words that the guide names are the same."
+  "reason": "Docs review of eggzWebApp pull request 2919 at d0f33b3e8. DashboardHome.tsx and NotificationInbox.tsx now turn the stored codes for &, < and > in a notice back into those characters. The guide says what Recent Activity and the bell list, where a notice goes when clicked and how to open Preferences, and the change makes none of that untrue. One fault is older than the pull request and has no ticket yet: the guide names two kinds under Preferences, Receipt Processing and Approvals, but NotificationInbox.tsx sets four, with Bank statements and Monthly recap. It is handed to the lead to file."
 }

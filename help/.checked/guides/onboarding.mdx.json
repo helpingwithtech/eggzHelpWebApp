@@ -100,7 +100,7 @@
       "helpingwithtech/eggzWebApp:components/settings/XeroAccountMappingCard.tsx": "db8b46e52aab06259c770a51e39e57b7e2e4a636c90facba82850e68f4f922eb"
     },
     "helpingwithtech/eggzWebApp:components/settings/XeroConnectionCard.tsx": {
-      "helpingwithtech/eggzWebApp:components/settings/XeroConnectionCard.tsx": "e33d6d25f7b898f2c8147eed7b81f2e8bda3969948263628717d7b5a9695595b"
+      "helpingwithtech/eggzWebApp:components/settings/XeroConnectionCard.tsx": "592ca7b39b2486c0c085b80f5fe0dba1b01b71de22053f2c54c21c122ac11e84"
     },
     "helpingwithtech/eggzWebApp:components/settings/XeroDataSyncCard.tsx": {
       "helpingwithtech/eggzWebApp:components/settings/XeroDataSyncCard.tsx": "db7836ceb6b9da6355ccb9c7f4a0f7d4c2b80d846387f3d82ce96b50665ff69b"
@@ -167,5 +167,5 @@
     }
   },
   "doc": "d43bd74a6fbae977738f8d8c178c7b29fc9bf2ef65914ce1570009d65212e193",
-  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Text sizes and one gap changed, and the words are the same. The older email changes do not touch anything that the guide says."
+  "reason": "Docs review of eggzWebApp pull request 2930 at 42a4ac167. XeroConnectionCard changed only the red of its Disconnect Xero button. The guide gives the disconnect steps by menu, button words and result, and those are the same."
 }

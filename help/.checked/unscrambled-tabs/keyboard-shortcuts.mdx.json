@@ -10,7 +10,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "313f2e1d639212a4dbd94cfaf7df7e9632862efd91ae2ed370a2ef73b441234c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
+      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "c9b8686058f48ece152cefbacccf51c506a11f59dbc6ff6f9ffcf2ae7d3b7157"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/DoorCardControls.jsx": "0d0de1721a07f639035413ec0065811ddb2fd1f1565726a19d717cafaee814f3"
     },
     "helpingwithtech/eggzChromeExtension:src/components/FolderField.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/FolderField.jsx": "c89cc2d51e54218685f5b0cb7593becc4548b5beec6895dfa7ae6f573536f418"
+      "helpingwithtech/eggzChromeExtension:src/components/FolderField.jsx": "6d55432b7f0953671ca1734d8ac9a7979d2c9bc926fc0a20a2cce8075cbf7562"
     },
     "helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/MentionInput.jsx": "3e66e886d2f505c2103795263ea080f429716ee5e09a321b71b1534ec8a33fe6"
@@ -76,7 +76,7 @@
       "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "898ef7587aa1f723e5f96ae243b582bbea0570cad904d8692430d92eb96bd3b4"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "91829a61806f7cf0e4fa74c4a69fb0d294c40c2ac618716e8e6456b7e4584da9"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "9f1fdc94d0fa36c3d6682a6801bd1eee7803e19d5d8cd9c9715d381bb98c8fe6"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/CommandPalette.jsx": "57bf0103b6374142b92279150975340e9ccb0c949417ffe006f92da487dcee47"
@@ -113,5 +113,5 @@
     }
   },
   "doc": "b94344cad6ba9e72f435a20adf06545686230e80cf37a8609de72bc0b01f2265",
-  "reason": "Read against eggzChromeExtension PR 1121 at 93bf1d28: the only covered file that changed is workspaceStore.js, and there only which window eggz calls This window: the one the page is in, not the one used last. This change makes no statement in this guide untrue. No key changes, and no shortcut in the guide depends on that heading."
+  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode, and Cancel and No folder in the New Workspace box read darker in light mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. No key changes."
 }

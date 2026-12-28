@@ -16,7 +16,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "1e0fe09f08031c379c6dfec1b643cf978ed0022df6806ec4eb2f280cc2d38fa8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": "bfee9d88036667ac49c1949391ce27807ac0cf8b9ff7a91d23d51304f222b5f8"
@@ -28,7 +28,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/eggheadz/TabPlanCard.jsx": "aac346f7d60b3a40af4b03af7113c4371145838e3829c3a53396c0bdf9e0f87f"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/ResourcesPanel.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/ResourcesPanel.jsx": "6b658dcd0eeb6e5c826ecb00777de756b53382d3078fa8bd03314b83ab08ce78"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/ResourcesPanel.jsx": "e44e6c70191b7ef76ee42f7df2170e8bbc433ef8aa97ed44a5b98192306d30b5"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "3c232552439c3f226028154502f92504850c4970e8b35b0792f5ddbbad63f440"
@@ -56,5 +56,5 @@
     }
   },
   "doc": "a613c52e22743612f32d8588504f03bc04b60eeead72528c0266fa61bdbe0383",
-  "reason": "Read against eggzChromeExtension PR 1121 at 93bf1d28: the only covered file that changed is workspaceStore.js, and there only which window eggz calls This window: the one the page is in, not the one used last. This change makes no statement in this guide untrue. The guide does not describe that heading, and moving, copying and Undo work as before."
+  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. Moving, copying and Undo work as before."
 }

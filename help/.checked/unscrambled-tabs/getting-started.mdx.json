@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "649205229f58669f8c5bdf10acc1d33fbdb5852f022cd18942c470297676a1e1"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
+      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "c9b8686058f48ece152cefbacccf51c506a11f59dbc6ff6f9ffcf2ae7d3b7157"
     },
     "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/DragChip.jsx": "5f72b74b384e72e935dd753b3073980bd99d351748c43a104b4a6a5fb4f8d20f"
@@ -31,7 +31,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/WorkspaceIconSlot.jsx": "44fa82284c8bbab12bffd04e1f3efb08c45b163ffb9094458e307a51ab16e573"
     },
     "helpingwithtech/eggzChromeExtension:src/components/WorkspaceList.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/WorkspaceList.jsx": "b7af743a9216c158239f42fc2da1ba22b9ff659aa69704bc08efe2846dea73c2"
+      "helpingwithtech/eggzChromeExtension:src/components/WorkspaceList.jsx": "7662f77c9d69e9fe850970e740d8f77405999af8623b1d03945053e58f08730a"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/dragChip.js": "f47fe54651a9f1d9ac629b9b4d89132bcaf512e63e80c818a1c678de0eca11e5"
@@ -44,5 +44,5 @@
     }
   },
   "doc": "04b0af3504255b452cd489034e1afa8a8e9bab3eeedf38e6f73db2e3436416b6",
-  "reason": "Read against eggzChromeExtension PR 1121 at 93bf1d28: the only covered file that changed is workspaceStore.js, and there only which window eggz calls This window: the one the page is in, not the one used last. This change makes no statement in this guide untrue. The guide does not describe that heading, and no step in it depends on it."
+  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode, and Cancel in the New Workspace box reads darker in light mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. The steps to make a workspace use the same buttons and the same words."
 }

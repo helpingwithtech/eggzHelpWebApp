@@ -4,10 +4,10 @@
       "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "649205229f58669f8c5bdf10acc1d33fbdb5852f022cd18942c470297676a1e1"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "dc9d1fc289bd3c02b939ccb252d6467a5c1f0a9abc327e26e1e5ab90c1c31ed8"
+      "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "c9b8686058f48ece152cefbacccf51c506a11f59dbc6ff6f9ffcf2ae7d3b7157"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "fc3e974465fb13662c91c0775bea956897d8ddfa22cdf0873fffbfbaa23623bc"
+      "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "6f48271ece4479155408251c88ee95bbe2e0e29b45d3fce8f897046fcc1b946b"
     },
     "helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/GroupSelectedTabs.jsx": "0c7a3992f65691f6dde49b8ce176d68c4816d9a60f6cf5cde8dd973330713047"
@@ -31,7 +31,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx": "1c0e07964708ae3581481615b266730b8927bb9316d451c86f304200cebc2e4d"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "bea5908772c373f13cff12a703a9083a6e17805ddae1a133f85059a8f53be971"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "1e0fe09f08031c379c6dfec1b643cf978ed0022df6806ec4eb2f280cc2d38fa8"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": "bfee9d88036667ac49c1949391ce27807ac0cf8b9ff7a91d23d51304f222b5f8"
@@ -89,5 +89,5 @@
     }
   },
   "doc": "fa4e9fbdc57af3c561a3b7812031b264bb759be40d95bf26bdfcc8c7375ace96",
-  "reason": "Read against eggzChromeExtension PR 1121 at 93bf1d28: the only covered file that changed is workspaceStore.js, and there only which window eggz calls This window: the one the page is in, not the one used last. This change makes no statement in this guide untrue. Line 64 says the divider for the window you are in starts with This window, and the code now does that also while another window is in use. One fault is older than that PR: line 84 says a green dot marks the current tab, but the active tab of every window has a dot (eggzHelpWebApp issue 261)."
+  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode, and Cancel in the New Workspace box reads darker in light mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. The steps to save a window use the same box and the same words. One fault is older than that PR: line 84 says a green dot marks the current tab, but the active tab of every window has a dot (eggzHelpWebApp issue 261)."
 }

@@ -16,7 +16,7 @@
       "helpingwithtech/eggzWebApp:components/data-grid/ColumnPickerPopover.tsx": "0e4e80755e918898ad0b6eb3984eae9b0ef6e8b9ba1a0c666680937711f968b8"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": "6331b2e7359e987c18703c3a6a8623bff16d4c1c7544a30b013990cc26cc1bd8"
+      "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": "c4fd1afb101a85729076fa29648f60880e4dc10a1c8f81bfaa917952b9e66217"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx": "42deacca652322974a98f84694929196abecd306fa26258845a5d71205de1b10"
@@ -31,7 +31,7 @@
       "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": "f2b7a038bccb410763b7b204898f87f385798534ab4ace0a70136c85ca12e9e2"
     },
     "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "09bee17c9a792fa4fc7c534ded1b5cf8836f779f1463d525eb44bdb4302e7b16"
+      "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "18a8bfe0b74a656be0514d6ec9d22087fce05d2ffde43879e1438d426fefae90"
     },
     "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": {
       "helpingwithtech/eggzWebApp:components/xero/PublishToXeroCard.tsx": "9ee3b5384e1a63e51afaa529bbb43e805c719b9fe402e5e768c3e301196f52c2"
@@ -56,5 +56,5 @@
     }
   },
   "doc": "95d83dbfd4ea271360c5fad3a3f60ae1cb9ba22e1f2e085c2dcfd616fdcfe2c8",
-  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Label text sizes changed, and the Double checking marker can take two lines. The guide does not describe that marker, and its column and label names are the same."
+  "reason": "Docs review of eggzWebApp pull request 2930 at 42a4ac167. CrudDataTable changed only the red of its two delete buttons and DocumentEmbed the grey of one empty line. The guide names Delete Records, Delete selected and No document attached by their words and never by colour."
 }

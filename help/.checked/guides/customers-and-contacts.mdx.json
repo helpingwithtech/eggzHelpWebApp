@@ -1,13 +1,13 @@
 {
   "covers": {
     "helpingwithtech/eggzWebApp:app/(organization)/account/[id]/page.tsx": {
-      "helpingwithtech/eggzWebApp:app/(organization)/account/[id]/page.tsx": "b81e8d4dbdae5b49a4546cb3b83c7a9dd5d1361605b7ce6f27a711160ec902a7"
+      "helpingwithtech/eggzWebApp:app/(organization)/account/[id]/page.tsx": "a3b5e152bcc06a20127df176c7c61998787f9c0b3bad7e12bafec3b5b47b1988"
     },
     "helpingwithtech/eggzWebApp:app/(organization)/accounts/page.tsx": {
       "helpingwithtech/eggzWebApp:app/(organization)/accounts/page.tsx": "903099062e00cd0200747ecf61928a7323f4e4ec1b656f267e3b494a311522aa"
     },
     "helpingwithtech/eggzWebApp:app/(organization)/contact/[id]/page.tsx": {
-      "helpingwithtech/eggzWebApp:app/(organization)/contact/[id]/page.tsx": "90e4e64bf266ba1415f98c1fbbff4699834e89214b1faa773b79e9f392e38259"
+      "helpingwithtech/eggzWebApp:app/(organization)/contact/[id]/page.tsx": "a57859e3770ede0df95c99ece530bfd6b6ec0e06cf7af6831cc226c42bf80bc7"
     },
     "helpingwithtech/eggzWebApp:app/(organization)/contacts/page.tsx": {
       "helpingwithtech/eggzWebApp:app/(organization)/contacts/page.tsx": "b7043f8b6a429e74e60932829f0adbcad68061956312b71ad753ad5623705d1b"
@@ -19,7 +19,7 @@
       "helpingwithtech/eggzWebApp:components/data-grid/ColumnPickerPopover.tsx": "0e4e80755e918898ad0b6eb3984eae9b0ef6e8b9ba1a0c666680937711f968b8"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": "6331b2e7359e987c18703c3a6a8623bff16d4c1c7544a30b013990cc26cc1bd8"
+      "helpingwithtech/eggzWebApp:components/data-grid/CrudDataTable.tsx": "c4fd1afb101a85729076fa29648f60880e4dc10a1c8f81bfaa917952b9e66217"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/DateRangeFilterInput.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/DateRangeFilterInput.tsx": "beaba534653514ef86f523691e8e5ae137822d02c9475d34c579c7005c4883c6"
@@ -82,7 +82,7 @@
       "helpingwithtech/eggzWebApp:components/eggheadz/EggheadzLedge.tsx": "438da87047cec4d1260908dcce17e5b86a45a0ffd9c7176fae9bab44c8c8cd39"
     },
     "helpingwithtech/eggzWebApp:components/errors/BrandedErrorScreen.tsx": {
-      "helpingwithtech/eggzWebApp:components/errors/BrandedErrorScreen.tsx": "eb0f939324932bbf0f7060855b6749ec4b88598180a561d66280a2c341f33d82"
+      "helpingwithtech/eggzWebApp:components/errors/BrandedErrorScreen.tsx": "6651147ff1f50939316dabcae6d7cbfc11937a7bc7562c853b05aae522ef6479"
     },
     "helpingwithtech/eggzWebApp:components/forms/CreateAccountForm.tsx": {
       "helpingwithtech/eggzWebApp:components/forms/CreateAccountForm.tsx": "73698b05f371ed5d052c8b271b88e7fc9763ec1af71711e4652624da0a98ce57"
@@ -149,5 +149,5 @@
     }
   },
   "doc": "f0f0005049452f65bee70653aa431178c51d425273a169ad35443a0cc99d03a8",
-  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Text sizes, two column minimum widths, one row wrap on a phone and a code comment changed. The guide states no size or width, Filter, Group by and Columns are still above the list, and New chat is still at the top of the chat."
+  "reason": "Docs review of eggzWebApp pull request 2930 at 42a4ac167. The initials in the round picture, the delete buttons in CrudDataTable and the status link on the error screen changed colour only. The guide does not describe those colours, and its red overdue figure and red error message are the same."
 }

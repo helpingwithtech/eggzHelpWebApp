@@ -13,7 +13,7 @@
       "helpingwithtech/eggzWebApp:components/bills/BillEvidenceReceipts.tsx": "01ede0ff10e0fb97c357b20035e31f208dfc52a1857cc74de9d21a2ab5ffe4a2"
     },
     "helpingwithtech/eggzWebApp:components/bills/ConfirmBillAction.tsx": {
-      "helpingwithtech/eggzWebApp:components/bills/ConfirmBillAction.tsx": "89cc77d210c2dac5b63345bfdbbe7f3eb2669d04069fc83e767c258970cde69a"
+      "helpingwithtech/eggzWebApp:components/bills/ConfirmBillAction.tsx": "280a12fb4b1c0cd536e84cfdb4261a1a468b86d795b00383101430824b50d954"
     },
     "helpingwithtech/eggzWebApp:components/bills/DeleteDraftBillDialog.tsx": {
       "helpingwithtech/eggzWebApp:components/bills/DeleteDraftBillDialog.tsx": "423ca6079ce0da6926af5e0e6d24eaa9a0f5745c22f80d21c0339f4e4b3146d7"
@@ -34,7 +34,7 @@
       "helpingwithtech/eggzWebApp:components/detail/DetailScaffold.tsx": "69e6c3d4923da21b9e2c1d952ca20158de215012b99381f25394fed95d0b0f06"
     },
     "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": {
-      "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "09bee17c9a792fa4fc7c534ded1b5cf8836f779f1463d525eb44bdb4302e7b16"
+      "helpingwithtech/eggzWebApp:components/detail/DocumentEmbed.tsx": "18a8bfe0b74a656be0514d6ec9d22087fce05d2ffde43879e1438d426fefae90"
     },
     "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": {
       "helpingwithtech/eggzWebApp:components/detail/EntityTimeline.tsx": "8a8313b993e5e6381b5ef803a91947bfc3aadd645c69eab0a996244e7ff913e0"
@@ -119,5 +119,5 @@
     }
   },
   "doc": "7ce19b1be784082e93bc9674c062445bb3068a406da26cfb08ed173b927a7194",
-  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Only text sizes changed in the covered files. The guide states no text size, and the Settlement, Activity and Ask eggheadz words are the same."
+  "reason": "Docs review of eggzWebApp pull request 2930 at 42a4ac167. ConfirmBillAction changed only the red of its confirm button and DocumentEmbed the grey of one empty line. The guide names the void, delete draft and remove payment boxes by their words and never by colour."
 }

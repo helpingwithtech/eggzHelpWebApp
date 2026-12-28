@@ -10,7 +10,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "1e0fe09f08031c379c6dfec1b643cf978ed0022df6806ec4eb2f280cc2d38fa8"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "ca510d9f98a836060a7ffeecb097acf175509845ae2bbf9410c45d1fcf15b28a"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": "e4a884b5b1fcabc85b51b4bb5b05510bafc33a7ec386973d075333affbf9c7b9"
@@ -38,5 +38,5 @@
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. The install steps and the permissions are the same."
+  "reason": "Read against eggzChromeExtension PR 1133 (#1132) at 9551a14a: colours only. In the covered files, only the Confirm wipe button in Settings changes: a deeper red in light mode. The guide does not mention that button or its colour. The install steps and the permissions are the same."
 }

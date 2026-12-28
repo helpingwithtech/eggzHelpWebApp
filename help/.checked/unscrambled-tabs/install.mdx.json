@@ -10,7 +10,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "fe031fe30d87645092796f72a99e551f1ba210d7e658aa28a838a9209ae1f590"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "3a537459f795644a39db7c3b7438e2d9a13be8ae00ad8ce04c1ce04826018fb6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": "e4a884b5b1fcabc85b51b4bb5b05510bafc33a7ec386973d075333affbf9c7b9"
@@ -38,5 +38,5 @@
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at 8108ece8: colours only. In the covered files, only Settings changes: Delete everything and Wipe all are a darker red in light mode, and Wiping\u2026 fades to 85% in place of 50%. The guide does not mention these words or their colour. The install steps and the permissions are the same."
+  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at c328be13: colours only. Since the last stamp, in the covered files, only the Wiping\u2026 button in Settings changes: its fill no longer fades again under the pointer while it is switched off. The guide does not mention this button. The install steps and the permissions are the same."
 }

@@ -31,7 +31,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/SelectionDock.jsx": "1c0e07964708ae3581481615b266730b8927bb9316d451c86f304200cebc2e4d"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "fe031fe30d87645092796f72a99e551f1ba210d7e658aa28a838a9209ae1f590"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "3a537459f795644a39db7c3b7438e2d9a13be8ae00ad8ce04c1ce04826018fb6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": "bfee9d88036667ac49c1949391ce27807ac0cf8b9ff7a91d23d51304f222b5f8"
@@ -89,5 +89,5 @@
     }
   },
   "doc": "fa4e9fbdc57af3c561a3b7812031b264bb759be40d95bf26bdfcc8c7375ace96",
-  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at 8108ece8: colours only. In the covered files, only Settings changes: Delete everything and Wipe all are a darker red in light mode, and Wiping\u2026 fades to 85% in place of 50%. The guide tells the reader to delete a workspace or a link to take a save back, but gives no colour for a delete button and does not mention the wipe. The steps, the button words and Undo are the same. One fault is older than this PR: the green dot on line 84 (eggzHelpWebApp issue 261)."
+  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at c328be13: colours only. Since the last stamp, in the covered files, only the Wiping\u2026 button in Settings changes: its fill no longer fades again under the pointer while it is switched off. The guide does not mention this button. The steps, the button words and Undo are the same. One fault is older than this PR: the green dot on line 84 (eggzHelpWebApp issue 261)."
 }

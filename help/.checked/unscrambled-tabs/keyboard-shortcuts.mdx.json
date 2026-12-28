@@ -88,7 +88,7 @@
       "helpingwithtech/eggzChromeExtension:src/dashboard/OpenTabsPanel.jsx": "402accf10e43484b18d4ca9effce686f8f31b3e9e82e4053cf690d6e1dee09c1"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "3c232552439c3f226028154502f92504850c4970e8b35b0792f5ddbbad63f440"
+      "helpingwithtech/eggzChromeExtension:src/dashboard/SidebarExpanded.jsx": "e2e3cfc6599b66db1e1b95f77225a8c924210ad3fe3cf6c595ce614e3f6861fd"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/TabsPanel.jsx": "95da12119a7762a79bda3e062ebd1a15e1d607afd91be114e71436e98e9ba75e"
@@ -113,5 +113,5 @@
     }
   },
   "doc": "b94344cad6ba9e72f435a20adf06545686230e80cf37a8609de72bc0b01f2265",
-  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode, and Cancel and No folder in the New Workspace box read darker in light mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. No key changes."
+  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at 8108ece8: colours only. In the covered files, only the Delete button for selected workspaces in the dashboard sidebar changes: a darker red in light mode. The guide does not mention this button or its colour. No key changes."
 }

@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "47e04ef864493308c96679d0aad3fab5422b32e05a8e1b10640e6ba80b39fdce"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "fe031fe30d87645092796f72a99e551f1ba210d7e658aa28a838a9209ae1f590"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "3a537459f795644a39db7c3b7438e2d9a13be8ae00ad8ce04c1ce04826018fb6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at 8108ece8: colours only. In the covered files, only Settings changes: Delete everything and Wipe all are a darker red in light mode, and Wiping\u2026 fades to 85% in place of 50%. The guide does not mention these words or their colour. Renaming, saving, closing duplicates and sleeping tabs work as before. Two faults are older than this PR: line 112 (eggzChromeExtension issue 1124) and Organize for Organise on line 128 (eggzHelpWebApp issue 179)."
+  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at c328be13: colours only. Since the last stamp, in the covered files, only the Wiping\u2026 button in Settings changes: its fill no longer fades again under the pointer while it is switched off. The guide does not mention this button. Renaming, saving, closing duplicates and sleeping tabs work as before. Two faults are older than this PR: line 112 (eggzChromeExtension issue 1124) and Organize for Organise on line 128 (eggzHelpWebApp issue 179)."
 }

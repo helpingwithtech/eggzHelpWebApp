@@ -10,7 +10,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "fe031fe30d87645092796f72a99e551f1ba210d7e658aa28a838a9209ae1f590"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "3a537459f795644a39db7c3b7438e2d9a13be8ae00ad8ce04c1ce04826018fb6"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": "e4a884b5b1fcabc85b51b4bb5b05510bafc33a7ec386973d075333affbf9c7b9"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "f5fb2bc32b3362aea15718074df85468db28a02e005847b8edea27ce3490d250",
-  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at 8108ece8: colours only. In the covered files, only Settings changes: Delete everything and Wipe all are a darker red in light mode, and Wiping\u2026 fades to 85% in place of 50%. The guide says that the wipe asks you to confirm, what it deletes and that it has no undo, and all three still hold. It gives no colour for these words. It also says both themes are designed for comfortable contrast, and this change adds contrast. One fault is older than this PR: line 136 on protected sites (eggzChromeExtension issue 1124)."
+  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at c328be13: colours only. Since the last stamp, in the covered files, only the Wiping\u2026 button in Settings changes: its fill no longer fades again under the pointer while it is switched off. The guide says that the wipe asks you to confirm, what it deletes and that it has no undo, and all three still hold. It does not describe how the button looks. One fault is older than this PR: line 136 on protected sites (eggzChromeExtension issue 1124)."
 }

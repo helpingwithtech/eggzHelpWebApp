@@ -103,7 +103,7 @@
       "helpingwithtech/eggzWebApp:convex/lib/receiptBillPublish.ts": "7e154958cad16132c455effc3a567ed014ba11ba36289a7a335045adff2393ac"
     },
     "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "bb2dde32a39ed33526f7b81f3a75ff9973fd2a2579fad33d804a54ff50af31ac"
+      "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "80cf7e9ba8c40d3d636756ffb726622f9c7f164926496fd730d7116dc2a999a0"
     },
     "helpingwithtech/eggzWebApp:convex/lib/recordPayment.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/recordPayment.ts": "842e0b2969fe649227d7883a3576d4ade0aa8552f99711c5789d563c3e99e530"
@@ -119,5 +119,5 @@
     }
   },
   "doc": "7ce19b1be784082e93bc9674c062445bb3068a406da26cfb08ed173b927a7194",
-  "reason": "Docs review of eggzWebApp pull request 2930 at 42a4ac167. ConfirmBillAction changed only the red of its confirm button and DocumentEmbed the grey of one empty line. The guide names the void, delete draft and remove payment boxes by their words and never by colour."
+  "reason": "Docs review of eggzWebApp pull request 2946 at 22c5192c7. receiptParties now posts no expense and no payment for a receipt with a blank, zero or unreadable total. The guide describes bills and the receipts recorded as them, and those paths did not change."
 }

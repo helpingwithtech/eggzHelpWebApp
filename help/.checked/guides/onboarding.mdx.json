@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/AuthGate.jsx": "58aea3009a9e4bb433f437e38505ba6bed29c2f8e9d94de0079e6b6af5f083a4"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
+      "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "215465cb64bb4300674d2088f7101192381523b55533d9d00315db6651ee61a5"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OrganizeModal.jsx": "314f1ef78a937948004067c29f887a8d761ef7f1d5e7f928b863ba560161f35f"
@@ -167,5 +167,5 @@
     }
   },
   "doc": "d43bd74a6fbae977738f8d8c178c7b29fc9bf2ef65914ce1570009d65212e193",
-  "reason": "Docs review of eggzWebApp pull request 2930 at 42a4ac167. XeroConnectionCard changed only the red of its Disconnect Xero button. The guide gives the disconnect steps by menu, button words and result, and those are the same."
+  "reason": "Read against eggzChromeExtension PR 1138 (#1089) at 58e77e3f: until the person agrees once, the card, the side panel and the dashboard show only a Welcome screen with an agreement checkbox, and the extension sends nothing to eggz. This page does not name the agreement checkbox. The owner decided on 29 Dec 2026 to leave it so. One statement is not true everywhere, and it is filed as eggzHelpWebApp issue 271: line 130 says that Get started opens Connect your eggz account. That is true in the card and the side panel. On the dashboard, Get started opens the dashboard. The other steps are the same."
 }

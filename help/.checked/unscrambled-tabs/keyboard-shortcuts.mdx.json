@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "649205229f58669f8c5bdf10acc1d33fbdb5852f022cd18942c470297676a1e1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e390fce0a49fc0d21a28f62abdee780d86f931928ec3ab4777fb1210beabc15f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "313f2e1d639212a4dbd94cfaf7df7e9632862efd91ae2ed370a2ef73b441234c"
@@ -73,7 +73,7 @@
       "helpingwithtech/eggzChromeExtension:src/content/content.js": "04f57256f9449968c92f1a5288670ce1fc68967708e927ae2f90bc94a1b3cc24"
     },
     "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": {
-      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "898ef7587aa1f723e5f96ae243b582bbea0570cad904d8692430d92eb96bd3b4"
+      "helpingwithtech/eggzChromeExtension:src/content/eggzCardDoor.js": "35a52286485921b5d6f1bb0596a2e396fb0943c40563eb285a39517b8cddd044"
     },
     "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": {
       "helpingwithtech/eggzChromeExtension:src/dashboard/App.jsx": "9f1fdc94d0fa36c3d6682a6801bd1eee7803e19d5d8cd9c9715d381bb98c8fe6"
@@ -106,12 +106,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/useApprovalTasks.js": "b08dd2f3938e68571b3cb3cc035865de2e3886ca4e5b849679a8b824a7e72a97"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "1a3001cc60bfce9601039d4bf470698875dbb12319e9d7f55499bc9e43df8ac3"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6cc5cf67c741393efa1d086a47635c7653b5c70b7c4025fa1965d2cb9f27e68f"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "04672aaf57b28e8d2353df1dd4c10173f8ef0f1c71158a77cf2a99a884ed4a8d"
     }
   },
   "doc": "b94344cad6ba9e72f435a20adf06545686230e80cf37a8609de72bc0b01f2265",
-  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at 8108ece8: colours only. In the covered files, only the Delete button for selected workspaces in the dashboard sidebar changes: a darker red in light mode. The guide does not mention this button or its colour. No key changes."
+  "reason": "Read against eggzChromeExtension PR 1138 (#1089) at 58e77e3f: until the person agrees once, the card, the side panel and the dashboard show only a Welcome screen with an agreement checkbox, and the extension sends nothing to eggz. No key changes, and Esc still folds the card, also on Welcome. This change makes no statement in this page untrue."
 }

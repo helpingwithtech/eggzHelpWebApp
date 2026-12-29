@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "649205229f58669f8c5bdf10acc1d33fbdb5852f022cd18942c470297676a1e1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e390fce0a49fc0d21a28f62abdee780d86f931928ec3ab4777fb1210beabc15f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
@@ -19,7 +19,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabsSection.jsx": "47e04ef864493308c96679d0aad3fab5422b32e05a8e1b10640e6ba80b39fdce"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "3a537459f795644a39db7c3b7438e2d9a13be8ae00ad8ce04c1ce04826018fb6"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "adb870ba2b2fa2b97e96477746ad281af9ba9ce63ce6bbd8b3d55d5ab3d566d5"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabMoveMenu.jsx": "b42d3859eb6f11faf72a4985488541a9195236d3b4792ad645d280b791cd51f2"
@@ -58,12 +58,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/tabDiscard.js": "743866b7eebad866d132401f41d699d445e6c8a58a0a7578b649941409d48ab2"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "1a3001cc60bfce9601039d4bf470698875dbb12319e9d7f55499bc9e43df8ac3"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6cc5cf67c741393efa1d086a47635c7653b5c70b7c4025fa1965d2cb9f27e68f"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "04672aaf57b28e8d2353df1dd4c10173f8ef0f1c71158a77cf2a99a884ed4a8d"
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at c328be13: colours only. Since the last stamp, in the covered files, only the Wiping\u2026 button in Settings changes: its fill no longer fades again under the pointer while it is switched off. The guide does not mention this button. Renaming, saving, closing duplicates and sleeping tabs work as before. Two faults are older than this PR: line 112 (eggzChromeExtension issue 1124) and Organize for Organise on line 128 (eggzHelpWebApp issue 179)."
+  "reason": "Read against eggzChromeExtension PR 1138 (#1089) at 58e77e3f: until the person agrees once, the card, the side panel and the dashboard show only a Welcome screen with an agreement checkbox, and the extension sends nothing to eggz. After that, renaming, saving, closing duplicates, sleeping tabs and the pinned eggz tab work as before. This change makes no statement in this page untrue. Two faults are older than this PR: line 112 (eggzChromeExtension issue 1124) and Organize for Organise on line 128 (eggzHelpWebApp issue 179)."
 }

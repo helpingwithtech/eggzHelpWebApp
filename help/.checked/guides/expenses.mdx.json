@@ -22,7 +22,7 @@
       "helpingwithtech/eggzWebApp:components/data-grid/columns/bill-columns.tsx": "42deacca652322974a98f84694929196abecd306fa26258845a5d71205de1b10"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": "1b028cb71c6d4e3970bfa2e6592dcf1be6b18de1062b3988daf4cb5c2d81e1a8"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": "4c76c742c3d94f5ed545fa75b286b7b9c41504a867d2d896151e87eca7c50911"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/tables/BillTable.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/tables/BillTable.tsx": "754ffbbff3e5a1e7b844c593d84a8e5d2116287942381ac2c4c8eb3646da020a"
@@ -52,9 +52,9 @@
       "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": "7f1591669c723d6e4a10efe8498c992f50690b094c1f98da06559d80ba9036ba"
     },
     "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "bb2dde32a39ed33526f7b81f3a75ff9973fd2a2579fad33d804a54ff50af31ac"
+      "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "80cf7e9ba8c40d3d636756ffb726622f9c7f164926496fd730d7116dc2a999a0"
     }
   },
   "doc": "95d83dbfd4ea271360c5fad3a3f60ae1cb9ba22e1f2e085c2dcfd616fdcfe2c8",
-  "reason": "Docs review of eggzWebApp pull request 2930 at 42a4ac167. CrudDataTable changed only the red of its two delete buttons and DocumentEmbed the grey of one empty line. The guide names Delete Records, Delete selected and No document attached by their words and never by colour."
+  "reason": "Docs review of eggzWebApp pull request 2946 at 22c5192c7. receiptParties now posts no expense and no payment for a receipt with a blank, zero or unreadable total, and receipt-columns changed only a comment. How a person edits an amount, and what the list shows, did not change."
 }

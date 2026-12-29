@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "649205229f58669f8c5bdf10acc1d33fbdb5852f022cd18942c470297676a1e1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e390fce0a49fc0d21a28f62abdee780d86f931928ec3ab4777fb1210beabc15f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CreateWorkspaceModal.jsx": "c9b8686058f48ece152cefbacccf51c506a11f59dbc6ff6f9ffcf2ae7d3b7157"
@@ -13,7 +13,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "350d001fa922a0158abf48abc613bb48e0994dff53fbc995a6adfd9300685cac"
+      "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "215465cb64bb4300674d2088f7101192381523b55533d9d00315db6651ee61a5"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
@@ -40,9 +40,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/dragIntent.js": "61499524ed364522fb7b260b30b34be7b6889fe919ad9b2f50b3a98213f2cf18"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6cc5cf67c741393efa1d086a47635c7653b5c70b7c4025fa1965d2cb9f27e68f"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "04672aaf57b28e8d2353df1dd4c10173f8ef0f1c71158a77cf2a99a884ed4a8d"
     }
   },
   "doc": "04b0af3504255b452cd489034e1afa8a8e9bab3eeedf38e6f73db2e3436416b6",
-  "reason": "Read against eggzChromeExtension PR 1131 at 0f3a7529: colours only. In the covered files, switched-off gold buttons fade less in dark mode, and Cancel in the New Workspace box reads darker in light mode. I read the passages on these controls and on colours. This change makes no statement in this guide untrue. The steps to make a workspace use the same buttons and the same words."
+  "reason": "Read against eggzChromeExtension PR 1138 (#1089) at 58e77e3f: until the person agrees once, the card, the side panel and the dashboard show only a Welcome screen with an agreement checkbox, and the extension sends nothing to eggz. This page does not name the agreement checkbox. The owner decided on 29 Dec 2026 to leave it so. The welcome in the card still has the four screens in this order, with the same button words. A person who agrees on the dashboard first sees the other three in the card."
 }

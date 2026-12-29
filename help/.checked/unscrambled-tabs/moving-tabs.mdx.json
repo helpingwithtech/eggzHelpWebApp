@@ -1,7 +1,7 @@
 {
   "covers": {
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "649205229f58669f8c5bdf10acc1d33fbdb5852f022cd18942c470297676a1e1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e390fce0a49fc0d21a28f62abdee780d86f931928ec3ab4777fb1210beabc15f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "313f2e1d639212a4dbd94cfaf7df7e9632862efd91ae2ed370a2ef73b441234c"
@@ -16,7 +16,7 @@
       "helpingwithtech/eggzChromeExtension:src/components/OpenTabMoveMenu.jsx": "a732a72e4114610296d54e82112a4039549bafeaf84d6f0e276540de94c9f04e"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "3a537459f795644a39db7c3b7438e2d9a13be8ae00ad8ce04c1ce04826018fb6"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "adb870ba2b2fa2b97e96477746ad281af9ba9ce63ce6bbd8b3d55d5ab3d566d5"
     },
     "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/TabGroupDrag.jsx": "bfee9d88036667ac49c1949391ce27807ac0cf8b9ff7a91d23d51304f222b5f8"
@@ -52,9 +52,9 @@
       "helpingwithtech/eggzChromeExtension:src/lib/tabPlan.js": "4e29a4c538c8d7ac21ff7545e17189bd7fd4911234415165f3dd18318f38f0d8"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6cc5cf67c741393efa1d086a47635c7653b5c70b7c4025fa1965d2cb9f27e68f"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "04672aaf57b28e8d2353df1dd4c10173f8ef0f1c71158a77cf2a99a884ed4a8d"
     }
   },
   "doc": "a613c52e22743612f32d8588504f03bc04b60eeead72528c0266fa61bdbe0383",
-  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at c328be13: colours only. Since the last stamp, in the covered files, only the Wiping\u2026 button in Settings changes: its fill no longer fades again under the pointer while it is switched off. The guide does not mention this button. Moving, copying and Undo work as before."
+  "reason": "Read against eggzChromeExtension PR 1138 (#1089) at 58e77e3f: until the person agrees once, the card, the side panel and the dashboard show only a Welcome screen with an agreement checkbox, and the extension sends nothing to eggz. After that, moving, copying and Undo work as before. This change makes no statement in this page untrue."
 }

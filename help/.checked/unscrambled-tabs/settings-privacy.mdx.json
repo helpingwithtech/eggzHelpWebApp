@@ -4,13 +4,13 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "649205229f58669f8c5bdf10acc1d33fbdb5852f022cd18942c470297676a1e1"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e390fce0a49fc0d21a28f62abdee780d86f931928ec3ab4777fb1210beabc15f"
     },
     "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
     },
     "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "3a537459f795644a39db7c3b7438e2d9a13be8ae00ad8ce04c1ce04826018fb6"
+      "helpingwithtech/eggzChromeExtension:src/components/Settings.jsx": "adb870ba2b2fa2b97e96477746ad281af9ba9ce63ce6bbd8b3d55d5ab3d566d5"
     },
     "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/settings/ActionDoorSetting.jsx": "e4a884b5b1fcabc85b51b4bb5b05510bafc33a7ec386973d075333affbf9c7b9"
@@ -37,7 +37,7 @@
       "helpingwithtech/eggzChromeExtension:src/lib/commandShortcuts.js": "0dc2f827811be799658e8902ef283f075c34029b577df8f230863cb54be0a443"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/downloadWatch.js": {
-      "helpingwithtech/eggzChromeExtension:src/lib/downloadWatch.js": "c8262270bb096e3aac224757ab1e7aa259bfe24e25a066d8006582ab8f115ca8"
+      "helpingwithtech/eggzChromeExtension:src/lib/downloadWatch.js": "63579c508d742a346599bf09a142816b4725aa59049349e44e8371a9b61ee87b"
     },
     "helpingwithtech/eggzChromeExtension:src/lib/pinnedEggzTab.js": {
       "helpingwithtech/eggzChromeExtension:src/lib/pinnedEggzTab.js": "ae49a51d76433e408f91a314b052ccc9746f39bdd80b402c72a8a076697d9fcb"
@@ -58,12 +58,12 @@
       "helpingwithtech/eggzChromeExtension:src/lib/wipe.js": "9578de63745c3b721ae8ff6945670a88a72adc33727e9911dccc346b436dafe2"
     },
     "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": {
-      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "3514db5c5f88c0b737702e9d3b3607e1c8847a1b9bf64649ff85d0019729a985"
+      "helpingwithtech/eggzChromeExtension:src/sidepanel/App.jsx": "1a3001cc60bfce9601039d4bf470698875dbb12319e9d7f55499bc9e43df8ac3"
     },
     "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": {
-      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "6cc5cf67c741393efa1d086a47635c7653b5c70b7c4025fa1965d2cb9f27e68f"
+      "helpingwithtech/eggzChromeExtension:src/store/workspaceStore.js": "04672aaf57b28e8d2353df1dd4c10173f8ef0f1c71158a77cf2a99a884ed4a8d"
     }
   },
   "doc": "f5fb2bc32b3362aea15718074df85468db28a02e005847b8edea27ce3490d250",
-  "reason": "Read against eggzChromeExtension PR 1137 (#1136, #1135) at c328be13: colours only. Since the last stamp, in the covered files, only the Wiping\u2026 button in Settings changes: its fill no longer fades again under the pointer while it is switched off. The guide says that the wipe asks you to confirm, what it deletes and that it has no undo, and all three still hold. It does not describe how the button looks. One fault is older than this PR: line 136 on protected sites (eggzChromeExtension issue 1124)."
+  "reason": "Read against eggzChromeExtension PR 1138 (#1089) at 58e77e3f: until the person agrees once, the card, the side panel and the dashboard show only a Welcome screen with an agreement checkbox, and the extension sends nothing to eggz. Wipe all data now removes the agreement too, so Welcome shows after it. This page says that the wipe asks you to confirm, what it deletes and that it has no undo, and all three still hold. This change makes no statement in this page untrue. One fault is older than this PR: line 136 on protected sites (eggzChromeExtension issue 1124)."
 }

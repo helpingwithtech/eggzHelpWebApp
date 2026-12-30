@@ -10,7 +10,7 @@
       "helpingwithtech/eggzWebApp:app/(organization)/settings/(admin)/layout.tsx": "182dc96a34840f8cc511877de300ade9bc73da6e88802fe4975e8721f8e3c1ac"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": {
-      "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": "1b028cb71c6d4e3970bfa2e6592dcf1be6b18de1062b3988daf4cb5c2d81e1a8"
+      "helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx": "4c76c742c3d94f5ed545fa75b286b7b9c41504a867d2d896151e87eca7c50911"
     },
     "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": {
       "helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx": "f2b7a038bccb410763b7b204898f87f385798534ab4ace0a70136c85ca12e9e2"
@@ -79,7 +79,7 @@
       "helpingwithtech/eggzWebApp:convex/lib/documentPairs.ts": "a3e4a94c068ab9ed319f642f69c7299c5c32c661bcf689e212a849d9d6662d52"
     },
     "helpingwithtech/eggzWebApp:convex/lib/lineReconciliation.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/lineReconciliation.ts": "db8696dac4eec5acef2c26a3f26c40a9636097d3293a788d04c7a27163e58811"
+      "helpingwithtech/eggzWebApp:convex/lib/lineReconciliation.ts": "16129d39ec5a911e90946960ccc3ae5d184207a59b7b8cbf1dcd3cc2bf783971"
     },
     "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/persistBills.ts": "7f1591669c723d6e4a10efe8498c992f50690b094c1f98da06559d80ba9036ba"
@@ -100,7 +100,7 @@
       "helpingwithtech/eggzWebApp:convex/lib/receiptConsequenceSignals.ts": "0f207c6f293e220a4399292d51687f5a243f78fadab04dae7da382fa0e1a7056"
     },
     "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": {
-      "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "bb2dde32a39ed33526f7b81f3a75ff9973fd2a2579fad33d804a54ff50af31ac"
+      "helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts": "80cf7e9ba8c40d3d636756ffb726622f9c7f164926496fd730d7116dc2a999a0"
     },
     "helpingwithtech/eggzWebApp:convex/lib/teamReceiptApproval.ts": {
       "helpingwithtech/eggzWebApp:convex/lib/teamReceiptApproval.ts": "607daf2de03965ea5403123d9209b00b7e0f0bed8b87c84ce93122089dc87c09"
@@ -131,5 +131,5 @@
     }
   },
   "doc": "b53634f2468c5dc5dc485f9f2c21663c923697d06e06a8d807204a15938db8df",
-  "reason": "Docs review of eggzWebApp pull request 2893 at 0538a9bb8. Only text sizes and the lines of the Double checking marker changed. The two older changes moved code and kept its behaviour."
+  "reason": "Docs review of eggzWebApp pull request 2946 at 22c5192c7. receiptParties now posts no expense and no payment for a receipt with a blank, zero or unreadable total; receipt-columns and lineReconciliation changed only comments. The guide already says that a receipt with No amount needs its total before it can be recorded, and the steps, messages and refusals for the total and the GST did not change."
 }

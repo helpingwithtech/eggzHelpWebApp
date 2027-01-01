@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e390fce0a49fc0d21a28f62abdee780d86f931928ec3ab4777fb1210beabc15f"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "b0c51c11107cc59e2b69eeb43ca55036f5307588ea779e4d4c7529379e553072"
     },
     "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/ApplyFeedbackToast.jsx": "313f2e1d639212a4dbd94cfaf7df7e9632862efd91ae2ed370a2ef73b441234c"
@@ -113,5 +113,5 @@
     }
   },
   "doc": "b94344cad6ba9e72f435a20adf06545686230e80cf37a8609de72bc0b01f2265",
-  "reason": "Read against eggzChromeExtension PR 1138 (#1089) at 58e77e3f: until the person agrees once, the card, the side panel and the dashboard show only a Welcome screen with an agreement checkbox, and the extension sends nothing to eggz. No key changes, and Esc still folds the card, also on Welcome. This change makes no statement in this page untrue."
+  "reason": "Read against eggzChromeExtension PR 1149 (#1142) at b4a9697bd: when the extension starts, its worker gives people back the workspace icons they picked themselves before version 2.0.0, once for each workspace. It runs by itself, shows nothing and sends nothing. No key and no list changes. The step keeps the order of the workspaces, so Next workspace, Previous workspace and the quick switcher go in the same order."
 }

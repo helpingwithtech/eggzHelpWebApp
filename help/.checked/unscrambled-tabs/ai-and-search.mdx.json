@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e390fce0a49fc0d21a28f62abdee780d86f931928ec3ab4777fb1210beabc15f"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "b0c51c11107cc59e2b69eeb43ca55036f5307588ea779e4d4c7529379e553072"
     },
     "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/EggzCrmChat.jsx": "6f48271ece4479155408251c88ee95bbe2e0e29b45d3fce8f897046fcc1b946b"
@@ -101,5 +101,5 @@
     }
   },
   "doc": "4ac254e66755d420a14cb87a824ceb9fb6f00a735bd8531ea645e1bd131b5cdf",
-  "reason": "Read against eggzChromeExtension PR 1138 (#1089) at 58e77e3f: until the person agrees once, the card, the side panel and the dashboard show only a Welcome screen with an agreement checkbox, and the extension sends nothing to eggz. After that, the chat, the search and the question before a page is read work as this page says. This change makes no statement in it untrue."
+  "reason": "Read against eggzChromeExtension PR 1149 (#1142) at b4a9697bd: when the extension starts, its worker gives people back the workspace icons they picked themselves before version 2.0.0, once for each workspace. It runs by itself, shows nothing and sends nothing. This page does not describe workspace icons. What the chat sees, what leaves the browser, the search and the command bar are the same. One fault is older than this PR: the Organize button and AI Organize window on line 112 (eggzHelpWebApp issue 179)."
 }

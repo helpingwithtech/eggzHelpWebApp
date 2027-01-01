@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e390fce0a49fc0d21a28f62abdee780d86f931928ec3ab4777fb1210beabc15f"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "b0c51c11107cc59e2b69eeb43ca55036f5307588ea779e4d4c7529379e553072"
     },
     "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/CurrentTabMoveMenu.jsx": "ebe5afad6f5d0696a5b97e855ce0d6abb9b51f352960d883c02a8c89b41f13bd"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "b012779623624df6665591e62f3852550627bb68369a8358399811efc82dc423",
-  "reason": "Read against eggzChromeExtension PR 1138 (#1089) at 58e77e3f: until the person agrees once, the card, the side panel and the dashboard show only a Welcome screen with an agreement checkbox, and the extension sends nothing to eggz. After that, renaming, saving, closing duplicates, sleeping tabs and the pinned eggz tab work as before. This change makes no statement in this page untrue. Two faults are older than this PR: line 112 (eggzChromeExtension issue 1124) and Organize for Organise on line 128 (eggzHelpWebApp issue 179)."
+  "reason": "Read against eggzChromeExtension PR 1149 (#1142) at b4a9697bd: when the extension starts, its worker gives people back the workspace icons they picked themselves before version 2.0.0, once for each workspace. It runs by itself, shows nothing and sends nothing. The step changes only the icon of a workspace. The names people gave their tabs stay through an extension update, as line 70 says, and a waiting tab change is stored first. Two faults are older than this PR: line 112 on protected sites (eggzChromeExtension issue 1124) and Organize for Organise on line 128 (eggzHelpWebApp issue 179)."
 }

@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e390fce0a49fc0d21a28f62abdee780d86f931928ec3ab4777fb1210beabc15f"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "b0c51c11107cc59e2b69eeb43ca55036f5307588ea779e4d4c7529379e553072"
     },
     "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/HeaderButtons.jsx": "684a5973c60b61f4a2231371269b5f27e1867985e7659ea10f936dcded28b87c"
@@ -65,5 +65,5 @@
     }
   },
   "doc": "f5fb2bc32b3362aea15718074df85468db28a02e005847b8edea27ce3490d250",
-  "reason": "Read against eggzChromeExtension PR 1138 (#1089) at 58e77e3f: until the person agrees once, the card, the side panel and the dashboard show only a Welcome screen with an agreement checkbox, and the extension sends nothing to eggz. Wipe all data now removes the agreement too, so Welcome shows after it. This page says that the wipe asks you to confirm, what it deletes and that it has no undo, and all three still hold. This change makes no statement in this page untrue. One fault is older than this PR: line 136 on protected sites (eggzChromeExtension issue 1124)."
+  "reason": "Read against eggzChromeExtension PR 1149 (#1142) at b4a9697bd: when the extension starts, its worker gives people back the workspace icons they picked themselves before version 2.0.0, once for each workspace. It runs by itself, shows nothing and sends nothing. Workspaces still live only in the browser, and the step needs no account and no internet. Auto-save tabs, the favicon emoji, the import area and Wipe all data work the same. Line 70 is about tabs, and with Auto-save tabs off the step saves no tabs. One fault is older than this PR: line 136 on protected sites (eggzChromeExtension issue 1124)."
 }

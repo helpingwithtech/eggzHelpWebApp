@@ -4,7 +4,7 @@
       "helpingwithtech/eggzChromeExtension:public/manifest.json": "3e8513e7311c14c75941a4afd257233e2414a5131aae146e223a6cfad83876f5"
     },
     "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": {
-      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "e390fce0a49fc0d21a28f62abdee780d86f931928ec3ab4777fb1210beabc15f"
+      "helpingwithtech/eggzChromeExtension:src/background/service-worker.js": "b0c51c11107cc59e2b69eeb43ca55036f5307588ea779e4d4c7529379e553072"
     },
     "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": {
       "helpingwithtech/eggzChromeExtension:src/components/OnboardingFlow.jsx": "215465cb64bb4300674d2088f7101192381523b55533d9d00315db6651ee61a5"
@@ -38,5 +38,5 @@
     }
   },
   "doc": "e4ec533b2c7b76ba627905c56861dd1dc573e38cb2b26e098941e3da14ec2dfa",
-  "reason": "Read against eggzChromeExtension PR 1138 (#1089) at 58e77e3f: until the person agrees once, the card, the side panel and the dashboard show only a Welcome screen with an agreement checkbox, and the extension sends nothing to eggz. This page does not name the agreement checkbox. The owner decided on 29 Dec 2026 to leave it so. The install steps, the shortcuts and the permissions are the same. The pinned dashboard shows Welcome until the person agrees."
+  "reason": "Read against eggzChromeExtension PR 1149 (#1142) at b4a9697bd: when the extension starts, its worker gives people back the workspace icons they picked themselves before version 2.0.0, once for each workspace. It runs by itself, shows nothing and sends nothing. The install steps, the welcome, the pinned dashboard, the shortcuts and the permissions are the same, and the manifest does not change. Browsing data still stays local, because the step only reads and writes the browser's own storage."
 }

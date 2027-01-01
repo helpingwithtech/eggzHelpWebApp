@@ -2,7 +2,25 @@
 title: "Editing totals and line items"
 description: "Edit a receipt's total and eggz keeps the line items in sync. Small edits are absorbed with an Undo. Bigger ones open a dialog that must balance to $0.00."
 icon: "scale-balanced"
+version: 1
+created: 2026-07-11
+updated: 2026-12-24
+covers:
+  - helpingwithtech/eggzWebApp:components/data-grid/tables/ReceiptTable.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/columns/receipt-columns.tsx
+  - helpingwithtech/eggzWebApp:components/receipts/useReceiptSave.ts
+  - helpingwithtech/eggzWebApp:components/receipts/ReconciliationDialog.tsx
+  - helpingwithtech/eggzWebApp:components/receipts/reconcile-helpers.ts
+  - helpingwithtech/eggzWebApp:components/receipts/ReceiptItemsEditor.tsx
+  - helpingwithtech/eggzWebApp:components/detail/RateOverrideControl.tsx
+  - helpingwithtech/eggzWebApp:components/data-grid/columns/invoice-columns.tsx
+  - helpingwithtech/eggzWebApp:components/forms/EditInvoiceForm.tsx
+  - helpingwithtech/eggzWebApp:lib/money/reconcile.ts
+  - helpingwithtech/eggzWebApp:convex/lib/lineReconciliation.ts
+  - helpingwithtech/eggzWebApp:convex/lib/receiptParties.ts
+  - helpingwithtech/eggzWebApp:convex/invoices.ts
 ---
+Updated 24 Dec 2026.
 
 ## The total and the lines always agree
 
@@ -16,7 +34,7 @@ Click a receipt's **Amount** cell on the Receipts list to edit it in place. If t
 
 With a single line item, press Enter or click away to save, or Esc to cancel. There's only one place the change can go, so eggz applies it for you: the line is set to the new total and the tax is recalculated at the same effective rate as before. A toast confirms it:
 
-> **Total updated — line and tax adjusted to match** · Undo
+> **Total updated. Line and tax changed to match.** · Undo
 
 Click **Undo** to put the total, tax, and line back exactly as they were.
 
@@ -36,7 +54,7 @@ When it saves, a toast says "Receipt total and lines saved." If it can't, you se
 
 <Tip>**Cancel** closes the dialog without saving anything — nothing is written until Remaining hits $0.00 and you click **Save**, so cancelling is always a clean discard.</Tip>
 
-<Note>If the receipt changed elsewhere while the dialog was open, eggz tells you the new amount that needs reconciling and keeps the dialog open rather than saving over it.</Note>
+<Note>If the receipt changed elsewhere while the dialog was open, eggz gives no warning and saving replaces the earlier change. If you know it changed, click **Cancel** and type the new total again so the dialog opens with the current amounts.</Note>
 
 ## Receipts in another currency
 
@@ -61,6 +79,6 @@ Some documents' amounts are protected instead of editable:
   </Accordion>
 
   <Accordion title="What is the 'Adjustment' line?">
-    The balancing line **Add balancing line** creates for you, set to exactly the remaining difference. It's an ordinary line item afterwards — rename or recategorise it any time.
+    The balancing line **Add balancing line** creates for you, set to exactly the remaining difference. It's an ordinary line item afterwards — open the receipt page, click **Edit** on the **Items** card to change its **Item** name or **Category**, and click **Save**.
   </Accordion>
 </AccordionGroup>
